@@ -1,4 +1,4 @@
-"""Story-Reel-Engine.  python3 engine.py stories/<id>.json [sheet|render] [part]
+"""Story-Reel-Engine.  python3 engine.py stories/<id>.json [audio|sheet|render] [part]
 JSON: {"id","voice":"M3","seed":int,"parts":[{"speed":1.1,"end":"TEIL 2","lines":[{"say":"...","scene":{...},"pause":.2,"boom":false,"mute":false}]}]}
 Szenentypen (scene.type):
  footage  clip, dim, blur, [notif|receipt|call|chat] als Overlay
@@ -15,21 +15,21 @@ FOOT=os.environ.get('FOOTAGE',os.path.join(HERE,'..','footage')); SR=44100
 ease=lambda x:1-(1-min(max(x,0),1))**3
 _tts=_asr=None
 def _norm(x):
-    import re
-    for z,w in(('50.000','fünfzigtausend'),('20er','zwanziger')): x=x.replace(z,w)
-    d={'1':'eins','2':'zwei','3':'drei','4':'vier','5':'fünf','6':'sechs','7':'sieben','8':'acht','9':'neun','10':'zehn','20':'zwanzig','100':'hundert','1000':'tausend'}
-    return ' '.join(d.get(w,w) for w in re.sub(r'[^\wäöüß ]',' ',x.lower()).split())
-def tts(text,voice,speed,takes=5):
+    import re; from num2words import num2words as n2
+    x=re.sub(r'(\d)\.(\d{3})(?!\d)',r'\1\2',x.lower()).replace('20er','zwanziger'); x=re.sub(r'(\d+)[.:](\d+) uhr',r'\1 uhr \2',x)
+    f=lambda m:n2(int(m[1]),lang='de',to='year' if 1100<=int(m[1])<2000 else 'cardinal'); x=re.sub(r'(\d+)',f,x)
+    return re.sub(r'[^\wäöüß]','',x).replace('ersten','').replace('sten','')
+def tts(text,voice,speed,takes=3):
     """Mehrere Takes, der verstaendlichste (Whisper-Vergleich) gewinnt."""
     global _tts,_asr
     import difflib; from supertonic import TTS; from faster_whisper import WhisperModel; from scipy.signal import resample_poly
-    if _tts is None: _tts=TTS(); _asr=WhisperModel('small',compute_type='int8')
+    if _tts is None: _tts=TTS(); _asr=WhisperModel('base',compute_type='int8',cpu_threads=2)
     best=(-1,None,'')
     for k in range(takes):
-        w,_=_tts.synthesize(text,voice_style=_tts.get_voice_style(voice),lang='de',total_steps=16,speed=speed-.03*(k>2)); w=np.squeeze(w).astype(float)
+        w,_=_tts.synthesize(text,voice_style=_tts.get_voice_style(voice),lang='de',total_steps=8,speed=speed-.03*(k>1)); w=np.squeeze(w).astype(float)
         h=' '.join(x.text for x in _asr.transcribe(resample_poly(w,160,441).astype(np.float32),language='de',beam_size=1)[0]); r=difflib.SequenceMatcher(None,_norm(text),_norm(h)).ratio()
         if r>best[0]: best=(r,w,h)
-        if r>.985: break
+        if r>.94: break
     print(f'  {best[0]:.2f} {text}'+('' if best[0]>.95 else f'   <- gehoert: {best[2]}'),flush=True); w=best[1]
     i=np.where(np.abs(w)>.012*max(1,np.abs(w).max()))[0]; return w[max(0,i[0]-400):i[-1]+1800]
 def split(l):
@@ -104,20 +104,26 @@ class Part:
             s.ch.append(cur)
         s.end=tag(s.part['end'],110 if len(s.part['end'])<9 else 72); s.no=tag(f"TEIL {i+1}/{len(st['parts'])}",40,'white','171B26')
     def m(s,key,f):
-        if key not in s.c: s.c[key]=f()
+        if key not in s.c:
+            if key[0]=='c':  # alte Untertitel verwerfen, sonst laeuft bei langen Parts der Speicher voll
+                for k in [k for k in s.c if k[0]=='c' and k[1]<key[1]-1]: del s.c[k]
+            s.c[key]=f()
         return s.c[key]
-    def fn(s,n): return s.m(('fn',n),getattr(s.mod,n,None) or getattr(lib,n))
+    def fn(s,n):
+        im=[k for k in s.c if k[0]=='fn']
+        if ('fn',n) not in s.c and len(im)>6: del s.c[im[0]]
+        return s.m(('fn',n),getattr(s.mod,n,None) or getattr(lib,n))
     def foot(s,n,t,dim,blur,z):
         if n not in s.clips:
             cap=cv2.VideoCapture(os.path.join(FOOT,f'{n}.mp4')); fr=[]
             while True:
                 ok,f=cap.read()
                 if not ok: break
-                fr.append(cv2.cvtColor(f,cv2.COLOR_BGR2RGB))
+                fr.append(cv2.imencode('.jpg',f,[1,94])[1])
             assert fr,n
             if len(s.clips)>1: s.clips.pop(next(iter(s.clips)))
             s.clips[n]=(fr,cap.get(5) or 30)
-        fr,fps=s.clips[n]; k=int(t*fps*.8)%(2*len(fr)-2); k=k if k<len(fr) else 2*len(fr)-2-k; f=cam(fr[k],z,540,960)
+        fr,fps=s.clips[n]; k=int(t*fps*.8)%(2*len(fr)-2); k=k if k<len(fr) else 2*len(fr)-2-k; f=cam(cv2.cvtColor(cv2.imdecode(fr[k],1),cv2.COLOR_BGR2RGB),z,540,960)
         if blur: f=cv2.resize(cv2.GaussianBlur(cv2.resize(f,(270,480),interpolation=cv2.INTER_AREA),(0,0),blur),(W,H))
         return cv2.convertScaleAbs(f,alpha=dim)
     def rain(s,f,t):
@@ -171,14 +177,16 @@ def main():
     for i in range(len(st['parts'])):
         if len(sys.argv)>3 and int(sys.argv[3])!=i+1: continue
         wav=f'{base}_{i+1}.wav'; pj=f'{base}_{i+1}.plan.json'
-        if mode=='sheet' or not os.path.exists(pj): plan=audio(st,i,wav); json.dump(plan,open(pj,'w'))
-        plan=json.load(open(pj)); p=Part(st,i,plan,mod); T=plan['T']; print('Teil',i+1,round(T,1),'s',flush=True)
+        if not os.path.exists(pj): plan=audio(st,i,wav); json.dump(plan,open(pj,'w'))
+        plan=json.load(open(pj)); p=Part(st,i,plan,mod); T=plan['T']; 
+        print('Teil',i+1,round(T,1),'s, davon Erzaehlung',round(plan['seg'][-1]['words'][-1][2]-plan['starts'][0],1),'s',flush=True)
+        if mode=='audio': continue
         if mode=='sheet':
             im=[cv2.resize(p.frame(a+(min(b,T)-a)*.82),(324,576),interpolation=cv2.INTER_AREA) for a,b in zip(p.cut,p.cut[1:])]+[cv2.resize(p.frame(T-.4),(324,576),interpolation=cv2.INTER_AREA)]
             while len(im)%7: im.append(im[0]*0)
             Image.fromarray(np.vstack([np.hstack(im[k:k+7]) for k in range(0,len(im),7)])).save(f'{base}_{i+1}_sheet.png')
         else:
-            x=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i pipe:0 -i {wav} -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -ar 44100 -shortest -movflags +faststart {base}_teil{i+1}.mp4',shell=True,stdin=subprocess.PIPE)
+            x=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i pipe:0 -i {wav} -c:v libx264 -preset veryfast -crf 23 -maxrate 5M -bufsize 10M -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -ar 44100 -shortest -movflags +faststart {base}_teil{i+1}.mp4',shell=True,stdin=subprocess.PIPE)
             for n in range(int(T*FPS)): x.stdin.write(p.frame(n/FPS).tobytes())
             x.stdin.close(); assert x.wait()==0
 main()

@@ -1,0 +1,1049 @@
+{
+ "id": "2026-12-26_zettel",
+ "voice": "M3",
+ "seed": 20261226,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Drei Tage vor Weihnachten klebt ein Zettel an meiner Tür.",
+     "scene": {
+      "type": "image",
+      "name": "door_note",
+      "zoom": 0.06,
+      "cy": 720
+     }
+    },
+    {
+     "say": "Darauf stehen nur zwei Sätze. Sie ziehen aus. Bis zum einunddreißigsten Dezember, Mitternacht.",
+     "scene": {
+      "type": "image",
+      "name": "note_close"
+     }
+    },
+    {
+     "say": "Unterschrieben von meinem Vermieter. Herrn Krause.",
+     "scene": {
+      "type": "image",
+      "name": "krause"
+     }
+    },
+    {
+     "say": "Kein Grund. Kein Bitte. Nur eine Unterschrift.",
+     "scene": {
+      "type": "image",
+      "name": "note_close",
+      "zoom": 0.07,
+      "cx": 760,
+      "cy": 1100
+     }
+    },
+    {
+     "say": "Ich wohne seit sechs Jahren hier. Ich habe jede Miete pünktlich bezahlt.",
+     "scene": {
+      "type": "image",
+      "name": "house_n"
+     }
+    },
+    {
+     "say": "Ich habe hier meine besten und meine schlimmsten Jahre verbracht.",
+     "scene": {
+      "type": "image",
+      "name": "ich_n"
+     }
+    },
+    {
+     "say": "Also rufe ich ihn an.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_145",
+      "call": {
+       "name": "Krause",
+       "status": "wird angerufen …"
+      }
+     }
+    },
+    {
+     "say": "Er sagt: Mein Sohn braucht die Wohnung. Pech gehabt.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_145",
+      "call": {
+       "name": "Krause",
+       "status": "Vermieter",
+       "result": "Pech gehabt."
+      }
+     }
+    },
+    {
+     "say": "Und dann legt er einfach auf.",
+     "scene": {
+      "type": "image",
+      "name": "ich_o"
+     }
+    },
+    {
+     "say": "Dann höre ich im Treppenhaus jemanden weinen.",
+     "scene": {
+      "type": "image",
+      "name": "stairs_l"
+     },
+     "pause": 0.4
+    },
+    {
+     "say": "Es ist Herr Falk aus dem dritten Stock. Vierundachtzig Jahre alt.",
+     "scene": {
+      "type": "image",
+      "name": "falk_cry"
+     }
+    },
+    {
+     "say": "Er wohnt länger hier als jeder andere. Seine Frau und er sind hier zusammen alt geworden.",
+     "scene": {
+      "type": "image",
+      "name": "falk_cry",
+      "zoom": 0.05,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Er hält den gleichen Zettel in der Hand.",
+     "scene": {
+      "type": "image",
+      "name": "falk_note"
+     }
+    },
+    {
+     "say": "An der Tür daneben klebt auch einer. Und an der nächsten. Und an der nächsten.",
+     "scene": {
+      "type": "image",
+      "name": "corridor",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Eine Familie mit zwei Kindern. Eine Krankenschwester. Ein Student.",
+     "scene": {
+      "type": "image",
+      "name": "corridor",
+      "zoom": 0.07,
+      "cx": 240,
+      "cy": 780
+     }
+    },
+    {
+     "say": "Das ganze Haus soll raus. Acht Wohnungen. Für einen einzigen Sohn?",
+     "scene": {
+      "type": "image",
+      "name": "house_notes"
+     },
+     "boom": true
+    },
+    {
+     "say": "Herr Falk wischt sich die Augen ab. Er sagt: Ich weiß, warum er das macht.",
+     "scene": {
+      "type": "image",
+      "name": "falk_ich"
+     }
+    },
+    {
+     "say": "Und dann zeigt er nach unten. In den Keller.",
+     "scene": {
+      "type": "image",
+      "name": "cellar_door",
+      "zoom": 0.08
+     },
+     "pause": 0.4,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Mein Vermieter will acht Wohnungen leer haben. Und der Grund liegt im Keller.",
+     "scene": {
+      "type": "image",
+      "name": "cellar_door"
+     }
+    },
+    {
+     "say": "Herr Falk geht vor. Stufe für Stufe.",
+     "scene": {
+      "type": "image",
+      "name": "cellar_stairs",
+      "zoom": 0.06
+     }
+    },
+    {
+     "say": "Es riecht nach Kohle und altem Holz. Hier unten war seit Jahren niemand mehr.",
+     "scene": {
+      "type": "image",
+      "name": "cellar_stairs",
+      "zoom": 0.05,
+      "cx": 300,
+      "cy": 300
+     }
+    },
+    {
+     "say": "Ganz hinten steht ein alter Schrank. Wir schieben ihn zur Seite.",
+     "scene": {
+      "type": "image",
+      "name": "cabinet"
+     }
+    },
+    {
+     "say": "Dahinter ist ein Loch in der Wand. Und darin steht eine Kiste aus Blech.",
+     "scene": {
+      "type": "image",
+      "name": "niche",
+      "zoom": 0.05
+     },
+     "boom": true
+    },
+    {
+     "say": "Sie ist verrostet. Aber das Schloss springt sofort auf.",
+     "scene": {
+      "type": "image",
+      "name": "niche",
+      "zoom": 0.08,
+      "cy": 850
+     }
+    },
+    {
+     "say": "Herr Falk sagt: Die habe ich vor fünfzig Jahren hier versteckt.",
+     "scene": {
+      "type": "image",
+      "name": "falk"
+     }
+    },
+    {
+     "say": "In der Kiste liegt ein Foto. Acht Familien vor einer Baustelle.",
+     "scene": {
+      "type": "image",
+      "name": "photo"
+     }
+    },
+    {
+     "say": "Ganz links steht ein junger Mann. Ich erkenne sein Gesicht. Das ist Herr Falk.",
+     "scene": {
+      "type": "image",
+      "name": "photo",
+      "zoom": 0.12,
+      "cx": 240,
+      "cy": 950
+     }
+    },
+    {
+     "say": "Das Haus war damals eine Ruine. Keiner wollte es haben.",
+     "scene": {
+      "type": "image",
+      "name": "house_ruin"
+     }
+    },
+    {
+     "say": "Der alte Krause, der Großvater, hatte kein Geld für den Umbau.",
+     "scene": {
+      "type": "image",
+      "name": "house_ruin",
+      "zoom": 0.05,
+      "cy": 500
+     }
+    },
+    {
+     "say": "Also haben die Mieter das Haus selbst aufgebaut. Jeden Abend. Zwei Jahre lang.",
+     "scene": {
+      "type": "image",
+      "name": "photo",
+      "zoom": 0.06,
+      "cy": 850
+     }
+    },
+    {
+     "say": "Und dafür hat der Großvater etwas unterschrieben.",
+     "scene": {
+      "type": "image",
+      "name": "con"
+     }
+    },
+    {
+     "say": "Mit Stempel. Mit Siegel. Von einem Notar.",
+     "scene": {
+      "type": "image",
+      "name": "con",
+      "zoom": 0.1,
+      "cx": 800,
+      "cy": 1230
+     }
+    },
+    {
+     "say": "Ich falte das Papier auf. Ich lese es einmal. Dann noch einmal.",
+     "scene": {
+      "type": "image",
+      "name": "ich_n"
+     }
+    },
+    {
+     "say": "Mir wird ganz kalt.",
+     "scene": {
+      "type": "image",
+      "name": "ich_o",
+      "zoom": 0.07
+     },
+     "pause": 0.35,
+     "mute": true
+    },
+    {
+     "say": "Da steht: Jede Miete ist eine Rate.",
+     "scene": {
+      "type": "image",
+      "name": "con_rate"
+     }
+    },
+    {
+     "say": "Und wenn die letzte Rate bezahlt ist, gehört das Haus den Menschen, die darin wohnen.",
+     "scene": {
+      "type": "image",
+      "name": "con_last"
+     }
+    },
+    {
+     "say": "Ich rechne nach. Fünfzig Jahre. Acht Wohnungen. Jeden Monat.",
+     "scene": {
+      "type": "image",
+      "name": "house_gold"
+     }
+    },
+    {
+     "say": "Ich frage: Wann ist die letzte Rate fällig?",
+     "scene": {
+      "type": "image",
+      "name": "falk_ich"
+     }
+    },
+    {
+     "say": "Herr Falk schaut mich an. Am einunddreißigsten Dezember.",
+     "scene": {
+      "type": "image",
+      "name": "falk",
+      "swap": "calendar",
+      "at": 1
+     },
+     "pause": 0.35,
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "In zehn Tagen gehört uns das ganze Haus. Außer, wir wohnen dann nicht mehr hier.",
+     "scene": {
+      "type": "image",
+      "name": "calendar"
+     }
+    },
+    {
+     "say": "Deshalb die Zettel. Deshalb die Eile.",
+     "scene": {
+      "type": "image",
+      "name": "house_notes"
+     }
+    },
+    {
+     "say": "Krause wusste es. Die ganze Zeit.",
+     "scene": {
+      "type": "image",
+      "name": "krause",
+      "zoom": 0.07
+     }
+    },
+    {
+     "say": "Er hat gehofft, dass sich keiner mehr erinnert. Aber er hat Herrn Falk vergessen.",
+     "scene": {
+      "type": "image",
+      "name": "falk",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Am nächsten Morgen gehen wir zu einer Anwältin.",
+     "scene": {
+      "type": "image",
+      "name": "lawyer"
+     }
+    },
+    {
+     "say": "Sie liest den Vertrag drei Mal. Dann schaut sie hoch.",
+     "scene": {
+      "type": "image",
+      "name": "con",
+      "swap": "anw",
+      "at": 1
+     }
+    },
+    {
+     "say": "Sie fragt: Wissen Sie eigentlich, was Sie da haben?",
+     "scene": {
+      "type": "image",
+      "name": "anw"
+     }
+    },
+    {
+     "say": "Sie sagt: Der ist echt. Und er gilt noch.",
+     "scene": {
+      "type": "image",
+      "name": "anw",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Aber die letzte Rate muss pünktlich ankommen. Sonst verfällt alles.",
+     "scene": {
+      "type": "image",
+      "name": "lawyer",
+      "zoom": 0.05,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Und wer vorher auszieht, der verliert seinen Anteil.",
+     "scene": {
+      "type": "image",
+      "name": "house_notes",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Kein Problem, denke ich. Ich nehme mein Handy und überweise.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_45",
+      "receipt": {
+       "title": "Überweisung",
+       "big": "4.200,00 €",
+       "row": [
+        "An",
+        "Krause"
+       ],
+       "label": "Verwendungszweck",
+       "value": "Letzte Rate"
+      }
+     }
+    },
+    {
+     "say": "Zehn Sekunden später kommt eine Nachricht.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_45",
+      "notif": {
+       "app": "Meine Bank",
+       "title": "Überweisung abgelehnt",
+       "big": "Konto existiert nicht",
+       "time": "09:41"
+      }
+     }
+    },
+    {
+     "say": "Er hat sein Konto gelöscht.",
+     "scene": {
+      "type": "image",
+      "name": "krause_h",
+      "zoom": 0.08
+     },
+     "pause": 0.4,
+     "mute": true,
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 5",
+   "lines": [
+    {
+     "say": "Wir müssen einen Mann bezahlen, der unser Geld nicht will.",
+     "scene": {
+      "type": "image",
+      "name": "krause"
+     }
+    },
+    {
+     "say": "Wir schicken einen Brief. Er kommt zurück.",
+     "scene": {
+      "type": "image",
+      "name": "letter"
+     }
+    },
+    {
+     "say": "Wir gehen zu seinem Büro, unten im Haus. Abgeschlossen.",
+     "scene": {
+      "type": "image",
+      "name": "office"
+     }
+    },
+    {
+     "say": "Wir rufen ihn an. Vierzig Mal.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_105",
+      "call": {
+       "name": "Krause",
+       "status": "40 Anrufe, keine Antwort"
+      }
+     }
+    },
+    {
+     "say": "Im Rathaus sagt man uns: Warten Sie bis Januar. Aber im Januar ist es zu spät.",
+     "scene": {
+      "type": "image",
+      "name": "calendar"
+     }
+    },
+    {
+     "say": "Dann wird im ganzen Haus die Heizung kalt. Mitten im Winter.",
+     "scene": {
+      "type": "image",
+      "name": "house_n",
+      "swap": "house_dark",
+      "at": 1
+     }
+    },
+    {
+     "say": "Am nächsten Tag ist auch noch der Strom weg.",
+     "scene": {
+      "type": "image",
+      "name": "stairs_d"
+     }
+    },
+    {
+     "say": "Die Kinder schlafen in ihren Winterjacken.",
+     "scene": {
+      "type": "image",
+      "name": "house_dark",
+      "zoom": 0.05,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Zwei Familien packen schon ihre Kisten.",
+     "scene": {
+      "type": "image",
+      "name": "boxes"
+     }
+    },
+    {
+     "say": "Und ich kann sie sogar verstehen.",
+     "scene": {
+      "type": "image",
+      "name": "boxes",
+      "zoom": 0.06,
+      "cx": 900,
+      "cy": 900
+     }
+    },
+    {
+     "say": "Ich stehe im dunklen Flur und denke: Er gewinnt.",
+     "scene": {
+      "type": "image",
+      "name": "ich_n",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Aber dann klopft es an meiner Tür.",
+     "scene": {
+      "type": "image",
+      "name": "stairs_d",
+      "zoom": 0.06
+     },
+     "pause": 0.4
+    },
+    {
+     "say": "Da steht Herr Falk mit einer Kerze. Und hinter ihm steht das ganze Haus.",
+     "scene": {
+      "type": "image",
+      "name": "group_c"
+     },
+     "boom": true
+    },
+    {
+     "say": "Einer bringt Decken. Eine kocht Suppe auf dem Gaskocher.",
+     "scene": {
+      "type": "image",
+      "name": "group_c",
+      "zoom": 0.05,
+      "cx": 330,
+      "cy": 1000
+     }
+    },
+    {
+     "say": "Und dann feiern wir Weihnachten. Alle zusammen. Im Treppenhaus.",
+     "scene": {
+      "type": "image",
+      "name": "group_x"
+     }
+    },
+    {
+     "say": "Zum ersten Mal kenne ich die Namen von allen Nachbarn.",
+     "scene": {
+      "type": "image",
+      "name": "group_x",
+      "zoom": 0.06,
+      "cy": 950
+     }
+    },
+    {
+     "say": "Von draußen sieht man nur die Kerzen in den Fenstern.",
+     "scene": {
+      "type": "image",
+      "name": "house_kerze",
+      "zoom": 0.04
+     }
+    },
+    {
+     "say": "Spät in der Nacht liest Herr Falk noch einmal den Vertrag. Zeile für Zeile. Mit der Lupe.",
+     "scene": {
+      "type": "image",
+      "name": "con_lupe"
+     }
+    },
+    {
+     "say": "Plötzlich hört er auf zu lesen.",
+     "scene": {
+      "type": "image",
+      "name": "falk_o"
+     },
+     "pause": 0.35,
+     "mute": true
+    },
+    {
+     "say": "Er sagt: Hier unten steht noch ein Satz. Den haben wir übersehen.",
+     "scene": {
+      "type": "image",
+      "name": "con_lupe",
+      "zoom": 0.09,
+      "cx": 560,
+      "cy": 1080
+     },
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 6",
+   "lines": [
+    {
+     "say": "Ganz unten im Vertrag steht ein Satz, den fünfzig Jahre lang keiner gelesen hat.",
+     "scene": {
+      "type": "image",
+      "name": "con_lupe",
+      "zoom": 0.04
+     }
+    },
+    {
+     "say": "Die letzte Rate darf man auch bar bezahlen. An Krause selbst. Oder an jemanden aus seiner Familie.",
+     "scene": {
+      "type": "image",
+      "name": "con_bar"
+     }
+    },
+    {
+     "say": "Es ist Silvester. Zwanzig Uhr.",
+     "scene": {
+      "type": "image",
+      "name": "clock_2000"
+     }
+    },
+    {
+     "say": "Wir legen zusammen. Jeder gibt, was er hat.",
+     "scene": {
+      "type": "image",
+      "name": "group_c"
+     }
+    },
+    {
+     "say": "Der Student leert sein Sparschwein. Die Krankenschwester gibt ihr Weihnachtsgeld.",
+     "scene": {
+      "type": "image",
+      "name": "group_c",
+      "zoom": 0.06,
+      "cx": 800,
+      "cy": 1000
+     }
+    },
+    {
+     "say": "Herr Falk legt den letzten Schein dazu. Seine Hände zittern.",
+     "scene": {
+      "type": "image",
+      "name": "falk"
+     }
+    },
+    {
+     "say": "Im Umschlag sind genau viertausendzweihundert Euro.",
+     "scene": {
+      "type": "image",
+      "name": "money"
+     }
+    },
+    {
+     "say": "Eine Nachbarin findet heraus, wo Krause feiert. In einem Hotel, am anderen Ende der Stadt.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_25"
+     }
+    },
+    {
+     "say": "Herr Falk zieht seinen besten Anzug an. Der ist älter als ich.",
+     "scene": {
+      "type": "image",
+      "name": "falk_suit"
+     }
+    },
+    {
+     "say": "Wir fahren los. Die Straßen sind voll. Überall knallt es schon.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_65"
+     }
+    },
+    {
+     "say": "Herr Falk hält den Umschlag mit beiden Händen fest. Er sagt kein Wort.",
+     "scene": {
+      "type": "image",
+      "name": "falk_suit_n"
+     }
+    },
+    {
+     "say": "Eine Straße ist gesperrt. Also laufen wir den Rest zu Fuß.",
+     "scene": {
+      "type": "footage",
+      "clip": "night_city_charlotte_165"
+     }
+    },
+    {
+     "say": "Kurz nach elf stehen wir vor dem Hotel.",
+     "scene": {
+      "type": "image",
+      "name": "hotel_we"
+     }
+    },
+    {
+     "say": "Der Türsteher schaut uns an. Er sagt: Nur mit Einladung.",
+     "scene": {
+      "type": "image",
+      "name": "hotel_guard"
+     }
+    },
+    {
+     "say": "Also warten wir. In der Kälte.",
+     "scene": {
+      "type": "image",
+      "name": "clock_2330"
+     }
+    },
+    {
+     "say": "Zehn Minuten. Zwanzig Minuten.",
+     "scene": {
+      "type": "image",
+      "name": "clock_2340"
+     }
+    },
+    {
+     "say": "Meine Finger sind taub. Aber Herr Falk bewegt sich keinen Meter.",
+     "scene": {
+      "type": "image",
+      "name": "hotel_we",
+      "zoom": 0.06,
+      "cx": 350,
+      "cy": 1100
+     }
+    },
+    {
+     "say": "Dann geht die Tür auf. Und Krause kommt raus.",
+     "scene": {
+      "type": "image",
+      "name": "hotel_kr"
+     },
+     "pause": 0.35,
+     "boom": true
+    },
+    {
+     "say": "Er sieht den Umschlag. Und er fängt an zu lachen.",
+     "scene": {
+      "type": "image",
+      "name": "krause_h",
+      "zoom": 0.08
+     },
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Noch zwanzig Minuten bis Mitternacht. Und der Mann, den wir bezahlen müssen, nimmt das Geld nicht an.",
+     "scene": {
+      "type": "image",
+      "name": "hotel_kr"
+     }
+    },
+    {
+     "say": "Er sagt: Um Mitternacht ist euer Vertrag nur noch Altpapier.",
+     "scene": {
+      "type": "image",
+      "name": "krause_h"
+     }
+    },
+    {
+     "say": "Ich halte ihm den Umschlag hin. Er geht einen Schritt zurück.",
+     "scene": {
+      "type": "image",
+      "name": "hand_give"
+     }
+    },
+    {
+     "say": "Er steckt die Hände in die Taschen. Damit ich ihm nichts hineinlegen kann.",
+     "scene": {
+      "type": "image",
+      "name": "ich_krause2"
+     }
+    },
+    {
+     "say": "Fünf Minuten vor zwölf.",
+     "scene": {
+      "type": "image",
+      "name": "clock_2355"
+     }
+    },
+    {
+     "say": "Herr Falk sagt ganz leise: Ihr Großvater hätte sich geschämt.",
+     "scene": {
+      "type": "image",
+      "name": "falk_suit_n"
+     }
+    },
+    {
+     "say": "Er hat damals neben uns Steine geschleppt.",
+     "scene": {
+      "type": "image",
+      "name": "photo",
+      "zoom": 0.06,
+      "cy": 850
+     }
+    },
+    {
+     "say": "Krause grinst. Mein Großvater war ein Idiot.",
+     "scene": {
+      "type": "image",
+      "name": "ich_krause"
+     }
+    },
+    {
+     "say": "Da kommt ein junger Mann aus dem Hotel. Er hat alles gehört.",
+     "scene": {
+      "type": "image",
+      "name": "hotel_sohn"
+     },
+     "pause": 0.35,
+     "boom": true
+    },
+    {
+     "say": "Er sieht aus wie Krause. Nur die Augen sind anders.",
+     "scene": {
+      "type": "image",
+      "name": "sohn_n"
+     }
+    },
+    {
+     "say": "Er fragt: Papa, was ist hier los?",
+     "scene": {
+      "type": "image",
+      "name": "sohn_krause"
+     }
+    },
+    {
+     "say": "Es ist der Sohn. Der Sohn, für den wir alle ausziehen sollen.",
+     "scene": {
+      "type": "image",
+      "name": "sohn_n"
+     }
+    },
+    {
+     "say": "Ich sage: Du brauchst doch unsere Wohnungen.",
+     "scene": {
+      "type": "image",
+      "name": "ich_sohn"
+     }
+    },
+    {
+     "say": "Er schaut mich an. Welche Wohnungen? Ich wohne in Kanada.",
+     "scene": {
+      "type": "image",
+      "name": "sohn_o",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Ich bin nur über Weihnachten hier.",
+     "scene": {
+      "type": "image",
+      "name": "ich_sohn",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Es wird ganz still.",
+     "scene": {
+      "type": "image",
+      "name": "krause_o",
+      "zoom": 0.07
+     },
+     "pause": 0.4,
+     "mute": true
+    },
+    {
+     "say": "Noch eine Minute.",
+     "scene": {
+      "type": "image",
+      "name": "clock_2359"
+     },
+     "mute": true
+    },
+    {
+     "say": "Drinnen zählen sie schon laut mit.",
+     "scene": {
+      "type": "image",
+      "name": "hotel_sohn",
+      "zoom": 0.04
+     }
+    },
+    {
+     "say": "Ein Mitglied der Familie, denke ich. Und ich halte dem Sohn den Umschlag hin.",
+     "scene": {
+      "type": "image",
+      "name": "con_bar",
+      "swap": "hand_give",
+      "at": 1
+     }
+    },
+    {
+     "say": "Krause schreit: Nimm das nicht!",
+     "scene": {
+      "type": "image",
+      "name": "krause_o",
+      "zoom": 0.1
+     }
+    },
+    {
+     "say": "Der Sohn schaut seinen Vater an. Dann Herrn Falk. Dann den Umschlag.",
+     "scene": {
+      "type": "image",
+      "name": "sohn_n",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Und er nimmt ihn.",
+     "scene": {
+      "type": "image",
+      "name": "hand_take",
+      "zoom": 0.06
+     },
+     "pause": 0.5,
+     "mute": true,
+     "boom": true
+    },
+    {
+     "say": "Drei Sekunden vor Mitternacht.",
+     "scene": {
+      "type": "image",
+      "name": "hand_take",
+      "zoom": 0.1
+     }
+    },
+    {
+     "say": "Über uns explodiert das Feuerwerk. Und das Haus gehört uns. Uns allen.",
+     "scene": {
+      "type": "image",
+      "name": "fireworks"
+     },
+     "pause": 0.35,
+     "boom": true
+    },
+    {
+     "say": "Fünfzig Jahre lang haben wir dafür bezahlt. Jetzt ist es unser Zuhause.",
+     "scene": {
+      "type": "image",
+      "name": "house_gold"
+     }
+    },
+    {
+     "say": "Herr Falk weint schon wieder. Aber diesmal lacht er dabei.",
+     "scene": {
+      "type": "image",
+      "name": "falk_joy"
+     }
+    },
+    {
+     "say": "Und der Sohn? Der ist geblieben. Er wohnt jetzt im zweiten Stock.",
+     "scene": {
+      "type": "image",
+      "name": "sohn_door"
+     }
+    },
+    {
+     "say": "Er zahlt Miete. An uns.",
+     "scene": {
+      "type": "image",
+      "name": "sohn_n",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Nur einer musste raus. Krauses Büro war nämlich auch in unserem Haus.",
+     "scene": {
+      "type": "image",
+      "name": "office"
+     }
+    },
+    {
+     "say": "Am zweiten Januar klebte ein Zettel an seiner Tür.",
+     "scene": {
+      "type": "image",
+      "name": "office_note"
+     }
+    },
+    {
+     "say": "Darauf standen nur zwei Sätze.",
+     "scene": {
+      "type": "image",
+      "name": "office_note",
+      "zoom": 0.09,
+      "cy": 850
+     },
+     "pause": 0.3,
+     "mute": true
+    },
+    {
+     "say": "Sie ziehen aus. Pech gehabt.",
+     "scene": {
+      "type": "image",
+      "name": "note_end"
+     },
+     "pause": 0.4,
+     "boom": true
+    }
+   ]
+  }
+ ]
+}
