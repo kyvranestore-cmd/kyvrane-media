@@ -1,7 +1,7 @@
 """Story-Reel-Engine.  python3 engine.py stories/<id>.json [audio|sheet|render] [part]
 JSON: {"id","voice":"M3","seed":int,"parts":[{"speed":1.1,"end":"TEIL 2","lines":[{"say":"...","scene":{...},"pause":.2,"boom":false,"mute":false}]}]}
 Szenentypen (scene.type):
- footage  clip, dim, blur, [notif|receipt|call|chat] als Overlay
+ card     gezeichneter Hintergrund + [notif|receipt|call|chat] als Overlay (Stadtvideos gibt es nicht mehr)
  image    name = Funktion aus lib.py oder stories/<id>_scenes.py -> RGB-Array 1080x1920 ; zoom, cx, cy, rain, swap(name ab Satz 'at')
 Overlays:  notif{app,title,big,time}  receipt{title,big,row,label,value}  call{name,status,result}
            chat{name,old:[..],new:"..",hot,typing}  tag "TEXT"  sprite{name,x,y} (Funktion -> spr)   at = Satzindex, ab dem das Neue erscheint
@@ -39,6 +39,7 @@ def split(l):
         if ch in '.?!': out.append(cur.strip()); cur=''
     return out+([cur.strip()] if cur.strip() else [])
 def audio(st,pi_,wav):
+    for l in st['parts'][pi_]['lines']: assert l['scene']['type']=='image' or any(k in l['scene'] for k in('notif','receipt','call','chat')),'Kein Stadtvideo: gezeichnetes Bild (type image) verwenden: '+l['say']
     part=st['parts'][pi_]; rng=np.random.default_rng(st['seed']+pi_); t=0; starts=[]; seg=[]; placed=[]
     for i,l in enumerate(part['lines']):
         t+=l.get('pause',.25 if i==0 else .16); starts.append(t); sents=split(l['say'])
@@ -114,18 +115,12 @@ class Part:
         if ('fn',n) not in s.c and len(im)>6: del s.c[im[0]]
         return s.m(('fn',n),getattr(s.mod,n,None) or getattr(lib,n))
     def foot(s,n,t,dim,blur,z):
-        if n not in s.clips:
-            cap=cv2.VideoCapture(os.path.join(FOOT,f'{n}.mp4')); fr=[]
-            while True:
-                ok,f=cap.read()
-                if not ok: break
-                fr.append(cv2.imencode('.jpg',f,[1,94])[1])
-            assert fr,n
-            if len(s.clips)>1: s.clips.pop(next(iter(s.clips)))
-            s.clips[n]=(fr,cap.get(5) or 30)
-        fr,fps=s.clips[n]; k=int(t*fps*.8)%(2*len(fr)-2); k=k if k<len(fr) else 2*len(fr)-2-k; f=cam(cv2.cvtColor(cv2.imdecode(fr[k],1),cv2.COLOR_BGR2RGB),z,540,960)
-        if blur: f=cv2.resize(cv2.GaussianBlur(cv2.resize(f,(270,480),interpolation=cv2.INTER_AREA),(0,0),blur),(W,H))
-        return cv2.convertScaleAbs(f,alpha=dim)
+        """Gezeichneter Hintergrund hinter Handy-Karten (keine Stadtvideos mehr, Wunsch von Marcel)."""
+        def mk():
+            S,c=base('141B33','070A14'); glow(c,250,420,620,'3E6FA8',.55); glow(c,860,1250,680,'8E4A7E',.45); r=np.random.default_rng(4)
+            for _ in range(16): glow(c,r.uniform(0,W),r.uniform(0,H),r.uniform(50,130),['FFC070','9AB8FF','C6FF3D'][int(r.integers(0,3))],.16)
+            return arr(S)[...,:3]
+        return cam(s.m(('bg',),mk),1.06+.03*math.sin(t*.5),540+60*math.sin(t*.3),960)
     def rain(s,f,t):
         o=np.zeros((H//2,W//2),np.uint8)
         for x,y,v,l in s.drops: yy=(y+v*t)%(H+100)-50; xx=x-yy*.1; cv2.line(o,(int(xx*4),int(yy*4)),(int((xx-l*.1)*4),int((yy+l)*4)),130,1,cv2.LINE_AA,3)
@@ -134,7 +129,7 @@ class Part:
         i=max(j for j in range(len(s.L)) if s.cut[j]<=t); u=t-s.cut[i]; sc=s.L[i]['scene']; js=json.dumps(sc,sort_keys=True)
         at=[g for g in s.P['seg'] if g['line']==i and g['sent']==sc.get('at',0)][0]['words'][0][1]-.08; v=t-at if 'at' in sc else u; v0=v+(.12 if i==0 and 'at' not in sc else 0)
         ui=any(k in sc for k in('receipt','call','chat'))
-        if sc['type']=='footage': f=s.foot(sc['clip'],t if ui else u+sc.get('off',0),sc.get('dim',.42 if ui else .9),sc.get('blur',6 if ui else 0),1.08 if ui else 1.04+.03*u)
+        if sc['type'] in('footage','card'): f=s.foot(None,t if ui else u+sc.get('off',0),sc.get('dim',.42 if ui else .9),sc.get('blur',6 if ui else 0),1.08 if ui else 1.04+.03*u)
         else:
             n=sc['name']
             if 'swap' in sc and v>=0: n=sc['swap']
