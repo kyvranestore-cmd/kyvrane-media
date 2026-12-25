@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#05060c;font-family:"Inter Display","Inter",sans-serif;color:#F2F2F0}
+  canvas{position:absolute;inset:0}
+  .txt{position:absolute;left:84px;right:84px;opacity:0;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+  .pov{top:300px;font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-3px}
+  .pov small{display:block;font-size:44px;font-weight:600;letter-spacing:6px;color:#C6FF3D;margin-bottom:22px}
+  .clock{top:300px;font-weight:900;font-size:250px;letter-spacing:-12px;line-height:1}
+  .claim{top:560px;font-weight:700;font-size:72px;letter-spacing:-2px}
+  .end{top:250px;text-align:center}
+  .end .big{font-weight:900;font-size:150px;letter-spacing:-6px;line-height:.9}
+  .end .sub{font-weight:600;font-size:52px;margin-top:22px}
+  .cta{position:absolute;left:0;right:0;bottom:330px;text-align:center;font-weight:800;font-size:70px;opacity:0}
+  .cta span{background:#C6FF3D;color:#0E0E0E;padding:8px 26px}
+  .brand{position:absolute;top:150px;left:84px;font-weight:800;font-size:36px;letter-spacing:12px;opacity:.85}
+  .a1{animation:fade 3.3s 0.15s both}.a2{animation:fade 2.6s 3.5s both}.a3{animation:fade 1.9s 6.1s both}
+  .a4{animation:fadeIn 2.6s 8.0s both}.a5{animation:fadeIn 2.0s 8.7s both}
+  @keyframes fade{0%{opacity:0;transform:translateY(30px)}12%{opacity:1;transform:none}86%{opacity:1}100%{opacity:0;transform:translateY(-20px)}}
+  @keyframes fadeIn{0%{opacity:0;transform:translateY(30px)}25%,100%{opacity:1;transform:none}}
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div class="brand">KYVRANE</div>
+<div class="txt pov a1"><small>POV</small>03:47. Die Stadt schläft. Du nicht.</div>
+<div class="txt clock a2">04:58</div><div class="txt claim a2" style="top:580px">Noch zwei Minuten.</div>
+<div class="txt pov a3" style="color:#0E0E0E;text-shadow:none">Built before sunrise.</div>
+<div class="txt end a4"><div class="big">NIGHT<br>SHIFT</div><div class="sub">Heavy Hoodie · Drop 001</div></div>
+<div class="cta a5">Kommentier <span>DROP</span></div>
+<script>
+const P = new URLSearchParams(location.search); const BPM = +P.get('bpm') || 136;
+const c = document.getElementById('c'), g = c.getContext('2d'), W = 1080, H = 1920;
+function rnd(s){ return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+const r = rnd(42);
+const stars = Array.from({length:180}, () => [r()*W, r()*H*.55, r()*1.8+.4, r()*6]);
+function makeLayer(n, minH, maxH, base, wMin, wMax){ const b=[]; let x=-40;
+  while(x<W+40){ const w=wMin+r()*(wMax-wMin), h=minH+r()*(maxH-minH); const win=[];
+    for(let yy=base-h+24; yy<base-20; yy+=34) for(let xx=x+14; xx<x+w-18; xx+=26) win.push([xx,yy,r(),r()]);
+    b.push([x,w,h,win]); x+=w+4+r()*10; } return b; }
+const back = makeLayer(0,260,620,1420,90,170), front = makeLayer(0,380,900,1500,120,230);
+const rain = Array.from({length:260}, () => [r()*W, r()*H, 18+r()*30, 1+r()*1.5]);
+const cars = Array.from({length:9}, () => [r(), .4+r()*.8, r()<.5]);
+const mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k));
+const rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+// hoodie (flat design mockup, back view)
+function hoodie(cx, cy, s, a){
+  g.save(); g.globalAlpha=a; g.translate(cx,cy); g.scale(s,s);
+  g.fillStyle='#141414'; g.strokeStyle='#2a2a2a'; g.lineWidth=4;
+  g.beginPath(); g.moveTo(-120,-250); g.quadraticCurveTo(0,-340,120,-250); g.lineTo(260,-170); g.lineTo(330,160); g.lineTo(240,180);
+  g.lineTo(200,-40); g.lineTo(205,280); g.lineTo(-205,280); g.lineTo(-200,-40); g.lineTo(-240,180); g.lineTo(-330,160); g.lineTo(-260,-170); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle='#0d0d0d'; g.beginPath(); g.ellipse(0,-262,96,52,0,0,Math.PI*2); g.fill();
+  g.fillStyle='#1b1b1b'; g.fillRect(-205,250,410,30); g.fillRect(-330,140,92,22); g.fillRect(238,140,92,22);
+  g.fillStyle='#C6FF3D'; g.textAlign='center'; g.font='900 78px "Inter Display"'; g.fillText('NIGHT',0,-60); g.fillText('SHIFT',0,14);
+  g.fillStyle='#F2F2F0'; g.font='600 26px Inter'; g.fillText('BUILT BEFORE SUNRISE',0,62);
+  g.globalAlpha=a*.55; g.font='600 24px Inter'; g.fillText('ENTWURF',0,340);
+  g.restore();
+}
+window.onFrame = t => {
+  const s = t/1000, beatPhase = (s*BPM/60)%1, pulse = 1 + .012*Math.exp(-beatPhase*6) * (s>1.76?1:0);
+  const k = Math.min(1, Math.max(0, (s-4.2)/3.4));          // night -> sunrise
+  g.save(); g.translate(W/2,H/2); g.scale(pulse*(1+s*.006),pulse*(1+s*.006)); g.translate(-W/2,-H/2);
+  const sky = g.createLinearGradient(0,0,0,1500);
+  sky.addColorStop(0, rgb(mix([6,7,20],[40,52,110],k)));
+  sky.addColorStop(.55, rgb(mix([14,12,40],[214,104,120],k)));
+  sky.addColorStop(1, rgb(mix([30,20,60],[255,176,96],k)));
+  g.fillStyle=sky; g.fillRect(-60,-60,W+120,H+120);
+  stars.forEach(([x,y,z,p])=>{ g.globalAlpha=(1-k)*(.4+.6*Math.abs(Math.sin(s*1.3+p))); g.fillStyle='#fff'; g.fillRect(x,y,z,z); });
+  g.globalAlpha=1;
+  if(k>0){ const sy=1500-k*360; const sun=g.createRadialGradient(W*.62,sy,10,W*.62,sy,420);
+    sun.addColorStop(0,`rgba(255,236,190,${k})`); sun.addColorStop(.2,`rgba(255,190,110,${k*.8})`); sun.addColorStop(1,'rgba(255,140,90,0)');
+    g.fillStyle=sun; g.fillRect(0,0,W,H); }
+  const drawL=(L,base,col,par,winA)=>{ L.forEach(([x,w,h,win])=>{ const xx=x-s*par; g.fillStyle=col; g.fillRect(xx,base-h,w,h+600);
+    win.forEach(([wx,wy,on,ph])=>{ const lit = on>.55 && Math.sin(s*.8+ph*40)>-.7 && !(on>.9 && k>.5);
+      if(lit){ g.fillStyle=on>.85?`rgba(198,255,61,${winA})`:`rgba(255,214,150,${winA})`; g.fillRect(wx-s*par,wy,12,18);} }); }); };
+  drawL(back,1420,rgb(mix([12,12,26],[70,50,80],k)),6,.55*(1-k*.6));
+  drawL(front,1500,rgb(mix([6,6,12],[28,20,32],k)),14,.9*(1-k*.5));
+  // street + reflections
+  const st=g.createLinearGradient(0,1500,0,H); st.addColorStop(0,rgb(mix([10,10,16],[60,40,50],k))); st.addColorStop(1,'#050505');
+  g.fillStyle=st; g.fillRect(-60,1500,W+120,H);
+  cars.forEach(([o,v,dir],i)=>{ const x=((o+s*v*.25)%1.3-.15)*W, y=1560+i*28;
+    const col = dir?'255,60,60':'255,245,220'; const gr=g.createLinearGradient(x-160,0,x,0);
+    gr.addColorStop(0,`rgba(${col},0)`); gr.addColorStop(1,`rgba(${col},.85)`); g.fillStyle=gr; g.fillRect(dir?x-160:x,y,160,5); });
+  g.globalAlpha=.35*(1-k); g.fillStyle='#C6FF3D'; g.fillRect(0,1500,W,2); g.globalAlpha=1;
+  // rain
+  g.strokeStyle=`rgba(200,210,255,${.35*(1-k)})`; g.lineWidth=1.5; g.beginPath();
+  rain.forEach(([x,y,l,v])=>{ const yy=(y+s*1400*v)%H, xx=(x-s*90*v+W)%W; g.moveTo(xx,yy); g.lineTo(xx-6,yy+l); }); g.stroke();
+  // hoodie reveal at the end
+  if(s>7.9){ const a=Math.min(1,(s-7.9)/.6); hoodie(W/2, 1060+ (1-a)*60, 1.05, a); }
+  g.restore();
+  // film grain + vignette
+  const vg=g.createRadialGradient(W/2,H/2,500,W/2,H/2,1200); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(0,0,0,.55)');
+  g.fillStyle=vg; g.fillRect(0,0,W,H);
+  const gr2=rnd(1+Math.floor(s*24)); g.fillStyle='rgba(255,255,255,.05)';
+  for(let i=0;i<1400;i++) g.fillRect(gr2()*W, gr2()*H, 2, 2);
+  // flash on drop
+  const fl = Math.max(0, 1-Math.abs(s-7.85)*8); if(fl>0){ g.fillStyle=`rgba(255,255,255,${fl*.7})`; g.fillRect(0,0,W,H); }
+};
+</script>
+</body></html>

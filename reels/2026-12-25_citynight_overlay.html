@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:"Inter Display","Inter",sans-serif;color:#F2F2F0}
+  .brand{position:absolute;top:170px;left:0;right:0;text-align:center;font-weight:800;font-size:34px;letter-spacing:14px;opacity:.9;text-shadow:0 2px 20px rgba(0,0,0,.8)}
+  .t{position:absolute;left:80px;right:80px;top:640px;text-align:center;opacity:0;text-shadow:0 6px 40px rgba(0,0,0,.85),0 2px 6px rgba(0,0,0,.6)}
+  .pov{font-weight:800;font-size:100px;line-height:1.02;letter-spacing:-3px}
+  .pov small{display:block;font-size:46px;letter-spacing:10px;color:#C6FF3D;margin-bottom:26px}
+  .big{font-weight:900;font-size:200px;letter-spacing:-9px;line-height:.86}
+  .sub{font-weight:600;font-size:54px;margin-top:30px;letter-spacing:-1px}
+  .cta{position:absolute;left:0;right:0;top:1290px;text-align:center;font-weight:800;font-size:68px;opacity:0}
+  .cta span{background:#C6FF3D;color:#0E0E0E;padding:8px 26px}
+  .credit{position:absolute;bottom:260px;left:0;right:0;text-align:center;font:500 22px Inter;opacity:.55;text-shadow:0 1px 6px #000}
+</style></head>
+<body>
+<div class="brand">KYVRANE</div>
+<div class="t pov" id="s1"><small>POV</small>03:47.<br>Die Stadt gehört dir.</div>
+<div class="t pov" id="s2">Andere schlafen.</div>
+<div class="t pov" id="s3">Du baust.</div>
+<div class="t" id="s4"><div class="big">NIGHT<br>SHIFT</div><div class="sub">Heavy Hoodie · Drop 001</div></div>
+<div class="cta" id="s5">Kommentier <span>DROP</span></div>
+<div class="credit">Footage: Hallum Creative · CC BY 3.0</div>
+<script>
+const P = new URLSearchParams(location.search); const CUT = +P.get('cut') || 1.76;
+// scene windows in cuts: s1 0-2, s2 2-3, s3 3-4, s4 4-6, s5 4.5-6
+const S = [['s1',0,2],['s2',2,3],['s3',3,4],['s4',4,99],['s5',4.5,99]];
+window.onFrame = t => { const c = t/1000/CUT;
+  S.forEach(([id,a,b]) => { const el = document.getElementById(id);
+    const inK = Math.min(1, Math.max(0,(c-a)/0.18)), outK = Math.min(1, Math.max(0,(b-c)/0.12));
+    const k = Math.min(inK, outK); el.style.opacity = k;
+    el.style.transform = `translateY(${(1-inK)*40}px) scale(${1 + (1-inK)*0.06})`; }); };
+</script>
+</body></html>
