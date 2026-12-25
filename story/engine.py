@@ -45,7 +45,7 @@ def audio(st,pi_,wav):
         t+=l.get('pause',.25 if i==0 else .16); starts.append(t); sents=split(l['say'])
         full=None
         for k,p in enumerate(sents):
-            a=tts(p,st.get('voice','M3'),part.get('speed',1.12)); d=len(a)/SR
+            a=tts(p,open(os.path.join(HERE,'VOICE')).read().strip(),part.get('speed',1.12)); d=len(a)/SR
             if k: t+=.16
             placed.append((t,a)); ws=p.split(); w=np.array([len(x)+1.5+(2 if x[-1] in ',:' else 0) for x in ws],float)
             e=t+np.concatenate([[0],np.cumsum(w)/w.sum()])*(d-.04); seg.append(dict(line=i,sent=k,words=[[ws[j],float(e[j]),float(e[j+1])] for j in range(len(ws))])); t+=d
@@ -90,6 +90,11 @@ def audio(st,pi_,wav):
     o=vo[:,None]*.95+mu; o*=np.minimum(1,(T-tt)/.5)[:,None]; o=np.tanh(o*1.05); o=o/np.abs(o).max()*.95
     with wave.open(wav,'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((o*32767).astype('<i2').tobytes())
     return dict(starts=starts,seg=seg,T=T)
+def hud(h):
+    S,c=surf(760,170); st=float(h.get('stand',1)); rgb(c,'000000',.55); rr(c,0,0,760,150 if h.get('text') else 108,20); c.fill(); rgb(c,'FFFFFF',.25); rr(c,24,78,712,16,8); c.fill(); rgb(c,'C6FF3D' if st>.35 else 'FF5A4A'); rr(c,24,78,max(16,712*st),16,8); c.fill()
+    im=pil(S); d=ImageDraw.Draw(im); d.text((24,14),h['titel'],font=fit(h['titel'],50,712),fill='white')
+    if h.get('text'): d.text((24,102),h['text'],font=F(34,'Bold'),fill=(255,206,90))
+    return spr(im)
 def cam(im,z,cx,cy): return cv2.warpAffine(im,np.float32([[z,0,cx*(1-z)],[0,z,cy*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
 class Part:
     def __init__(s,st,i,plan,mod):
@@ -152,6 +157,8 @@ class Part:
             if v>0: blend(f,s.fn(r['name']),r['x'],r['y']-(1-back(v/.4))*500,ease(v/.12))
         if 'tag' in sc: g=s.m(('t',sc['tag']),lambda:tag(sc['tag'])); blend(f,g,540-g[0].shape[1]/2,270,ease(u/.2),.7+.3*back(u/.35))
         f=cv2.multiply(f,s.VG,scale=1/255)
+        h=s.L[i].get('hud')
+        if h: blend(f,s.m(('hud',json.dumps(h,sort_keys=True)),lambda:hud(h)),50,205,ease(u/.15))
         if i and u<.1 and sc['type']=='image': f=cv2.convertScaleAbs(f,alpha=1,beta=int(60*(1-u/.1)))
         blend(f,s.no,540-s.no[0].shape[1]/2,150,.9)
         LE=s.P['seg'][-1]['words'][-1][2]+.2

@@ -14,3 +14,12 @@ Oben (y 0 bis 230) nichts Wichtiges zeichnen: dort sitzt das Schild "TEIL x/y".
 - KEINE Stadt- oder Drohnenvideos mehr. Jede Zeile bekommt ein gezeichnetes Bild, das zur Geschichte passt. Handy-Szenen: "type":"card". Damit entfaellt auch die Footage-Zeile in der Caption.
 - Die Stimme in der Caption immer als KI-generiert nennen.
 - Sprechtempo 1.06 gefaellt ihm.
+- STIMME: gilt immer aus der Datei story/VOICE (nicht aus JSON oder Aufgabenbeschreibung). M3 klang ihm zu weich ("wie ein Opfer"). Er mag die typische Shorts-Erzaehlstimme: klar, trocken, fast ohne Melodie, etwa 120 Hz, 3 Woerter pro Sekunde, sehr kurze Pausen.
+- SPANNUNG: die Storys sollen cooler und spannender sein. Vorbild ist das Prinzip der Shorts, die er mag (Prinzip nutzen, nie Figuren, Handlung oder Texte uebernehmen):
+  - Erster Satz = verrueckte Situation mit konkreter Zahl oder Uhrzeit, sofort mitten in der Action. Keine Vorgeschichte.
+  - Es gibt ein klares Ziel, einen Gegner und eine tickende Uhr. Wer gewinnt, bleibt bis zum letzten Part offen.
+  - Alle 2 bis 3 Saetze passiert etwas Neues: Hindernis, Ueberraschung oder Trick. Saetze oft nur 3 bis 8 Woerter.
+  - Trockener Humor und eine coole, unerwartete Hauptfigur. Der Trick, der am Ende gewinnt, wird frueh nebenbei gezeigt.
+  - Gern Verfolgung, Wette, Duell, Coup, Flucht, Rennen, Autos, Technik, verrueckte Alltagslagen. Weniger Weinen und Ruehrung.
+  - Bilder: hellere, kraeftige Farben, wechselnde Blickwinkel (nah, weit, von hinten), auch Tagszenen. Keine echten Automarken oder Logos zeichnen oder nennen.
+  - "hud" in einer Zeile zeigt oben links einen Spielstand: {"hud":{"titel":"NOCH 8 MINUTEN","stand":0.6,"text":"VORSPRUNG 25 M"}} (stand 0 bis 1 = Balken). In spannenden Szenen nutzen.
