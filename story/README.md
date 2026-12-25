@@ -24,3 +24,4 @@ Oben (y 0 bis 230) nichts Wichtiges zeichnen: dort sitzt das Schild "TEIL x/y".
   - Bilder: hellere, kraeftige Farben, wechselnde Blickwinkel (nah, weit, von hinten), auch Tagszenen. Keine echten Automarken oder Logos zeichnen oder nennen.
   - "hud" in einer Zeile zeigt oben links einen Spielstand: {"hud":{"titel":"NOCH 8 MINUTEN","stand":0.6,"text":"VORSPRUNG 25 M"}} (stand 0 bis 1 = Balken). In spannenden Szenen nutzen.
 - Mit "hud" muss auch y 262 bis 420 frei bleiben.
+- Marcel hat sich am 26.12.2026 nach Hoerproben fuer die Stimme M1 entschieden. Nicht ohne seinen Wunsch wechseln.
