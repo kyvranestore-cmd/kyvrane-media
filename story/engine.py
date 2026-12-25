@@ -158,7 +158,7 @@ class Part:
         if 'tag' in sc: g=s.m(('t',sc['tag']),lambda:tag(sc['tag'])); blend(f,g,540-g[0].shape[1]/2,270,ease(u/.2),.7+.3*back(u/.35))
         f=cv2.multiply(f,s.VG,scale=1/255)
         h=s.L[i].get('hud')
-        if h: blend(f,s.m(('hud',json.dumps(h,sort_keys=True)),lambda:hud(h)),50,205,ease(u/.15))
+        if h: blend(f,s.m(('hud',json.dumps(h,sort_keys=True)),lambda:hud(h)),160,262,ease(u/.15))
         if i and u<.1 and sc['type']=='image': f=cv2.convertScaleAbs(f,alpha=1,beta=int(60*(1-u/.1)))
         blend(f,s.no,540-s.no[0].shape[1]/2,150,.9)
         LE=s.P['seg'][-1]['words'][-1][2]+.2
