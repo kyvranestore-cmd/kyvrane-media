@@ -1,0 +1,5 @@
+*.wav
+*.plan.json
+*_sheet.png
+__pycache__/
+story/stories/*.mp4

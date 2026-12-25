@@ -1,0 +1,34 @@
+{"id":"2026-12-25_hoodie","voice":"M3","seed":20261225,"parts":[
+{"speed":1.06,"end":"TEIL 2","lines":[
+{"say":"Um drei Uhr nachts überweist mir ein Fremder fünfzigtausend Euro.","scene":{"type":"footage","clip":"night_city_charlotte_45","notif":{}}},
+{"say":"Im Verwendungszweck steht nur: Danke für damals.","scene":{"type":"footage","clip":"night_city_charlotte_45","receipt":{"title":"Gutschrift","big":"+50.000,00 €","row":["Von","Unbekannt"],"label":"Verwendungszweck","value":"„Danke für damals.“"}}},
+{"say":"Ich denke sofort an Betrug und rufe bei der Bank an.","scene":{"type":"footage","clip":"night_city_charlotte_105","call":{"name":"Bank-Hotline","status":"wird angerufen …"}}},
+{"say":"Aber die sagen: Das Geld ist echt.","scene":{"type":"footage","clip":"night_city_charlotte_105","call":{"name":"Bank-Hotline","status":"Antwort der Bank","result":"Das Geld ist echt"}}},
+{"say":"Dann kommt eine Nachricht. Du erinnerst dich nicht an mich, oder?","scene":{"type":"footage","clip":"night_city_charlotte_145","at":1,"chat":{"name":"Unbekannte Nummer","new":"Du erinnerst dich nicht an mich, oder?"}}},
+{"say":"Vor neun Jahren hatte ich Nachtschicht an der Tankstelle.","pause":0.35,"scene":{"type":"image","name":"empty_station","tag":"VOR 9 JAHREN","rain":true}},
+{"say":"Da stand ein Typ im Regen. Kein Geld, keine Jacke.","scene":{"type":"image","name":"person_station","rain":true,"zoom":0.05,"cx":640,"cy":960}},
+{"say":"Ich habe ihm zwanzig Euro gegeben. Und meinen Hoodie.","scene":{"type":"image","name":"flatlay","sprite":{"name":"note","x":560,"y":930}}},
+{"say":"Er schreibt: Damit bin ich zu meinem Vorstellungsgespräch gefahren.","scene":{"type":"footage","clip":"night_city_charlotte_145","chat":{"name":"Unbekannte Nummer","old":["Du erinnerst dich nicht an mich, oder?"],"new":"Damit bin ich zu meinem Vorstellungsgespräch gefahren."}}},
+{"say":"Heute gehört mir die Firma.","boom":true,"scene":{"type":"footage","clip":"night_city_charlotte_85"}},
+{"say":"Dann schreibt er noch einen Satz.","scene":{"type":"footage","clip":"night_city_charlotte_145","chat":{"name":"Unbekannte Nummer","typing":true}}},
+{"say":"Schau mal aus dem Fenster.","pause":0.5,"mute":true,"scene":{"type":"footage","clip":"night_city_charlotte_145","chat":{"name":"Unbekannte Nummer","new":"Schau mal aus dem Fenster.","hot":true}}},
+{"say":"Unten steht ein Auto. Und er trägt meinen Hoodie.","pause":0.45,"boom":true,"scene":{"type":"image","name":"window_street","swap":"street_wave","at":1,"cx":330,"cy":1000}}]},
+{"speed":1.06,"end":"TEIL 3","lines":[
+{"say":"Der Fremde mit den fünfzigtausend Euro steht vor meinem Haus.","scene":{"type":"image","name":"street_wave","cx":330,"cy":1000}},
+{"say":"Ich gehe runter. Meine Hände zittern.","scene":{"type":"image","name":"hallway","zoom":0.07}},
+{"say":"Er sagt: Neun Jahre habe ich dich gesucht.","scene":{"type":"image","name":"two_street","cx":520,"cy":1000}},
+{"say":"Dann gibt er mir einen Schlüssel. Mit einer Adresse, die ich kenne.","scene":{"type":"image","name":"key"}},
+{"say":"Es ist die alte Tankstelle.","boom":true,"scene":{"type":"image","name":"closed_station","rain":true}},
+{"say":"Und er sagt: Steig ein. Das Geld war nicht das Geschenk.","pause":0.4,"mute":true,"scene":{"type":"image","name":"two_street","zoom":0.05,"cx":330,"cy":950}}]},
+{"speed":1.05,"end":"ENDE. FOLGEN FÜR MEHR","lines":[
+{"say":"Er hat gesagt, das Geld war nicht das Geschenk.","scene":{"type":"footage","clip":"night_city_charlotte_65"}},
+{"say":"Wir fahren durch die leere Stadt. Keiner sagt ein Wort.","scene":{"type":"footage","clip":"night_city_charlotte_25"}},
+{"say":"Die Tankstelle ist seit Jahren zu. Er sagt: Schließ auf.","scene":{"type":"image","name":"closed_station","swap":"key","at":1,"rain":true}},
+{"say":"Das Licht geht an. Und alles hängt voller Hoodies.","pause":0.4,"boom":true,"scene":{"type":"image","name":"shop_dark","swap":"shop","at":0}},
+{"say":"In jeder Tasche steckt ein Zwanziger.","scene":{"type":"image","name":"flatlay","sprite":{"name":"note","x":330,"y":800}}},
+{"say":"Er sagt: Jede Nacht kommt hier jemand vorbei, der nichts hat.","scene":{"type":"image","name":"person_station","rain":true,"cx":640,"cy":960}},
+{"say":"Und der bekommt genau das, was du mir gegeben hast.","scene":{"type":"image","name":"shop_two"}},
+{"say":"Ich frage: Und die fünfzigtausend?","scene":{"type":"image","name":"shop_two","zoom":0.05,"cx":740,"cy":750}},
+{"say":"Er grinst. Das ist dein Jahresgehalt.","scene":{"type":"image","name":"shop_two","zoom":0.05,"cx":330,"cy":750}},
+{"say":"Du hast ab morgen wieder Nachtschicht.","pause":0.45,"mute":true,"boom":true,"scene":{"type":"image","name":"shop","zoom":0.03}}]}
+]}
