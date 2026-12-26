@@ -1,0 +1,763 @@
+{
+ "id": "2026-12-26_eiswagen",
+ "voice": "M1",
+ "seed": 2612262,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Meine Oma ist vierundsiebzig. In sechzig Sekunden fährt sie ein Rennen gegen fünfhundert PS.",
+     "scene": {
+      "type": "image",
+      "name": "startline",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "In einem Eiswagen.",
+     "scene": {
+      "type": "image",
+      "name": "van_hero"
+     },
+     "boom": true
+    },
+    {
+     "say": "Neben uns steht Viktor. Roter Sportwagen, weißer Anzug, kein Helm. Wegen der Frisur.",
+     "scene": {
+      "type": "image",
+      "name": "viktor_h"
+     }
+    },
+    {
+     "say": "Ihm gehört das große Hotel am See. Und die Seilbahn. Und jetzt will er auch noch unseren Platz.",
+     "scene": {
+      "type": "image",
+      "name": "hotel",
+      "zoom": 0.03
+     }
+    },
+    {
+     "say": "Dort verkauft Oma seit vierzig Jahren Eis. Viktor will da seinen Champagner verkaufen.",
+     "scene": {
+      "type": "image",
+      "name": "platz"
+     }
+    },
+    {
+     "say": "Also gibt es eine Wette. Wer zuerst oben am Pass ist, bekommt den Platz. Für immer.",
+     "scene": {
+      "type": "image",
+      "name": "route"
+     }
+    },
+    {
+     "say": "Zwölf Kilometer. Sechsundzwanzig Kurven. Die Straße ist heute nur für uns gesperrt.",
+     "scene": {
+      "type": "image",
+      "name": "route",
+      "zoom": 0.06,
+      "cx": 600,
+      "cy": 600
+     }
+    },
+    {
+     "say": "Viktor lacht. Er sagt: Rosa, wenn auch nur eine Kugel von deinem Eis vor mir oben ist, gehört der Platz dir.",
+     "scene": {
+      "type": "image",
+      "name": "duell"
+     }
+    },
+    {
+     "say": "Oma sagt: Schreib das auf. Und er schreibt es auf. Auf eine Serviette. Mit Unterschrift.",
+     "scene": {
+      "type": "image",
+      "name": "serviette"
+     }
+    },
+    {
+     "say": "Oma schenkt ihm sogar noch eine Box mit Eiswürfeln. Für seinen Champagner.",
+     "scene": {
+      "type": "image",
+      "name": "box"
+     }
+    },
+    {
+     "say": "Den lässt er nämlich schon nach oben bringen. Für seine Siegerfeier.",
+     "scene": {
+      "type": "image",
+      "name": "box",
+      "zoom": 0.06,
+      "cx": 300,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Ich flüstere: Oma, warum bist du so nett zu ihm? Sie sagt: Anschnallen.",
+     "scene": {
+      "type": "image",
+      "name": "cockpit_no"
+     }
+    },
+    {
+     "say": "Zwölf Uhr. Die Flagge fällt.",
+     "scene": {
+      "type": "image",
+      "name": "flagge"
+     },
+     "boom": true
+    },
+    {
+     "say": "Viktor ist weg. Einfach weg. Ich sehe nur noch Staub.",
+     "scene": {
+      "type": "image",
+      "name": "staub"
+     }
+    },
+    {
+     "say": "Unser Eiswagen macht: Klingeling. Und rollt los. Mit dreißig.",
+     "scene": {
+      "type": "image",
+      "name": "van_road"
+     },
+     "hud": {
+      "titel": "NOCH 12 KILOMETER",
+      "stand": 1,
+      "text": "TEMPO: 30"
+     }
+    },
+    {
+     "say": "Nach zwei Minuten hat Viktor schon drei Kurven Vorsprung.",
+     "scene": {
+      "type": "image",
+      "name": "kurven"
+     },
+     "hud": {
+      "titel": "NOCH 11 KILOMETER",
+      "stand": 0.9,
+      "text": "VIKTOR FÜHRT"
+     }
+    },
+    {
+     "say": "Da reißt Oma das Lenkrad herum. Runter von der Straße. Rein in den Wald.",
+     "scene": {
+      "type": "image",
+      "name": "wald"
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich schreie: Das ist ein Wanderweg! Sie schreit: Das ist eine Abkürzung!",
+     "scene": {
+      "type": "image",
+      "name": "cockpit_oh"
+     }
+    },
+    {
+     "say": "Äste knallen gegen die Scheibe. Hinten fliegen die Waffeln durch den Wagen.",
+     "scene": {
+      "type": "image",
+      "name": "waffeln"
+     }
+    },
+    {
+     "say": "Dann sehe ich die Brücke. Altes Holz. Und darunter vierzig Meter nichts.",
+     "scene": {
+      "type": "image",
+      "name": "bruecke",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Davor steht ein Schild. Höchstens zwei Tonnen.",
+     "scene": {
+      "type": "image",
+      "name": "schild"
+     }
+    },
+    {
+     "say": "Ich frage: Oma, was wiegen wir? Sie sagt: Zwei Komma drei.",
+     "scene": {
+      "type": "image",
+      "name": "cockpit_on"
+     },
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Wir stehen mit einem Eiswagen vor einer Brücke, die uns nicht trägt.",
+     "scene": {
+      "type": "image",
+      "name": "bruecke"
+     }
+    },
+    {
+     "say": "Dreihundert Kilo zu viel. Und Viktor rast oben auf der Straße davon.",
+     "scene": {
+      "type": "image",
+      "name": "kurven",
+      "zoom": 0.06,
+      "cy": 600
+     },
+     "hud": {
+      "titel": "NOCH 9 KILOMETER",
+      "stand": 0.75,
+      "text": "VIKTOR FÜHRT"
+     }
+    },
+    {
+     "say": "Oma reißt die Klappe auf. Sie brüllt in den Wald: Eis umsonst!",
+     "scene": {
+      "type": "image",
+      "name": "klappe"
+     },
+     "boom": true
+    },
+    {
+     "say": "Drei Sekunden Stille. Dann raschelt es im Gebüsch.",
+     "scene": {
+      "type": "image",
+      "name": "busch"
+     },
+     "mute": true
+    },
+    {
+     "say": "Eine Wandergruppe. Zweiundzwanzig Rentner mit Stöcken. Sie essen nicht. Sie vernichten.",
+     "scene": {
+      "type": "image",
+      "name": "rentner"
+     }
+    },
+    {
+     "say": "Erdbeere weg. Schokolade weg. Den Rest schleppen sie in ihren Rucksäcken davon.",
+     "scene": {
+      "type": "image",
+      "name": "sorten"
+     }
+    },
+    {
+     "say": "Sogar die alte Kühltruhe tragen sie raus. Vier Minuten, dann ist der Wagen leer.",
+     "scene": {
+      "type": "image",
+      "name": "truhe"
+     }
+    },
+    {
+     "say": "Nur das Fach mit Zitrone war schon vorher leer. Ich wundere mich kurz.",
+     "scene": {
+      "type": "image",
+      "name": "sorten",
+      "zoom": 0.12,
+      "cx": 850,
+      "cy": 820
+     }
+    },
+    {
+     "say": "Dann rollen wir auf die Brücke. Ganz langsam.",
+     "scene": {
+      "type": "image",
+      "name": "bruecke_v"
+     },
+     "hud": {
+      "titel": "BRÜCKE: NOCH 30 METER",
+      "stand": 0.6,
+      "text": "GEWICHT: KNAPP"
+     }
+    },
+    {
+     "say": "Das Holz knarrt. Ein Brett bricht. Ich sehe es fallen. Sehr lange.",
+     "scene": {
+      "type": "image",
+      "name": "brett"
+     }
+    },
+    {
+     "say": "Ich halte die Luft an. Oma summt.",
+     "scene": {
+      "type": "image",
+      "name": "cockpit_oh"
+     }
+    },
+    {
+     "say": "Noch zehn Meter. Noch fünf. Drüben!",
+     "scene": {
+      "type": "image",
+      "name": "bruecke_v",
+      "zoom": 0.08,
+      "cx": 700
+     },
+     "hud": {
+      "titel": "BRÜCKE: NOCH 5 METER",
+      "stand": 0.1
+     }
+    },
+    {
+     "say": "Wir schießen aus dem Wald zurück auf die Straße. Und vor uns ist: nichts.",
+     "scene": {
+      "type": "image",
+      "name": "leer"
+     }
+    },
+    {
+     "say": "Kein Sportwagen. Kein Staub. Zwanzig Kurven gespart. Wir sind vorn!",
+     "scene": {
+      "type": "image",
+      "name": "van_road"
+     },
+     "boom": true,
+     "hud": {
+      "titel": "NOCH 5 KILOMETER",
+      "stand": 0.42,
+      "text": "WIR FÜHREN!"
+     }
+    },
+    {
+     "say": "Genau vier Sekunden lang bin ich glücklich.",
+     "scene": {
+      "type": "image",
+      "name": "ich_h"
+     }
+    },
+    {
+     "say": "Dann taucht im Spiegel ein roter Punkt auf. Er wird sehr schnell größer.",
+     "scene": {
+      "type": "image",
+      "name": "spiegel",
+      "zoom": 0.08,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Viktor hupt. Er will vorbei. Aber Oma fährt genau in der Mitte.",
+     "scene": {
+      "type": "image",
+      "name": "jagd"
+     }
+    },
+    {
+     "say": "Links zu. Rechts zu. Vierundsiebzig Jahre, und sie fährt wie ein Türsteher.",
+     "scene": {
+      "type": "image",
+      "name": "oma_a"
+     }
+    },
+    {
+     "say": "Da greift Viktor zum Telefon. Er sagt nur drei Worte: Macht es zu.",
+     "scene": {
+      "type": "image",
+      "name": "viktor_tel"
+     },
+     "mute": true
+    },
+    {
+     "say": "Vor uns liegt der Tunnel. Und zwei Männer schieben gerade eine Stange davor. Aus Stahl.",
+     "scene": {
+      "type": "image",
+      "name": "tunnel"
+     }
+    },
+    {
+     "say": "Höhe: zwei Meter fünfzig. Wir haben eine Eistüte auf dem Dach. Damit sind wir vier Meter hoch.",
+     "scene": {
+      "type": "image",
+      "name": "tunnel",
+      "zoom": 0.06,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Und Oma bremst nicht.",
+     "scene": {
+      "type": "image",
+      "name": "oma_a",
+      "zoom": 0.12
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Auf unserem Dach steht eine riesige Eistüte aus Plastik. Und in vier Sekunden kommt eine Stange aus Stahl.",
+     "scene": {
+      "type": "image",
+      "name": "tunnel_v",
+      "zoom": 0.05
+     },
+     "hud": {
+      "titel": "NOCH 4 SEKUNDEN",
+      "stand": 0.2
+     }
+    },
+    {
+     "say": "Ich schreie: Oma, wir sind zu hoch! Sie sagt: Zieh mal den roten Hebel.",
+     "scene": {
+      "type": "image",
+      "name": "hebel"
+     }
+    },
+    {
+     "say": "Ich ziehe. Es macht: Klack.",
+     "scene": {
+      "type": "image",
+      "name": "hebel",
+      "zoom": 0.14,
+      "cx": 640,
+      "cy": 850
+     }
+    },
+    {
+     "say": "Die Tüte löst sich vom Dach. Und fliegt.",
+     "scene": {
+      "type": "image",
+      "name": "flug"
+     },
+     "boom": true
+    },
+    {
+     "say": "Wir passen durch. Mit zwei Fingern Luft.",
+     "scene": {
+      "type": "image",
+      "name": "durch"
+     }
+    },
+    {
+     "say": "Und die Tüte? Die landet mitten auf Viktors Motorhaube.",
+     "scene": {
+      "type": "image",
+      "name": "einhorn"
+     },
+     "boom": true
+    },
+    {
+     "say": "Sein Sportwagen sieht jetzt aus wie ein Einhorn. Ein sehr wütendes Einhorn.",
+     "scene": {
+      "type": "image",
+      "name": "einhorn",
+      "zoom": 0.07,
+      "cx": 700
+     }
+    },
+    {
+     "say": "Er sieht nichts mehr. Er muss anhalten. Wir haben zwei Minuten Vorsprung.",
+     "scene": {
+      "type": "image",
+      "name": "viktor_a"
+     },
+     "hud": {
+      "titel": "NOCH 4 KILOMETER",
+      "stand": 0.33,
+      "text": "VORSPRUNG: 2 MINUTEN"
+     }
+    },
+    {
+     "say": "Ich frage: Seit wann haben wir so einen Hebel? Oma sagt: Seit gestern.",
+     "scene": {
+      "type": "image",
+      "name": "cockpit_oh"
+     }
+    },
+    {
+     "say": "Seit gestern? Da merke ich zum ersten Mal: Oma hat einen Plan.",
+     "scene": {
+      "type": "image",
+      "name": "ich_o"
+     }
+    },
+    {
+     "say": "Nach dem Tunnel wird es steil. Der Motor stöhnt. Fünfzig. Vierzig. Dreißig.",
+     "scene": {
+      "type": "image",
+      "name": "steil"
+     },
+     "hud": {
+      "titel": "NOCH 3 KILOMETER",
+      "stand": 0.25,
+      "text": "TEMPO: 30"
+     }
+    },
+    {
+     "say": "Neben uns überholt ein Radfahrer. Er grüßt freundlich.",
+     "scene": {
+      "type": "image",
+      "name": "rad"
+     }
+    },
+    {
+     "say": "Dann kommt Rauch. Die Nadel steht auf Rot. Das Kühlwasser ist weg.",
+     "scene": {
+      "type": "image",
+      "name": "nadel"
+     }
+    },
+    {
+     "say": "Oma sagt: Was haben wir noch, das flüssig ist? Ich schaue nach hinten. Himbeersirup.",
+     "scene": {
+      "type": "image",
+      "name": "sirup"
+     }
+    },
+    {
+     "say": "Also kippe ich acht Liter Himbeersirup in den Kühler.",
+     "scene": {
+      "type": "image",
+      "name": "kuehler"
+     }
+    },
+    {
+     "say": "Es zischt. Es blubbert. Es riecht nach Kindergeburtstag. Und der Motor läuft!",
+     "scene": {
+      "type": "image",
+      "name": "kuehler",
+      "zoom": 0.07,
+      "cy": 700
+     },
+     "boom": true
+    },
+    {
+     "say": "Noch zwei Kilometer. Ich sehe schon die Fahnen am Pass.",
+     "scene": {
+      "type": "image",
+      "name": "gipfel_fern"
+     },
+     "hud": {
+      "titel": "NOCH 2 KILOMETER",
+      "stand": 0.17,
+      "text": "WIR FÜHREN"
+     }
+    },
+    {
+     "say": "Dann höre ich ihn. Fünfhundert PS. Und sehr viel Wut.",
+     "scene": {
+      "type": "image",
+      "name": "spiegel",
+      "zoom": 0.12,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Viktor schießt an uns vorbei. Die Tüte steckt noch in der Haube. Er winkt sogar.",
+     "scene": {
+      "type": "image",
+      "name": "ueberholt"
+     },
+     "boom": true,
+     "hud": {
+      "titel": "NOCH 2 KILOMETER",
+      "stand": 0.17,
+      "text": "VIKTOR FÜHRT"
+     }
+    },
+    {
+     "say": "Dann macht unser Motor ein letztes Geräusch. Plopp.",
+     "scene": {
+      "type": "image",
+      "name": "plopp"
+     },
+     "mute": true
+    },
+    {
+     "say": "Stille. Wir rollen. Aber rückwärts.",
+     "scene": {
+      "type": "image",
+      "name": "rueck"
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Unser Eiswagen rollt rückwärts den Berg hinunter. Und meine Oma sucht in Ruhe ihre Brille.",
+     "scene": {
+      "type": "image",
+      "name": "rueck",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Ich ziehe die Handbremse. Jetzt habe ich sie in der Hand.",
+     "scene": {
+      "type": "image",
+      "name": "handbremse"
+     }
+    },
+    {
+     "say": "Hinter uns kommt eine Kurve. Hinter der Kurve kommt Luft.",
+     "scene": {
+      "type": "image",
+      "name": "kurve_luft"
+     },
+     "hud": {
+      "titel": "NOCH 40 METER",
+      "stand": 0.2,
+      "text": "BREMSE: KAPUTT"
+     }
+    },
+    {
+     "say": "Oma dreht am Lenkrad. Nur ein kleines Stück. Und wir landen weich im Heu.",
+     "scene": {
+      "type": "image",
+      "name": "heu"
+     },
+     "boom": true
+    },
+    {
+     "say": "Zwölf Uhr vierunddreißig. Zwei Kilometer vor dem Ziel. Das Rennen ist vorbei.",
+     "scene": {
+      "type": "image",
+      "name": "uhr"
+     }
+    },
+    {
+     "say": "Ich sage: Es tut mir leid, Oma. Wir haben alles verloren.",
+     "scene": {
+      "type": "image",
+      "name": "ich_s"
+     }
+    },
+    {
+     "say": "Oma schaut auf ihre Uhr. Sie grinst. Sie sagt: Perfekt.",
+     "scene": {
+      "type": "image",
+      "name": "oma_h"
+     },
+     "boom": true
+    },
+    {
+     "say": "Ein Traktor nimmt uns mit nach oben. Wir sitzen auf dem Anhänger. Zwischen zwei Ziegen.",
+     "scene": {
+      "type": "image",
+      "name": "traktor"
+     }
+    },
+    {
+     "say": "Oben läuft schon Musik. Viktor steht auf seinem Autodach und feiert. Die Tüte steckt immer noch.",
+     "scene": {
+      "type": "image",
+      "name": "feier"
+     }
+    },
+    {
+     "say": "Er ruft: Rosa! Der Platz gehört mir!",
+     "scene": {
+      "type": "image",
+      "name": "viktor_h"
+     }
+    },
+    {
+     "say": "Oma sagt: Frag erst mal die Schiedsrichterin.",
+     "scene": {
+      "type": "image",
+      "name": "oma_h"
+     }
+    },
+    {
+     "say": "Das ist unsere Bürgermeisterin. Sie sitzt im Liegestuhl. Und sie isst ein Eis.",
+     "scene": {
+      "type": "image",
+      "name": "liege"
+     }
+    },
+    {
+     "say": "Zitrone.",
+     "scene": {
+      "type": "image",
+      "name": "zitrone"
+     },
+     "boom": true,
+     "mute": true
+    },
+    {
+     "say": "Viktor wird blass. Er fragt: Woher haben Sie das?",
+     "scene": {
+      "type": "image",
+      "name": "viktor_o"
+     }
+    },
+    {
+     "say": "Sie sagt: Das kam um zwölf Uhr zwanzig mit Ihrer Seilbahn. Zusammen mit Ihrem Champagner.",
+     "scene": {
+      "type": "image",
+      "name": "seilbahn"
+     }
+    },
+    {
+     "say": "Die Box mit den Eiswürfeln. Omas Geschenk. Ganz unten lag eine Kugel Zitrone.",
+     "scene": {
+      "type": "image",
+      "name": "box_auf"
+     },
+     "boom": true
+    },
+    {
+     "say": "Viktor hat sie selbst hochgeschickt. Mit seiner eigenen Seilbahn. Auf seine eigene Rechnung.",
+     "scene": {
+      "type": "image",
+      "name": "seilbahn",
+      "zoom": 0.06,
+      "cx": 400,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Oma holt die Serviette raus. Nur eine Kugel vor mir oben, und der Platz gehört dir. Unterschrieben: Viktor.",
+     "scene": {
+      "type": "image",
+      "name": "serviette",
+      "zoom": 0.045
+     }
+    },
+    {
+     "say": "Ich frage: Und das ganze Rennen? Die Brücke? Der Tunnel? Der Rauch?",
+     "scene": {
+      "type": "image",
+      "name": "ich_o"
+     }
+    },
+    {
+     "say": "Oma sagt: Mit seinem Auto braucht er zehn Minuten nach oben. Die Seilbahn braucht zwanzig.",
+     "scene": {
+      "type": "image",
+      "name": "route2"
+     }
+    },
+    {
+     "say": "Ich musste gar nicht gewinnen. Ich musste ihn nur ein bisschen aufhalten.",
+     "scene": {
+      "type": "image",
+      "name": "oma_h",
+      "zoom": 0.09
+     }
+    },
+    {
+     "say": "Heute steht Omas Wagen wieder am See. Und Zitrone hat jetzt einen neuen Namen.",
+     "scene": {
+      "type": "image",
+      "name": "platz"
+     }
+    },
+    {
+     "say": "Sie heißt Viktor. Und sie ist ziemlich sauer.",
+     "scene": {
+      "type": "image",
+      "name": "tafel"
+     },
+     "boom": true
+    }
+   ]
+  }
+ ]
+}

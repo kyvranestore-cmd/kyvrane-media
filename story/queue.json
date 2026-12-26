@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-26_eiswagen",
+ "datum": "2026-12-26",
+ "parts": [
+  {
+   "nr": 1,
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-26_eiswagen_teil1.mp4",
+   "caption": "Oma, 74, im Eiswagen gegen 500 PS. Und dann kommt diese Brücke … Teil 1/4. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #rennen #oma",
+   "thumb_offset": 4000
+  },
+  {
+   "nr": 2,
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-26_eiswagen_teil2.mp4",
+   "caption": "300 Kilo zu schwer für die Brücke, und Oma ruft in den Wald: Eis umsonst! Teil 2/4. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #spannung",
+   "thumb_offset": 2500
+  },
+  {
+   "nr": 3,
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-26_eiswagen_teil3.mp4",
+   "caption": "Wofür ist eigentlich der rote Hebel im Eiswagen? Viktor findet es gleich heraus. Teil 3/4. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #wette #eiswagen",
+   "thumb_offset": 2000
+  },
+  {
+   "nr": 4,
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-26_eiswagen_teil4.mp4",
+   "caption": "Das Rennen ist verloren. Warum grinst Oma dann so? Teil 4/4.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist",
+   "thumb_offset": 2500
+  }
+ ]
+}
