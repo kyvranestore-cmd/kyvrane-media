@@ -1,0 +1,696 @@
+{
+ "id": "2026-12-27_aufzug",
+ "seed": 20261227,
+ "voice": "M1",
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Zwölf Minuten vor Mitternacht ruft mich ein Dieb an. Er steckt mit seiner Beute im Aufzug fest.",
+     "scene": {
+      "type": "image",
+      "name": "cam_nico",
+      "zoom": 0.0088
+     },
+     "hud": {
+      "titel": "NOCH 12 MINUTEN",
+      "stand": 1
+     }
+    },
+    {
+     "say": "Dumm für ihn. Ich bin der Mann vom Aufzug-Notruf.",
+     "scene": {
+      "type": "image",
+      "name": "ich_h",
+      "zoom": 0.035
+     },
+     "boom": true
+    },
+    {
+     "say": "Mein Büro liegt im Keller von einem Hochhaus. Vierundzwanzig Stockwerke. Zwei Aufzüge. Und meine Pizza kommt seit einer Stunde nicht.",
+     "scene": {
+      "type": "image",
+      "name": "buero",
+      "zoom": 0.013
+     }
+    },
+    {
+     "say": "Von hier unten steuere ich alles. Licht, Türen, Musik. Sogar die Anzeige.",
+     "scene": {
+      "type": "image",
+      "name": "pult",
+      "zoom": 0.0235
+     }
+    },
+    {
+     "say": "Letzte Woche stand da Stock neunundneunzig. Nur so zum Spaß.",
+     "scene": {
+      "type": "image",
+      "name": "d99",
+      "zoom": 0.027
+     }
+    },
+    {
+     "say": "Auf der Kamera sehe ich einen Mann in Schwarz. Er winkt. Aus seinem Rucksack schaut eine goldene Krone.",
+     "scene": {
+      "type": "image",
+      "name": "cam_nico",
+      "zoom": 0.0178,
+      "cx": 700,
+      "cy": 950
+     }
+    },
+    {
+     "say": "Ich frage: Was machen Sie da? Er sagt: Ich bin der Hausmeister.",
+     "scene": {
+      "type": "image",
+      "name": "nico_h",
+      "zoom": 0.0298
+     }
+    },
+    {
+     "say": "Ich frage: Mit Krone? Er sagt: Karneval.",
+     "scene": {
+      "type": "image",
+      "name": "krone_ruck",
+      "zoom": 0.035
+     }
+    },
+    {
+     "say": "Es ist Oktober.",
+     "scene": {
+      "type": "image",
+      "name": "ich_n",
+      "zoom": 0.035
+     },
+     "boom": true
+    },
+    {
+     "say": "Dazu muss man wissen: Im neunten Stock läuft gerade eine Gala. Zweihundert Gäste. Und eine echte Königskrone. Acht Millionen Euro.",
+     "scene": {
+      "type": "image",
+      "name": "gala",
+      "zoom": 0.0121
+     }
+    },
+    {
+     "say": "Ich greife zum anderen Telefon. Polizei. Da sagt der Mann: Warte. Schau dir erst die Gala an.",
+     "scene": {
+      "type": "image",
+      "name": "hoerer",
+      "zoom": 0.018
+     }
+    },
+    {
+     "say": "Ich öffne die Kamera im Saal. Die Krone liegt in der Vitrine. Da fehlt nichts.",
+     "scene": {
+      "type": "image",
+      "name": "vitrine",
+      "zoom": 0.0231
+     }
+    },
+    {
+     "say": "Zwei Kronen. Eine oben im Glas. Und eine in meinem Aufzug.",
+     "scene": {
+      "type": "image",
+      "name": "zwei",
+      "zoom": 0.0267
+     }
+    },
+    {
+     "say": "Der Mann sagt: Die im Glas ist falsch. Um Mitternacht prüft eine Expertin sie live auf der Bühne. Dann fliegt alles auf.",
+     "scene": {
+      "type": "image",
+      "name": "expertin",
+      "zoom": 0.0062
+     },
+     "hud": {
+      "titel": "NOCH 10 MINUTEN",
+      "stand": 0.83
+     }
+    },
+    {
+     "say": "Ich frage: Und wer hat die echte gestohlen? Er sagt: Der Mann, der dich gleich anruft.",
+     "scene": {
+      "type": "image",
+      "name": "nico_n",
+      "zoom": 0.0232
+     }
+    },
+    {
+     "say": "Ich lache. Dann klingelt mein zweites Telefon.",
+     "scene": {
+      "type": "image",
+      "name": "telefon2",
+      "zoom": 0.0233
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Ich habe zwei Männer am Telefon. Einer hat eine Krone für acht Millionen Euro gestohlen. Und jeder sagt: Der andere war es.",
+     "scene": {
+      "type": "image",
+      "name": "split",
+      "zoom": 0.0149
+     }
+    },
+    {
+     "say": "Leitung eins: Nico. Er steckt im Aufzug fest, zwischen Stock fünf und sechs. Mit Rucksack und Krone.",
+     "scene": {
+      "type": "image",
+      "name": "turm55",
+      "zoom": 0.003
+     }
+    },
+    {
+     "say": "Leitung zwei: Brandt. Chef der Sicherheit. Ruhige Stimme, teure Uhr. Er steht in der Halle, genau vor dem Aufzug.",
+     "scene": {
+      "type": "image",
+      "name": "halle",
+      "zoom": 0.0152
+     }
+    },
+    {
+     "say": "Brandt sagt: Guten Abend. In Ihrem Aufzug sitzt ein Dieb. Fahren Sie ihn bitte zu mir herunter.",
+     "scene": {
+      "type": "image",
+      "name": "brandt_h",
+      "zoom": 0.0089
+     },
+     "hud": {
+      "titel": "NOCH 9 MINUTEN",
+      "stand": 0.75
+     }
+    },
+    {
+     "say": "Klingt vernünftig. Mein Finger liegt schon auf dem Knopf.",
+     "scene": {
+      "type": "image",
+      "name": "knopf",
+      "zoom": 0.0319
+     }
+    },
+    {
+     "say": "Da flüstert Nico: Frag ihn, was ich gestohlen habe.",
+     "scene": {
+      "type": "image",
+      "name": "nico_n",
+      "zoom": 0.032
+     }
+    },
+    {
+     "say": "Also frage ich. Brandt sagt sofort: Die Krone natürlich. Sie ist in seinem Rucksack.",
+     "scene": {
+      "type": "image",
+      "name": "brandt_n",
+      "zoom": 0.022
+     }
+    },
+    {
+     "say": "Mir wird kalt. Denn oben liegt die Krone noch im Glas. Zweihundert Leute schauen sie gerade an.",
+     "scene": {
+      "type": "image",
+      "name": "gala",
+      "zoom": 0.0193
+     },
+     "boom": true
+    },
+    {
+     "say": "Es gibt keinen Alarm. Niemand vermisst etwas. Nur einer kann wissen, dass die im Glas falsch ist. Der, der sie vertauscht hat.",
+     "scene": {
+      "type": "image",
+      "name": "tausch",
+      "zoom": 0.014
+     }
+    },
+    {
+     "say": "Ich nehme den Finger vom Knopf. Ich sage: Tut mir leid. Der Aufzug klemmt.",
+     "scene": {
+      "type": "image",
+      "name": "ich_n",
+      "zoom": 0.0239
+     }
+    },
+    {
+     "say": "Brandt lacht leise. Er sagt: Kein Problem. Ich habe einen Schlüssel.",
+     "scene": {
+      "type": "image",
+      "name": "schluessel",
+      "zoom": 0.0283
+     }
+    },
+    {
+     "say": "Er steckt ihn in die Wand. Und der Aufzug fährt los. Nach unten. Genau zu ihm.",
+     "scene": {
+      "type": "image",
+      "name": "turm4",
+      "zoom": 0.003
+     },
+     "hud": {
+      "titel": "NOCH 5 STOCKWERKE",
+      "stand": 0.8,
+      "text": "BRANDT WARTET UNTEN"
+     },
+     "boom": true
+    },
+    {
+     "say": "Fünf. Vier. Nico ruft: Mach was!",
+     "scene": {
+      "type": "image",
+      "name": "nico_o",
+      "zoom": 0.0178
+     },
+     "hud": {
+      "titel": "NOCH 4 STOCKWERKE",
+      "stand": 0.6,
+      "text": "BRANDT WARTET UNTEN"
+     }
+    },
+    {
+     "say": "Ich drücke alles. Licht aus. Musik an. Türen zu. Nichts hilft. Drei. Zwei.",
+     "scene": {
+      "type": "image",
+      "name": "pult_rot",
+      "zoom": 0.0077
+     },
+     "hud": {
+      "titel": "NOCH 2 STOCKWERKE",
+      "stand": 0.25,
+      "text": "BRANDT WARTET UNTEN"
+     }
+    },
+    {
+     "say": "Also ziehe ich den Stecker. Den großen.",
+     "scene": {
+      "type": "image",
+      "name": "stecker",
+      "zoom": 0.035
+     },
+     "boom": true
+    },
+    {
+     "say": "Der Aufzug bleibt stehen. Einen Meter über Brandts Kopf.",
+     "scene": {
+      "type": "image",
+      "name": "halle_stop",
+      "zoom": 0.0321
+     }
+    },
+    {
+     "say": "Brandt schaut in die Kamera. Er sagt: Kluger Junge. Aber ich weiß, wo du sitzt. Keller. Zimmer vier.",
+     "scene": {
+      "type": "image",
+      "name": "brandt_a",
+      "zoom": 0.017
+     }
+    },
+    {
+     "say": "Dann ist die Halle leer. Und auf meinem Flur geht das Licht an.",
+     "scene": {
+      "type": "image",
+      "name": "flur",
+      "zoom": 0.0312
+     }
+    },
+    {
+     "say": "Ganz langsam bewegt sich meine Türklinke.",
+     "scene": {
+      "type": "image",
+      "name": "klinke",
+      "zoom": 0.0242
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Sechs Minuten vor Mitternacht. Ein Dieb steht vor meiner Tür. Und meine einzige Waffe ist ein Locher.",
+     "scene": {
+      "type": "image",
+      "name": "locher",
+      "zoom": 0.0081
+     },
+     "hud": {
+      "titel": "NOCH 6 MINUTEN",
+      "stand": 0.5
+     }
+    },
+    {
+     "say": "Die Tür geht auf. Ich werfe.",
+     "scene": {
+      "type": "image",
+      "name": "wurf",
+      "zoom": 0.035
+     },
+     "boom": true
+    },
+    {
+     "say": "Der Locher trifft einen Pizzakarton. Dahinter steht der Pizzabote. Er sagt: Einmal Salami?",
+     "scene": {
+      "type": "image",
+      "name": "bote",
+      "zoom": 0.0192
+     }
+    },
+    {
+     "say": "Eine Stunde zu spät. Und trotzdem genau richtig. Denn hinter ihm höre ich Schritte. Schwere Schritte.",
+     "scene": {
+      "type": "image",
+      "name": "flur_b",
+      "zoom": 0.0175
+     }
+    },
+    {
+     "say": "Ich ziehe den Boten rein. Tür zu. Schrank davor. Er fragt: Ist das bei euch immer so?",
+     "scene": {
+      "type": "image",
+      "name": "schrank",
+      "zoom": 0.0206
+     }
+    },
+    {
+     "say": "Brandt schlägt gegen die Tür. Der Schrank wackelt. Und auf meinem Bildschirm steht: Neustart. Noch sechzig Sekunden.",
+     "scene": {
+      "type": "image",
+      "name": "neustart",
+      "zoom": 0.0071
+     },
+     "hud": {
+      "titel": "NOCH 5 MINUTEN",
+      "stand": 0.42
+     }
+    },
+    {
+     "say": "Nico fragt durch den Lautsprecher: Lebst du noch? Ich sage: Ja. Und es gibt Pizza.",
+     "scene": {
+      "type": "image",
+      "name": "pizza",
+      "zoom": 0.0202
+     }
+    },
+    {
+     "say": "Dann sagt Nico etwas Verrücktes. Er sagt: Stell mich laut. So laut es geht.",
+     "scene": {
+      "type": "image",
+      "name": "nico_h",
+      "zoom": 0.0236
+     }
+    },
+    {
+     "say": "Seine Stimme dröhnt durch den ganzen Keller. Brandt! Ich war an deinem Tresor. Ganz oben, Stock vierundzwanzig. Danke für die Krone!",
+     "scene": {
+      "type": "image",
+      "name": "laut",
+      "zoom": 0.0137
+     },
+     "boom": true
+    },
+    {
+     "say": "Vor meiner Tür wird es still. Sehr still.",
+     "scene": {
+      "type": "image",
+      "name": "schrank",
+      "zoom": 0.0428,
+      "cx": 760,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Dann rennt Brandt los. Die Anlage springt wieder an. Er nimmt den zweiten Aufzug. Nach ganz oben. Er muss es mit eigenen Augen sehen.",
+     "scene": {
+      "type": "image",
+      "name": "renn",
+      "zoom": 0.0062
+     },
+     "hud": {
+      "titel": "NOCH 4 MINUTEN",
+      "stand": 0.33
+     }
+    },
+    {
+     "say": "Ich frage: Warum verrätst du ihm das? Nico sagt nur: Iss deine Pizza.",
+     "scene": {
+      "type": "image",
+      "name": "nico_h",
+      "zoom": 0.0237
+     }
+    },
+    {
+     "say": "Kamera zwei. Brandt kommt aus seinem Büro. In der Hand hat er einen silbernen Koffer.",
+     "scene": {
+      "type": "image",
+      "name": "koffer",
+      "zoom": 0.0213
+     }
+    },
+    {
+     "say": "Er steigt wieder ein. Er drückt auf Tiefgarage. Da steht sein Auto.",
+     "scene": {
+      "type": "image",
+      "name": "turm24",
+      "zoom": 0.003
+     },
+     "hud": {
+      "titel": "NOCH 3 MINUTEN",
+      "stand": 0.25,
+      "text": "BRANDT WILL ZUM AUTO"
+     }
+    },
+    {
+     "say": "Moment, sage ich. Wenn die Krone hier in deinem Rucksack ist, was ist dann in seinem Koffer?",
+     "scene": {
+      "type": "image",
+      "name": "ich_o",
+      "zoom": 0.0182
+     }
+    },
+    {
+     "say": "Nico hält seine Krone direkt in die Kamera. Dann bricht er sie in der Mitte durch.",
+     "scene": {
+      "type": "image",
+      "name": "bruch",
+      "zoom": 0.0164
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Ein Mann bricht eine Krone für acht Millionen Euro in zwei Teile. Es knackt. Wie Plastik.",
+     "scene": {
+      "type": "image",
+      "name": "bruch",
+      "zoom": 0.0175
+     }
+    },
+    {
+     "say": "Es ist Plastik. Neun Euro neunundneunzig. Nico sagt: Ich hab dir doch gesagt: Karneval.",
+     "scene": {
+      "type": "image",
+      "name": "preis",
+      "zoom": 0.0186
+     }
+    },
+    {
+     "say": "Die echte Krone lag die ganze Zeit in Brandts Tresor. Aber keiner konnte es beweisen.",
+     "scene": {
+      "type": "image",
+      "name": "tresor",
+      "zoom": 0.0216
+     }
+    },
+    {
+     "say": "Also hat Nico ihm ein Foto geschickt. Er, der Rucksack, eine Krone. Da bekam Brandt Angst. Und hat die echte selbst geholt.",
+     "scene": {
+      "type": "image",
+      "name": "foto",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Jetzt steht er mit ihr in meinem Aufzug. Zwanzig. Neunzehn. Achtzehn. Unten wartet sein Auto.",
+     "scene": {
+      "type": "image",
+      "name": "turm18",
+      "zoom": 0.003
+     },
+     "hud": {
+      "titel": "NOCH 2 MINUTEN",
+      "stand": 0.17,
+      "text": "BRANDT WILL ZUM AUTO"
+     }
+    },
+    {
+     "say": "Ich will ihn anhalten. Nico sagt: Nein. Dann behauptet er einfach, er hat sie gerettet.",
+     "scene": {
+      "type": "image",
+      "name": "nico_n",
+      "zoom": 0.0096
+     },
+     "hud": {
+      "titel": "NOCH 2 MINUTEN",
+      "stand": 0.17,
+      "text": "BRANDT WILL ZUM AUTO"
+     }
+    },
+    {
+     "say": "Der Pizzabote kaut. Er fragt: Kann der nicht woanders aussteigen?",
+     "scene": {
+      "type": "image",
+      "name": "bote_h",
+      "zoom": 0.025
+     }
+    },
+    {
+     "say": "Ich schaue auf meine Knöpfe. Licht. Türen. Musik. Anzeige.",
+     "scene": {
+      "type": "image",
+      "name": "pult",
+      "zoom": 0.0234,
+      "cx": 760,
+      "cy": 1080
+     }
+    },
+    {
+     "say": "Stock neunundneunzig. Nur so zum Spaß.",
+     "scene": {
+      "type": "image",
+      "name": "d99",
+      "zoom": 0.038
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich bremse den Aufzug ganz sanft ab. Im neunten Stock. Aber auf der Anzeige laufen die Zahlen weiter. Acht. Sieben. Sechs.",
+     "scene": {
+      "type": "image",
+      "name": "d6",
+      "zoom": 0.0057
+     },
+     "hud": {
+      "titel": "NOCH 1 MINUTE",
+      "stand": 0.08
+     }
+    },
+    {
+     "say": "Brandt merkt nichts. Drei. Zwei. Eins. Tiefgarage.",
+     "scene": {
+      "type": "image",
+      "name": "brandt_tg",
+      "zoom": 0.011
+     },
+     "hud": {
+      "titel": "NOCH 20 SEKUNDEN",
+      "stand": 0.04
+     }
+    },
+    {
+     "say": "Er ist allein. Er macht den Koffer auf. Nur ganz kurz. Und dann setzt er sie auf.",
+     "scene": {
+      "type": "image",
+      "name": "brandt_kr",
+      "zoom": 0.0212
+     }
+    },
+    {
+     "say": "Mitternacht. Ich drücke: Türen auf.",
+     "scene": {
+      "type": "image",
+      "name": "knopf_auf",
+      "zoom": 0.035
+     },
+     "boom": true
+    },
+    {
+     "say": "Vor ihm ist keine Garage. Vor ihm stehen zweihundert Gäste, eine Expertin und vier Kameras.",
+     "scene": {
+      "type": "image",
+      "name": "enthuellt",
+      "zoom": 0.0173
+     }
+    },
+    {
+     "say": "Keiner sagt ein Wort. Brandt auch nicht. Er hat acht Millionen Euro auf dem Kopf.",
+     "scene": {
+      "type": "image",
+      "name": "brandt_kro",
+      "zoom": 0.0231
+     }
+    },
+    {
+     "say": "Die Expertin schaut auf die Krone im Glas. Dann schaut sie auf Brandt. Sie sagt: Die da ist echt.",
+     "scene": {
+      "type": "image",
+      "name": "exp_zeigt",
+      "zoom": 0.0183
+     }
+    },
+    {
+     "say": "Brandt drückt auf den Knopf. Immer wieder. Ich sage durch den Lautsprecher: Tut mir leid. Der Aufzug klemmt.",
+     "scene": {
+      "type": "image",
+      "name": "knopf_br",
+      "zoom": 0.0164
+     }
+    },
+    {
+     "say": "Später frage ich Nico, wer er eigentlich ist. Er sagt: Versicherung. Ich suche die Krone seit drei Monaten.",
+     "scene": {
+      "type": "image",
+      "name": "ausweis",
+      "zoom": 0.0166
+     }
+    },
+    {
+     "say": "Ich sage: Was für ein Glück, dass du genau bei mir stecken geblieben bist. Er grinst nur.",
+     "scene": {
+      "type": "image",
+      "name": "nico_h",
+      "zoom": 0.0178
+     }
+    },
+    {
+     "say": "Also schaue ich mir die Aufnahme an. Er ist nie stecken geblieben. Er hat selbst auf Stopp gedrückt.",
+     "scene": {
+      "type": "image",
+      "name": "stopp",
+      "zoom": 0.0189
+     },
+     "boom": true
+    },
+    {
+     "say": "Er sagt: Ich bin letzte Woche hier Aufzug gefahren. Bis Stock neunundneunzig. Da wusste ich: Dich brauche ich.",
+     "scene": {
+      "type": "image",
+      "name": "nico99",
+      "zoom": 0.0172
+     }
+    },
+    {
+     "say": "Die Plastikkrone liegt jetzt geklebt auf meinem Tisch. Und wenn nachts der Notruf klingelt, setze ich sie auf.",
+     "scene": {
+      "type": "image",
+      "name": "ich_kr",
+      "zoom": 0.0131
+     }
+    }
+   ]
+  }
+ ]
+}
