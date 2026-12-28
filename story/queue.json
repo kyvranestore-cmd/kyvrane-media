@@ -1,30 +1,36 @@
 {
- "id": "2026-12-27_aufzug",
- "datum": "2026-12-27",
+ "id": "2026-12-28_klopfen",
+ "datum": "2026-12-28",
  "parts": [
   {
    "nr": 1,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-27_aufzug_teil1.mp4",
-   "caption": "Ein Dieb steckt im Aufzug fest. Und ruft ausgerechnet mich an. Teil 1/4. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #aufzug #krimi",
-   "thumb_offset": 3000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil1.mp4",
+   "caption": "Es klopft an der Raumstation. Von außen. Und der Einzige, der nachschaut, ist der Klempner. Teil 1/5. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #weltall #scifi",
+   "thumb_offset": 1500
   },
   {
    "nr": 2,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-27_aufzug_teil2.mp4",
-   "caption": "Zwei Männer am Telefon, jeder nennt den anderen einen Dieb. Einer verrät sich mit einem einzigen Satz. Teil 2/4. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #spannung",
-   "thumb_offset": 3000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil2.mp4",
+   "caption": "Ein Hund im Weltall, eine Rolle Klopapier und eine Schraube, die falsch fällt. Oder viel zu richtig? Teil 2/5. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #raumstation #spannung",
+   "thumb_offset": 8000
   },
   {
    "nr": 3,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-27_aufzug_teil3.mp4",
-   "caption": "Ein Dieb vor der Tür, ein Locher in der Hand und endlich kommt die Pizza. Teil 3/4. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #nachtschicht #coup",
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil3.mp4",
+   "caption": "Er zieht einen Stecker. Und die Erde geht aus. Teil 3/5. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist",
    "thumb_offset": 3000
   },
   {
    "nr": 4,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-27_aufzug_teil4.mp4",
-   "caption": "Eine Krone zerbricht, und genau das war der Plan. Achte auf die Anzeige im Aufzug. Teil 4/4.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist #krimi",
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil4.mp4",
+   "caption": "Noch drei Minuten wach. Nur ein Klempner kennt das grüne Rohr. Teil 4/5. Teil 5 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #countdown #thriller",
    "thumb_offset": 3000
+  },
+  {
+   "nr": 5,
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil5.mp4",
+   "caption": "Achtzig Millionen schauen live zu, und dann läuft etwas durchs Bild. Aber wer hat eigentlich geklopft? Teil 5/5.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #twist #humor",
+   "thumb_offset": 2000
   }
  ]
 }

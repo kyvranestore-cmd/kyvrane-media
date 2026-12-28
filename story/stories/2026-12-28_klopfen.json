@@ -1,0 +1,1092 @@
+{
+ "id": "2026-12-28_klopfen",
+ "voice": "M1",
+ "seed": 20261228,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Um drei Uhr zwölf klopft es an unserer Raumstation. Von außen.",
+     "scene": {
+      "type": "image",
+      "name": "schleuse",
+      "zoom": 0.0137
+     }
+    },
+    {
+     "say": "Vierhundert Kilometer über der Erde. Da draußen ist nichts. Nur Kälte und Sterne.",
+     "scene": {
+      "type": "image",
+      "name": "station",
+      "zoom": 0.0117
+     }
+    },
+    {
+     "say": "Ich bin kein Astronaut. Ich bin der Klempner.",
+     "scene": {
+      "type": "image",
+      "name": "ich_h",
+      "zoom": 0.0184
+     },
+     "boom": true
+    },
+    {
+     "say": "Auch im Weltall verstopft mal ein Klo. Seit zweihundert Tagen halte ich hier jedes Rohr am Laufen.",
+     "scene": {
+      "type": "image",
+      "name": "rohre",
+      "zoom": 0.0091
+     }
+    },
+    {
+     "say": "Wir sind zu dritt. Kommandantin Vega. Streng wie eine Steuerprüfung.",
+     "scene": {
+      "type": "image",
+      "name": "vega_a",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Doktor Lund. Physiker. Er züchtet Salat und redet mit ihm.",
+     "scene": {
+      "type": "image",
+      "name": "lund_salat",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Und ich. Alle drei sind drin. Also wer klopft da?",
+     "scene": {
+      "type": "image",
+      "name": "crew",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Vor Schreck fällt mir eine Schraube runter. Genau auf den Zeh. Wie jeden Tag.",
+     "scene": {
+      "type": "image",
+      "name": "schraube",
+      "zoom": 0.0109
+     }
+    },
+    {
+     "say": "Unsere Station dreht sich nämlich. Dadurch bleiben wir am Boden. Und Schrauben leider auch.",
+     "scene": {
+      "type": "image",
+      "name": "dreh",
+      "zoom": 0.0109
+     }
+    },
+    {
+     "say": "Da klopft es wieder. Dreimal. Pause. Dreimal.",
+     "scene": {
+      "type": "image",
+      "name": "schleuse_nah",
+      "zoom": 0.0207
+     }
+    },
+    {
+     "say": "Ich rufe die Erde an. Direktor Falkner geht sofort ran. Um drei Uhr nachts. Im Anzug.",
+     "scene": {
+      "type": "image",
+      "name": "falk_h",
+      "zoom": 0.0096
+     }
+    },
+    {
+     "say": "Er sagt: Das ist nur Weltraumschrott. Geht wieder schlafen.",
+     "scene": {
+      "type": "image",
+      "name": "falk_n",
+      "zoom": 0.0165
+     }
+    },
+    {
+     "say": "Ich sage: Schrott klopft nicht im Takt.",
+     "scene": {
+      "type": "image",
+      "name": "ich_n",
+      "zoom": 0.0207
+     }
+    },
+    {
+     "say": "Ich schaue durch das Fenster. Sterne. Die Erde. Sonst niemand.",
+     "scene": {
+      "type": "image",
+      "name": "fenster",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Meine Hand liegt schon am Rad der Schleuse.",
+     "scene": {
+      "type": "image",
+      "name": "hand_rad",
+      "zoom": 0.0184
+     }
+    },
+    {
+     "say": "Da kommt Vega um die Ecke. Sie brüllt: Finger weg! Niemand öffnet diese Tür!",
+     "scene": {
+      "type": "image",
+      "name": "vega_a",
+      "zoom": 0.0255,
+      "cy": 800
+     },
+     "boom": true
+    },
+    {
+     "say": "Sie hat recht. Wenn ich öffne, sind wir in zehn Sekunden tot.",
+     "scene": {
+      "type": "image",
+      "name": "schleuse_rot",
+      "zoom": 0.0126
+     }
+    },
+    {
+     "say": "Also lege ich nur mein Ohr an das kalte Metall.",
+     "scene": {
+      "type": "image",
+      "name": "ohr",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Und dann höre ich es. Da draußen, mitten im Weltall.",
+     "scene": {
+      "type": "image",
+      "name": "station",
+      "zoom": 0.015,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Da bellt ein Hund.",
+     "scene": {
+      "type": "image",
+      "name": "bellen",
+      "zoom": 0.0337
+     },
+     "boom": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Vor unserer Raumstation bellt ein Hund. In vierhundert Kilometern Höhe.",
+     "scene": {
+      "type": "image",
+      "name": "bellen",
+      "zoom": 0.015,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Doktor Lund hört es auch. Er wird weiß wie sein Kittel.",
+     "scene": {
+      "type": "image",
+      "name": "lund_o",
+      "zoom": 0.0137
+     }
+    },
+    {
+     "say": "Er sagt: Im Weltall gibt es keine Luft. Ohne Luft kein Ton. Da kann gar nichts bellen.",
+     "scene": {
+      "type": "image",
+      "name": "lund_n",
+      "zoom": 0.0091
+     }
+    },
+    {
+     "say": "Dann geht der Alarm los. Rotes Licht. Sauerstoff: sechzig Prozent.",
+     "scene": {
+      "type": "image",
+      "name": "luft60",
+      "zoom": 0.015
+     },
+     "boom": true
+    },
+    {
+     "say": "Falkner ist wieder auf dem Bildschirm. Er sagt: Ihr habt ein Leck. Ihr hört schon Dinge, die es nicht gibt.",
+     "scene": {
+      "type": "image",
+      "name": "falk_n",
+      "zoom": 0.0182,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "LUFT FÜR 40 MINUTEN",
+      "stand": 1.0
+     }
+    },
+    {
+     "say": "Eure Luft reicht noch vierzig Minuten. Legt euch hin. Schlaft. Um vier Uhr holen wir euch runter.",
+     "scene": {
+      "type": "image",
+      "name": "uhr",
+      "zoom": 0.0091
+     },
+     "hud": {
+      "titel": "LUFT FÜR 40 MINUTEN",
+      "stand": 1.0
+     }
+    },
+    {
+     "say": "Vega sagt sofort: Alle in die Betten.",
+     "scene": {
+      "type": "image",
+      "name": "vega_n",
+      "zoom": 0.0207
+     },
+     "hud": {
+      "titel": "LUFT FÜR 38 MINUTEN",
+      "stand": 0.95
+     }
+    },
+    {
+     "say": "Aber ich bin Klempner. Bei einem Leck gehe ich nicht schlafen. Da fange ich erst an.",
+     "scene": {
+      "type": "image",
+      "name": "ich_h",
+      "zoom": 0.0225,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "LUFT FÜR 37 MINUTEN",
+      "stand": 0.925
+     }
+    },
+    {
+     "say": "Ich nehme Klopapier. Das ist mein bestes Messgerät.",
+     "scene": {
+      "type": "image",
+      "name": "papier",
+      "zoom": 0.0184
+     },
+     "hud": {
+      "titel": "LUFT FÜR 36 MINUTEN",
+      "stand": 0.9
+     }
+    },
+    {
+     "say": "Ich halte einen Streifen an jede Naht. Wo Luft rausgeht, da flattert er.",
+     "scene": {
+      "type": "image",
+      "name": "naht",
+      "zoom": 0.0117
+     },
+     "hud": {
+      "titel": "LUFT FÜR 34 MINUTEN",
+      "stand": 0.85
+     }
+    },
+    {
+     "say": "Die erste Naht ist dicht. Die zweite auch. Ich prüfe alle vierzig. Nichts flattert.",
+     "scene": {
+      "type": "image",
+      "name": "naht2",
+      "zoom": 0.0109
+     },
+     "hud": {
+      "titel": "LUFT FÜR 30 MINUTEN",
+      "stand": 0.75
+     }
+    },
+    {
+     "say": "Sauerstoff: vierzig Prozent. Und trotzdem kann ich ganz normal atmen.",
+     "scene": {
+      "type": "image",
+      "name": "luft40",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Also schraube ich die Anzeige von der Wand. Dahinter müsste ein Sensor sitzen.",
+     "scene": {
+      "type": "image",
+      "name": "kabel_wand",
+      "zoom": 0.0117
+     },
+     "hud": {
+      "titel": "LUFT FÜR 28 MINUTEN",
+      "stand": 0.7
+     }
+    },
+    {
+     "say": "Da sitzt keiner. Nur ein Kabel. Irgendjemand schickt uns einfach rote Zahlen.",
+     "scene": {
+      "type": "image",
+      "name": "kabel_nah",
+      "zoom": 0.0126
+     },
+     "boom": true,
+     "hud": {
+      "titel": "LUFT FÜR 28 MINUTEN",
+      "stand": 0.7
+     }
+    },
+    {
+     "say": "Vor Wut lasse ich die Schraube fallen. Zack. Wieder auf den Zeh.",
+     "scene": {
+      "type": "image",
+      "name": "schraube",
+      "zoom": 0.0126,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "LUFT FÜR 27 MINUTEN",
+      "stand": 0.675
+     }
+    },
+    {
+     "say": "Lund starrt auf meinen Fuß. Er sagt: Mach das nochmal.",
+     "scene": {
+      "type": "image",
+      "name": "lund_o",
+      "zoom": 0.035,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "LUFT FÜR 27 MINUTEN",
+      "stand": 0.675
+     }
+    },
+    {
+     "say": "Ich lasse sie fallen. Dreimal. Dreimal auf denselben Punkt.",
+     "scene": {
+      "type": "image",
+      "name": "schraube3",
+      "zoom": 0.0165
+     },
+     "hud": {
+      "titel": "LUFT FÜR 26 MINUTEN",
+      "stand": 0.65
+     }
+    },
+    {
+     "say": "Er flüstert: Eine Station, die sich dreht, dreht sich unter der Schraube weg. Sie müsste immer daneben landen.",
+     "scene": {
+      "type": "image",
+      "name": "dreh2",
+      "zoom": 0.0086
+     }
+    },
+    {
+     "say": "Sie fällt aber gerade. Also drehen wir uns nicht. Und wenn wir uns nicht drehen, müssten wir schweben.",
+     "scene": {
+      "type": "image",
+      "name": "lund_n",
+      "zoom": 0.0201,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "LUFT FÜR 25 MINUTEN",
+      "stand": 0.625
+     }
+    },
+    {
+     "say": "Wir schauen beide auf unsere Füße. Sie stehen fest auf dem Boden.",
+     "scene": {
+      "type": "image",
+      "name": "fuesse",
+      "zoom": 0.0126
+     },
+     "hud": {
+      "titel": "LUFT FÜR 25 MINUTEN",
+      "stand": 0.625
+     }
+    },
+    {
+     "say": "Hinter uns knarrt etwas. Da steht Vega. In der Hand hält sie meine größte Rohrzange.",
+     "scene": {
+      "type": "image",
+      "name": "zange",
+      "zoom": 0.0102
+     }
+    },
+    {
+     "say": "Sie sagt: Ihr hättet schlafen sollen.",
+     "scene": {
+      "type": "image",
+      "name": "zange_nah",
+      "zoom": 0.0238
+     },
+     "boom": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Zweihundert Tage im Weltall. Und eine einzige Schraube beweist: Wir waren nie dort.",
+     "scene": {
+      "type": "image",
+      "name": "schraube3",
+      "zoom": 0.0117,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Vega hebt die Rohrzange. Ich hebe mein Klopapier. Ein fairer Kampf ist das nicht.",
+     "scene": {
+      "type": "image",
+      "name": "duell",
+      "zoom": 0.0109
+     }
+    },
+    {
+     "say": "Sie schlägt zu. Es kracht. Aber sie trifft nicht mich. Sie trifft die Kamera über mir.",
+     "scene": {
+      "type": "image",
+      "name": "kamera",
+      "zoom": 0.0096
+     },
+     "boom": true
+    },
+    {
+     "say": "Dann flüstert sie: Endlich. Falkner hört hier nämlich jedes Wort.",
+     "scene": {
+      "type": "image",
+      "name": "vega_n",
+      "zoom": 0.035,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Ich frage: Seit wann weißt du es? Sie sagt: Später. Schraub das Fenster ab.",
+     "scene": {
+      "type": "image",
+      "name": "ich_o",
+      "zoom": 0.0109
+     }
+    },
+    {
+     "say": "Sechs Schrauben. Dann halte ich das Weltall in den Händen. Es ist ein Bildschirm.",
+     "scene": {
+      "type": "image",
+      "name": "fenster_ab",
+      "zoom": 0.0109
+     }
+    },
+    {
+     "say": "Hinten hängt ein Stecker dran. Ich ziehe.",
+     "scene": {
+      "type": "image",
+      "name": "stecker",
+      "zoom": 0.0207
+     }
+    },
+    {
+     "say": "Und die Erde geht aus.",
+     "scene": {
+      "type": "image",
+      "name": "erde_aus",
+      "zoom": 0.0279
+     },
+     "boom": true,
+     "mute": true
+    },
+    {
+     "say": "Lund setzt sich hin. Er sagt leise: Ich habe jeden Abend meiner Mutter zugewinkt.",
+     "scene": {
+      "type": "image",
+      "name": "lund_s",
+      "zoom": 0.0109
+     }
+    },
+    {
+     "say": "Jetzt verstehe ich auch den Start. Wir haben ihn verschlafen. Angeblich gut für den Magen.",
+     "scene": {
+      "type": "image",
+      "name": "betten",
+      "zoom": 0.0102
+     }
+    },
+    {
+     "say": "Plötzlich knackt der Lautsprecher. Falkner. Er lacht nicht mehr.",
+     "scene": {
+      "type": "image",
+      "name": "falk_a",
+      "zoom": 0.0165
+     }
+    },
+    {
+     "say": "Er sagt: Steck die Erde wieder ein.",
+     "scene": {
+      "type": "image",
+      "name": "falk_a2",
+      "zoom": 0.0207
+     }
+    },
+    {
+     "say": "Ich frage: Warum das alles? Er sagt: Eine echte Station kostet neunhundert Millionen. Eine falsche kostet vier.",
+     "scene": {
+      "type": "image",
+      "name": "geld",
+      "zoom": 0.0091
+     }
+    },
+    {
+     "say": "Den Rest hat er behalten. Und um vier Uhr kommt seine große Show. Unsere Landung. Live. Achtzig Millionen Menschen schauen zu.",
+     "scene": {
+      "type": "image",
+      "name": "show",
+      "zoom": 0.0074
+     },
+     "hud": {
+      "titel": "SHOW IN 20 MINUTEN",
+      "stand": 1.0
+     }
+    },
+    {
+     "say": "Wir sollen schlafen, in einer Kapsel aufwachen und winken. Wie echte Helden.",
+     "scene": {
+      "type": "image",
+      "name": "kapsel",
+      "zoom": 0.0126
+     },
+     "hud": {
+      "titel": "SHOW IN 19 MINUTEN",
+      "stand": 0.95
+     }
+    },
+    {
+     "say": "Er sagt: Zehn Millionen für jeden. Ihr müsst nur den Mund halten.",
+     "scene": {
+      "type": "image",
+      "name": "koffer",
+      "zoom": 0.0126
+     },
+     "hud": {
+      "titel": "SHOW IN 18 MINUTEN",
+      "stand": 0.9
+     }
+    },
+    {
+     "say": "Lund schaut mich an. Vega schaut mich an. Ich schaue auf das Klo, das ich elfmal repariert habe.",
+     "scene": {
+      "type": "image",
+      "name": "klo",
+      "zoom": 0.0086
+     },
+     "hud": {
+      "titel": "SHOW IN 17 MINUTEN",
+      "stand": 0.85
+     }
+    },
+    {
+     "say": "Ich sage: Nein.",
+     "scene": {
+      "type": "image",
+      "name": "ich_a",
+      "zoom": 0.0425
+     },
+     "boom": true
+    },
+    {
+     "say": "Falkner seufzt. Er sagt: Schade. Dann eben ohne euch zu fragen.",
+     "scene": {
+      "type": "image",
+      "name": "falk_a",
+      "zoom": 0.032,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Und aus allen Lüftungen kommt ein leises Zischen.",
+     "scene": {
+      "type": "image",
+      "name": "gas",
+      "zoom": 0.0184
+     },
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 5",
+   "lines": [
+    {
+     "say": "Aus der Lüftung kommt Schlafgas. In drei Minuten schlafen wir. In fünfzehn Minuten sind wir live im Fernsehen.",
+     "scene": {
+      "type": "image",
+      "name": "gas",
+      "zoom": 0.0086,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "WACH: 100 PROZENT",
+      "stand": 1.0
+     }
+    },
+    {
+     "say": "Lund gähnt schon. Sogar sein Salat lässt die Blätter hängen.",
+     "scene": {
+      "type": "image",
+      "name": "lund_salat2",
+      "zoom": 0.015
+     },
+     "hud": {
+      "titel": "WACH: 90 PROZENT",
+      "stand": 0.9
+     }
+    },
+    {
+     "say": "Vega rüttelt an der Schleuse. Verriegelt. Das Schloss wird von draußen gesteuert.",
+     "scene": {
+      "type": "image",
+      "name": "schleuse_rot",
+      "zoom": 0.0126,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "WACH: 80 PROZENT",
+      "stand": 0.8
+     }
+    },
+    {
+     "say": "Falkner sagt: Gebt auf. Ihr habt da drin nichts außer Rohren.",
+     "scene": {
+      "type": "image",
+      "name": "falk_h",
+      "zoom": 0.032,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "WACH: 75 PROZENT",
+      "stand": 0.75
+     }
+    },
+    {
+     "say": "Nichts außer Rohren. Das sagt er zu einem Klempner.",
+     "scene": {
+      "type": "image",
+      "name": "ich_h",
+      "zoom": 0.0165
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich kenne hier jedes Rohr. Vierhundertzwölf Stück. Nur eins habe ich nie verstanden. Das grüne.",
+     "scene": {
+      "type": "image",
+      "name": "rohre",
+      "zoom": 0.0102,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "WACH: 65 PROZENT",
+      "stand": 0.65
+     }
+    },
+    {
+     "say": "Es führt nach draußen. Dahin, wo angeblich nichts ist.",
+     "scene": {
+      "type": "image",
+      "name": "gruen",
+      "zoom": 0.0165
+     },
+     "hud": {
+      "titel": "WACH: 60 PROZENT",
+      "stand": 0.6
+     }
+    },
+    {
+     "say": "Also sitzt am anderen Ende jemand. Und dieser Jemand atmet auch.",
+     "scene": {
+      "type": "image",
+      "name": "regie",
+      "zoom": 0.0137
+     },
+     "hud": {
+      "titel": "WACH: 55 PROZENT",
+      "stand": 0.55
+     }
+    },
+    {
+     "say": "Noch zwei Minuten. Ventil eins: zu. Meine Finger werden schwer.",
+     "scene": {
+      "type": "image",
+      "name": "ventil",
+      "zoom": 0.015
+     },
+     "hud": {
+      "titel": "WACH: 45 PROZENT",
+      "stand": 0.45
+     }
+    },
+    {
+     "say": "Ventil zwei klemmt. Vega hängt sich mit der Rohrzange dran. Es knirscht. Es dreht sich!",
+     "scene": {
+      "type": "image",
+      "name": "ventil2",
+      "zoom": 0.0102
+     },
+     "hud": {
+      "titel": "WACH: 25 PROZENT",
+      "stand": 0.25
+     }
+    },
+    {
+     "say": "Das Zischen hört auf. Jetzt zischt es im grünen Rohr. Weg von uns.",
+     "scene": {
+      "type": "image",
+      "name": "gruen",
+      "zoom": 0.0117,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Auf dem Bildschirm steht Falkner schon auf seiner Bühne. Er drückt auf den Knopf in seinem Ohr.",
+     "scene": {
+      "type": "image",
+      "name": "buehne",
+      "zoom": 0.0091
+     }
+    },
+    {
+     "say": "Er sagt: Regie? Hallo, Regie?",
+     "scene": {
+      "type": "image",
+      "name": "falk_o",
+      "zoom": 0.0279
+     }
+    },
+    {
+     "say": "Er hört nur ein Gähnen. Dann ein Schnarchen. Dann drei.",
+     "scene": {
+      "type": "image",
+      "name": "schnarch",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Ein Kopf fällt auf die Tastatur. Genau auf den richtigen Knopf. Und unsere Schleuse macht: Klack.",
+     "scene": {
+      "type": "image",
+      "name": "taste",
+      "zoom": 0.0096
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich lege die Hand ans Rad. Lund fragt: Und wenn die Schraube sich irrt?",
+     "scene": {
+      "type": "image",
+      "name": "hand_rad",
+      "zoom": 0.0109,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Dann sind wir in zehn Sekunden tot. Vega sagt: Dreh.",
+     "scene": {
+      "type": "image",
+      "name": "vega_n",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Ich drehe. Die Tür schwingt auf. Kalte Luft. Dunkelheit.",
+     "scene": {
+      "type": "image",
+      "name": "tuer_auf",
+      "zoom": 0.0165
+     },
+     "mute": true
+    },
+    {
+     "say": "Und dann schaut mich etwas an. Zwei riesige Augen. Heißer Atem. Und Hörner.",
+     "scene": {
+      "type": "image",
+      "name": "augen",
+      "zoom": 0.0117
+     },
+     "boom": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Ich öffne mitten im Weltall die Tür. Und davor steht eine Kuh.",
+     "scene": {
+      "type": "image",
+      "name": "kuh",
+      "zoom": 0.0126
+     },
+     "boom": true
+    },
+    {
+     "say": "Daneben sitzt ein kleiner Hund. Und ein Bauer leuchtet mir ins Gesicht.",
+     "scene": {
+      "type": "image",
+      "name": "bauer_hund",
+      "zoom": 0.0126
+     }
+    },
+    {
+     "say": "Er fragt: Seid ihr das, die seit zweihundert Tagen meinen Strom klauen?",
+     "scene": {
+      "type": "image",
+      "name": "bauer_a",
+      "zoom": 0.0126
+     }
+    },
+    {
+     "say": "Ich drehe mich um. Unsere Raumstation steht in einer alten Scheune. Mitten auf einem Kartoffelacker.",
+     "scene": {
+      "type": "image",
+      "name": "scheune",
+      "zoom": 0.0102
+     }
+    },
+    {
+     "say": "Drei Kilometer bis zum nächsten Supermarkt. Und wir essen seit zweihundert Tagen aus der Tube.",
+     "scene": {
+      "type": "image",
+      "name": "tube",
+      "zoom": 0.0102
+     }
+    },
+    {
+     "say": "Noch acht Minuten. Nebenan schnarchen drei Techniker. Vor ihnen hängen zweihundert Kabel.",
+     "scene": {
+      "type": "image",
+      "name": "schnarch",
+      "zoom": 0.0126,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "SHOW IN 8 MINUTEN",
+      "stand": 0.4
+     }
+    },
+    {
+     "say": "Wenn wir nichts tun, zeigt Falkner um vier einfach einen fertigen Film. Und uns glaubt kein Mensch.",
+     "scene": {
+      "type": "image",
+      "name": "film",
+      "zoom": 0.0091
+     },
+     "hud": {
+      "titel": "SHOW IN 7 MINUTEN",
+      "stand": 0.35
+     }
+    },
+    {
+     "say": "Vega sagt: Dann zeigen wir allen die echte Kamera. Welches Kabel ist es?",
+     "scene": {
+      "type": "image",
+      "name": "vega_n",
+      "zoom": 0.0274,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "SHOW IN 6 MINUTEN",
+      "stand": 0.3
+     }
+    },
+    {
+     "say": "Kabel sind auch nur Rohre. Man muss nur schauen, wo sie hinführen.",
+     "scene": {
+      "type": "image",
+      "name": "ich_h",
+      "zoom": 0.0295,
+      "cy": 800
+     },
+     "hud": {
+      "titel": "SHOW IN 5 MINUTEN",
+      "stand": 0.25
+     }
+    },
+    {
+     "say": "Da kommen Scheinwerfer über den Acker. Falkners Wachleute. Zwei Autos.",
+     "scene": {
+      "type": "image",
+      "name": "autos",
+      "zoom": 0.015
+     },
+     "hud": {
+      "titel": "SHOW IN 4 MINUTEN",
+      "stand": 0.2
+     }
+    },
+    {
+     "say": "Der Bauer pfeift. Vierzig Kühe stellen sich auf den Weg. Und Kühe haben es nie eilig.",
+     "scene": {
+      "type": "image",
+      "name": "kuehe",
+      "zoom": 0.0096
+     },
+     "hud": {
+      "titel": "SHOW IN 3 MINUTEN",
+      "stand": 0.15
+     }
+    },
+    {
+     "say": "Noch dreißig Sekunden. Rotes Kabel raus. Blaues Kabel rein. Vier Uhr!",
+     "scene": {
+      "type": "image",
+      "name": "kabelsalat",
+      "zoom": 0.0137
+     },
+     "hud": {
+      "titel": "SHOW IN 30 SEKUNDEN",
+      "stand": 0.05
+     }
+    },
+    {
+     "say": "Falkner steht im Scheinwerferlicht. Er ruft: Und jetzt, live aus dem Weltall, meine Helden!",
+     "scene": {
+      "type": "image",
+      "name": "buehne",
+      "zoom": 0.0109,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Achtzig Millionen Menschen sehen unsere Station. Vega. Lund. Und mich. Wir winken.",
+     "scene": {
+      "type": "image",
+      "name": "live",
+      "zoom": 0.0126
+     }
+    },
+    {
+     "say": "Dann läuft hinter uns die Kuh durchs Bild. Und frisst den Salat.",
+     "scene": {
+      "type": "image",
+      "name": "live_kuh",
+      "zoom": 0.0126
+     },
+     "boom": true
+    },
+    {
+     "say": "In der Halle wird es sehr still. Falkner sagt: Das ist eine Forschungskuh.",
+     "scene": {
+      "type": "image",
+      "name": "falk_o",
+      "zoom": 0.0274,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Da steckt der Bauer den Kopf herein. Er fragt: Läuft das jetzt auch über meinen Strom?",
+     "scene": {
+      "type": "image",
+      "name": "live_bauer",
+      "zoom": 0.0096
+     }
+    },
+    {
+     "say": "Ich greife nach dem Stecker am Fenster.",
+     "scene": {
+      "type": "image",
+      "name": "stecker",
+      "zoom": 0.0207,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Und die Erde geht aus. Diesmal sehen es alle.",
+     "scene": {
+      "type": "image",
+      "name": "erde_aus",
+      "zoom": 0.0165,
+      "cy": 800
+     },
+     "boom": true
+    },
+    {
+     "say": "Falkner rennt von der Bühne. Weit kommt er nicht. Am Hinterausgang wartet die Polizei.",
+     "scene": {
+      "type": "image",
+      "name": "flucht",
+      "zoom": 0.0109
+     }
+    },
+    {
+     "say": "Heute sitzt er selbst in einem kleinen Raum. Aber sein Fenster ist echt.",
+     "scene": {
+      "type": "image",
+      "name": "zelle",
+      "zoom": 0.0117
+     }
+    },
+    {
+     "say": "Später frage ich den Bauern: Warum haben Sie genau dreimal geklopft?",
+     "scene": {
+      "type": "image",
+      "name": "bauer_n",
+      "zoom": 0.0137
+     }
+    },
+    {
+     "say": "Er sagt: Geklopft? Ich habe nie geklopft. Ich habe nur mein Kabel gesucht.",
+     "scene": {
+      "type": "image",
+      "name": "bauer_o",
+      "zoom": 0.0117
+     },
+     "mute": true
+    },
+    {
+     "say": "Langsam drehe ich mich zu Vega um. Sie putzt gerade die Rohrzange.",
+     "scene": {
+      "type": "image",
+      "name": "zange_h",
+      "zoom": 0.0126
+     },
+     "boom": true
+    },
+    {
+     "say": "Sie sagt: Ich habe nachts den Hund gehört. Aber Falkner hat überall Mikrofone. Ich durfte nichts sagen.",
+     "scene": {
+      "type": "image",
+      "name": "vega_n",
+      "zoom": 0.0091
+     }
+    },
+    {
+     "say": "Also hat sie gegen ein Rohr geschlagen. Und dann laut gerufen: Finger weg!",
+     "scene": {
+      "type": "image",
+      "name": "rohr_schlag",
+      "zoom": 0.0117
+     }
+    },
+    {
+     "say": "Sie grinst. Befehle sind dir egal. Aber ein Rohr, das klopft, lässt du nie in Ruhe.",
+     "scene": {
+      "type": "image",
+      "name": "vega_h",
+      "zoom": 0.0096
+     }
+    },
+    {
+     "say": "Die Schraube habe ich behalten. Sie fällt immer noch gerade.",
+     "scene": {
+      "type": "image",
+      "name": "schraube",
+      "zoom": 0.015
+     }
+    }
+   ]
+  }
+ ]
+}
