@@ -1,0 +1,792 @@
+{
+ "id": "2026-12-29_verstecken",
+ "voice": "M1",
+ "seed": 20261229,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Fünfzig Leute verstecken sich heute Nacht in einem Kaufhaus. Wer bis sechs Uhr nicht gefunden wird, bekommt hunderttausend Euro.",
+     "scene": {
+      "type": "image",
+      "name": "haus",
+      "zoom": 0.0105
+     }
+    },
+    {
+     "say": "Ich bin Nummer dreiundzwanzig. Und ich habe einen Vorteil. Mich übersieht jeder.",
+     "scene": {
+      "type": "image",
+      "name": "ich_h",
+      "zoom": 0.0167
+     },
+     "boom": true
+    },
+    {
+     "say": "Kein Witz. Ich bin Buchhalter. Automatische Türen gehen bei mir nicht auf.",
+     "scene": {
+      "type": "image",
+      "name": "tuer_zu",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Meine Firma hat mich letztes Jahr verabschiedet. Mit Torte. Ich arbeite immer noch da.",
+     "scene": {
+      "type": "image",
+      "name": "torte",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Das Kaufhaus heißt Morgenrot. Sechs Stockwerke. Morgen um sieben kommt der Bagger.",
+     "scene": {
+      "type": "image",
+      "name": "bagger",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Im Schaufenster sitzt noch eine Puppe im roten Mantel. Daneben eine uralte Kasse. Sie sieht unheimlich echt aus. Die Puppe.",
+     "scene": {
+      "type": "image",
+      "name": "fenster",
+      "zoom": 0.01
+     }
+    },
+    {
+     "say": "Auf der Bühne steht Direktor Prall. Weißer Anzug. Goldenes Mikrofon. Alles wird live übertragen.",
+     "scene": {
+      "type": "image",
+      "name": "buehne",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Er sagt: Ihr habt heute Nacht nur einen Gegner. Aber der reicht.",
+     "scene": {
+      "type": "image",
+      "name": "prall_h",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Frau Kolb. Man nennt sie den Habicht. Einunddreißig Suchspiele. Sie hat jeden gefunden. Jeden.",
+     "scene": {
+      "type": "image",
+      "name": "habicht_n",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Sie hat eine Wärmebildkamera. Und sie lächelt nie.",
+     "scene": {
+      "type": "image",
+      "name": "habicht_cam",
+      "zoom": 0.025
+     }
+    },
+    {
+     "say": "Null Uhr. Das Licht geht aus. Fünfzig Leute rennen los.",
+     "scene": {
+      "type": "image",
+      "name": "start",
+      "zoom": 0.02
+     },
+     "hud": {
+      "titel": "NOCH 6 STUNDEN",
+      "stand": 1.0,
+      "text": "50 IM SPIEL"
+     }
+    },
+    {
+     "say": "Einer springt in die leere Kühltruhe. Einer klettert in ein Klavier. Einer setzt sich eine Lampe auf den Kopf.",
+     "scene": {
+      "type": "image",
+      "name": "verstecke",
+      "zoom": 0.0105
+     }
+    },
+    {
+     "say": "Ich gehe. Rennen fällt auf. In den vierten Stock. Zu den Betten.",
+     "scene": {
+      "type": "image",
+      "name": "betten",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Nach zwanzig Minuten sind schon elf raus. Der mit der Lampe zuerst.",
+     "scene": {
+      "type": "image",
+      "name": "lampe",
+      "zoom": 0.0167
+     },
+     "hud": {
+      "titel": "NOCH 5 STD 40",
+      "stand": 0.94,
+      "text": "39 IM SPIEL"
+     }
+    },
+    {
+     "say": "Dann höre ich Schritte. Langsam. Der Habicht kommt.",
+     "scene": {
+      "type": "image",
+      "name": "schritte",
+      "zoom": 0.025
+     }
+    },
+    {
+     "say": "Ich liege unter einem Bett. Ihre Kamera sieht Wärme. Und ich bin das einzige Warme im ganzen Raum.",
+     "scene": {
+      "type": "image",
+      "name": "unterbett",
+      "zoom": 0.0111
+     }
+    },
+    {
+     "say": "Da macht es Plopp. Aus einem Rohr in der Wand fällt eine Kapsel. Darin steckt ein Zettel.",
+     "scene": {
+      "type": "image",
+      "name": "rohr",
+      "zoom": 0.0118
+     },
+     "boom": true
+    },
+    {
+     "say": "Darauf steht: Nummer dreiundzwanzig. Stecker rechts. Jetzt!",
+     "scene": {
+      "type": "image",
+      "name": "zettel1",
+      "zoom": 0.0286
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Ein Rohr in der Wand schickt mir Nachrichten. Und zehn Meter weiter steht die beste Sucherin der Welt.",
+     "scene": {
+      "type": "image",
+      "name": "rohr",
+      "zoom": 0.0111
+     }
+    },
+    {
+     "say": "Stecker rechts. Da liegt wirklich einer. Dick wie ein Daumen. Ich stecke ihn ein.",
+     "scene": {
+      "type": "image",
+      "name": "stecker",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Erst passiert nichts. Dann klickt es. Dreißig Heizdecken gehen an. In dreißig Betten.",
+     "scene": {
+      "type": "image",
+      "name": "decken",
+      "zoom": 0.0154
+     },
+     "boom": true
+    },
+    {
+     "say": "Auf ihrer Kamera leuchtet jetzt alles. Dreißig warme Flecken. Ich bin nur noch einer davon.",
+     "scene": {
+      "type": "image",
+      "name": "waerme",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Sie hebt die erste Decke. Nichts. Die zweite. Nichts. Ich liege unter Bett sieben.",
+     "scene": {
+      "type": "image",
+      "name": "habicht_bett",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Bei Bett sechs niest jemand. Im Kleiderschrank. Nummer acht ist raus. Danke, Nummer acht.",
+     "scene": {
+      "type": "image",
+      "name": "schrank",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Ich krieche weg. Um ein Uhr zehn sind noch neunzehn übrig.",
+     "scene": {
+      "type": "image",
+      "name": "kriechen",
+      "zoom": 0.0182
+     },
+     "hud": {
+      "titel": "NOCH 4 STD 50",
+      "stand": 0.8,
+      "text": "19 IM SPIEL"
+     }
+    },
+    {
+     "say": "Das Rohr in der Wand ist eine Rohrpost. So haben Kaufhäuser früher Geld verschickt. Mit Luft. Quer durchs ganze Haus.",
+     "scene": {
+      "type": "image",
+      "name": "rohrplan",
+      "zoom": 0.01
+     }
+    },
+    {
+     "say": "Ich schreibe zurück: Wer sind Sie? Plopp. Weg ist die Kapsel.",
+     "scene": {
+      "type": "image",
+      "name": "schreiben",
+      "zoom": 0.0182
+     }
+    },
+    {
+     "say": "Die Antwort kommt nach einer Minute. Jemand, der nicht aufstehen darf. Gehen Sie unter das Karussell. Dritter Stock.",
+     "scene": {
+      "type": "image",
+      "name": "zettel2",
+      "zoom": 0.0111
+     }
+    },
+    {
+     "say": "Das klingt nach einer Falle. Aber der Habicht kommt zurück. Also Karussell.",
+     "scene": {
+      "type": "image",
+      "name": "ich_o",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "In der Spielzeugabteilung steht es. Rosa. Voller Glitzer. Und unten ist eine Klappe.",
+     "scene": {
+      "type": "image",
+      "name": "karussell",
+      "zoom": 0.0154
+     }
+    },
+    {
+     "say": "Eng. Staubig. Perfekt. Nur liege ich auf etwas Hartem. Ein Buch. Schwarzes Leder. Ich nehme es als Kissen.",
+     "scene": {
+      "type": "image",
+      "name": "klappe",
+      "zoom": 0.0111
+     }
+    },
+    {
+     "say": "Da sehe ich durch einen Spalt weiße Lackschuhe. Direktor Prall. Neben ihm der Habicht.",
+     "scene": {
+      "type": "image",
+      "name": "schuhe",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Er flüstert: Haben Sie es? Sie sagt: Nein. Nur Leute.",
+     "scene": {
+      "type": "image",
+      "name": "fluester",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Er flüstert: Die Leute sind mir egal. Fünfzig Leute kriechen für mich in jede Ritze. Einer davon findet das schwarze Buch.",
+     "scene": {
+      "type": "image",
+      "name": "prall_a",
+      "zoom": 0.0095
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich schaue auf mein Kissen.",
+     "scene": {
+      "type": "image",
+      "name": "buch_kissen",
+      "zoom": 0.04
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Dieses Versteckspiel ist eine Lüge. Der Direktor sucht nicht uns. Er sucht das Buch, auf dem ich gerade liege.",
+     "scene": {
+      "type": "image",
+      "name": "buch",
+      "zoom": 0.0105
+     }
+    },
+    {
+     "say": "Prall sagt: Um sieben kommt der Bagger. Wenn ein Arbeiter das Buch findet, bin ich fertig.",
+     "scene": {
+      "type": "image",
+      "name": "prall_a",
+      "zoom": 0.0125
+     }
+    },
+    {
+     "say": "Sie gehen. Ich schlage es auf. Andere sehen da nur Zahlen. Ich bin Buchhalter. Ich sehe einen Krimi.",
+     "scene": {
+      "type": "image",
+      "name": "lesen",
+      "zoom": 0.0111
+     }
+    },
+    {
+     "say": "Das Kaufhaus hatte eine Rentenkasse. Für zweihundert Verkäuferinnen. Vier Millionen Euro.",
+     "scene": {
+      "type": "image",
+      "name": "kasse_v",
+      "zoom": 0.0182
+     }
+    },
+    {
+     "say": "Vor neun Jahren war das Geld plötzlich weg. Und die Gründerin auch. Adele Morgenrot. Es hieß, sie sitzt damit am Meer.",
+     "scene": {
+      "type": "image",
+      "name": "adele_meer",
+      "zoom": 0.0095
+     }
+    },
+    {
+     "say": "Hier steht es anders. Jede Überweisung. Mit genauem Datum. Und jedes Mal dieselbe Unterschrift. Prall.",
+     "scene": {
+      "type": "image",
+      "name": "seite",
+      "zoom": 0.0133
+     },
+     "boom": true
+    },
+    {
+     "say": "Und dann wird mir kalt. Denn ich kenne diese Zahlen.",
+     "scene": {
+      "type": "image",
+      "name": "ich_o",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Ich habe das Kaufhaus damals geprüft. Ich habe einen Brief geschrieben. Achtung, hier fehlen vier Millionen. Keiner hat geantwortet.",
+     "scene": {
+      "type": "image",
+      "name": "brief",
+      "zoom": 0.0105
+     }
+    },
+    {
+     "say": "Mich übersieht eben jeder. Heute Nacht wird das mal nützlich.",
+     "scene": {
+      "type": "image",
+      "name": "ich_a",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Drei Uhr. Noch sechs im Spiel. Ich schleiche mit dem Buch ins Erdgeschoss. Zum Ausgang.",
+     "scene": {
+      "type": "image",
+      "name": "treppe",
+      "zoom": 0.0133
+     },
+     "hud": {
+      "titel": "NOCH 3 STUNDEN",
+      "stand": 0.5,
+      "text": "6 IM SPIEL"
+     }
+    },
+    {
+     "say": "Es ist eine automatische Tür. Ich stelle mich davor. Nichts. Ich winke. Nichts. Ich hüpfe. Natürlich nichts.",
+     "scene": {
+      "type": "image",
+      "name": "tuer_nacht",
+      "zoom": 0.0118
+     }
+    },
+    {
+     "say": "Hinter mir gehen die Lampen an. Eine nach der anderen. Eine Stimme sagt: Halt! Sofort stehen bleiben!",
+     "scene": {
+      "type": "image",
+      "name": "lichter",
+      "zoom": 0.0118
+     }
+    },
+    {
+     "say": "Es ist Prall. Und ich halte sein Buch in der Hand.",
+     "scene": {
+      "type": "image",
+      "name": "prall_licht",
+      "zoom": 0.0182
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 5",
+   "lines": [
+    {
+     "say": "Drei Uhr nachts. Ich stehe im Kaufhaus mit dem Buch, das der Direktor seit neun Jahren sucht. Und er steht drei Meter vor mir.",
+     "scene": {
+      "type": "image",
+      "name": "prall_licht",
+      "zoom": 0.009
+     }
+    },
+    {
+     "say": "Da sehe ich an der Wand eine gelbe Weste. Daneben hängt ein Klemmbrett.",
+     "scene": {
+      "type": "image",
+      "name": "weste",
+      "zoom": 0.0154
+     }
+    },
+    {
+     "say": "Weste an. Klemmbrett auf das Buch. Ich drehe mich um und sage: Die Tür klemmt. Ich schreibe das auf.",
+     "scene": {
+      "type": "image",
+      "name": "weste_ich",
+      "zoom": 0.0105
+     }
+    },
+    {
+     "say": "Er sieht die Weste. Er sieht das Klemmbrett. Mich sieht er nicht.",
+     "scene": {
+      "type": "image",
+      "name": "prall_n",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Er sagt: Endlich mal einer, der arbeitet. Mitkommen! Sie führen die Liste.",
+     "scene": {
+      "type": "image",
+      "name": "prall_zwei",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "So bekomme ich um drei Uhr nachts einen Job. Bei dem Mann, vor dem ich mich verstecke.",
+     "scene": {
+      "type": "image",
+      "name": "weste_h",
+      "zoom": 0.0118
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich stehe neben ihm auf der Bühne. Vor der Kamera. Das Buch liegt unter dem Klemmbrett. Zwanzig Zentimeter neben seiner Hand.",
+     "scene": {
+      "type": "image",
+      "name": "buehne2",
+      "zoom": 0.0095
+     }
+    },
+    {
+     "say": "Der Habicht bringt die Nächsten. Nummer vierzig. Aus dem Klavier. Ich mache einen Haken.",
+     "scene": {
+      "type": "image",
+      "name": "klavier",
+      "zoom": 0.0143
+     },
+     "hud": {
+      "titel": "NOCH 2 STUNDEN",
+      "stand": 0.33,
+      "text": "5 IM SPIEL"
+     }
+    },
+    {
+     "say": "Nummer zwölf. Aus der Kühltruhe. Haken. Er ist dabei eingeschlafen.",
+     "scene": {
+      "type": "image",
+      "name": "truhe",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Fünf Uhr. Prall wird nervös. Er fragt: Wer fehlt noch? Ich lese vor: Nummer dreiundzwanzig. Und Nummer fünfzig.",
+     "scene": {
+      "type": "image",
+      "name": "liste",
+      "zoom": 0.0111
+     },
+     "hud": {
+      "titel": "NOCH 1 STUNDE",
+      "stand": 0.17,
+      "text": "2 IM SPIEL"
+     }
+    },
+    {
+     "say": "Er brüllt: Wie sieht dreiundzwanzig aus? Ich sage: Ganz normal. Er brüllt: Das hilft mir nicht!",
+     "scene": {
+      "type": "image",
+      "name": "prall_a",
+      "zoom": 0.0125
+     }
+    },
+    {
+     "say": "Der Habicht sagt nichts. Sie schaut auf meine Schuhe. Staub. Und rosa Glitzer. Vom Karussell.",
+     "scene": {
+      "type": "image",
+      "name": "glitzer",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Sie kommt näher. Sie hebt langsam die Kamera.",
+     "scene": {
+      "type": "image",
+      "name": "habicht_a",
+      "zoom": 0.025
+     }
+    },
+    {
+     "say": "Da macht es Plopp. Direkt neben der Bühne. Eine Kapsel. Prall greift zuerst zu.",
+     "scene": {
+      "type": "image",
+      "name": "rohr_b",
+      "zoom": 0.0143
+     },
+     "boom": true
+    },
+    {
+     "say": "Er liest laut vor: Warm, Prall. Ganz warm.",
+     "scene": {
+      "type": "image",
+      "name": "zettel3",
+      "zoom": 0.025
+     }
+    },
+    {
+     "say": "Er wird so weiß wie sein Anzug. Denn er kennt diese Handschrift. Sie gehört Adele Morgenrot.",
+     "scene": {
+      "type": "image",
+      "name": "prall_o",
+      "zoom": 0.0125
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Zwölf Minuten vor sechs. Eine Frau, die seit neun Jahren verschwunden ist, schickt uns Post. Aus diesem Haus.",
+     "scene": {
+      "type": "image",
+      "name": "adele_bild",
+      "zoom": 0.0111
+     },
+     "hud": {
+      "titel": "NOCH 12 MINUTEN",
+      "stand": 0.12,
+      "text": "2 IM SPIEL"
+     }
+    },
+    {
+     "say": "Prall schreit: Sucht sie! Alle! Zwanzig Helfer rennen los. In jedes Stockwerk.",
+     "scene": {
+      "type": "image",
+      "name": "start2",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Nur der Habicht bleibt stehen. Sie sagt leise: Sie sind Nummer dreiundzwanzig.",
+     "scene": {
+      "type": "image",
+      "name": "habicht_n",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Ich sage: Und Sie suchen für einen Dieb. Dann schlage ich das Buch auf.",
+     "scene": {
+      "type": "image",
+      "name": "weste_buch",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Sie liest. Ihr Finger bleibt an einem Namen stehen. Erika Kolb. Verkäuferin. Zweiter Stock.",
+     "scene": {
+      "type": "image",
+      "name": "seite_kolb",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Sie sagt: Das ist meine Mutter. Sie geht mit siebzig noch putzen.",
+     "scene": {
+      "type": "image",
+      "name": "habicht_s",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Dann macht sie ihre Kamera aus. Und ruft ganz laut: Hier ist niemand!",
+     "scene": {
+      "type": "image",
+      "name": "habicht_aus",
+      "zoom": 0.0154
+     },
+     "boom": true
+    },
+    {
+     "say": "Noch zwei Minuten. Prall kommt zurück. Knallrot. Keine Adele. Kein Buch.",
+     "scene": {
+      "type": "image",
+      "name": "prall_a",
+      "zoom": 0.0182
+     },
+     "hud": {
+      "titel": "NOCH 2 MINUTEN",
+      "stand": 0.04,
+      "text": "2 IM SPIEL"
+     }
+    },
+    {
+     "say": "Aber die Kamera läuft. Also grinst er. Drei. Zwei. Eins. Sechs Uhr!",
+     "scene": {
+      "type": "image",
+      "name": "uhr",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Er ruft: Wir haben einen Gewinner! Dreiundzwanzig, komm raus! Er braucht nur noch eine Unterlage für den Scheck. Ich gebe ihm eine.",
+     "scene": {
+      "type": "image",
+      "name": "prall_h",
+      "zoom": 0.0091
+     }
+    },
+    {
+     "say": "Er unterschreibt. Hunderttausend Euro. Dann merkt er, worauf er schreibt. Schwarzes Leder.",
+     "scene": {
+      "type": "image",
+      "name": "scheck",
+      "zoom": 0.0167
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich ziehe die Weste aus. Darunter klebt meine Nummer. Ich stand drei Stunden neben ihm.",
+     "scene": {
+      "type": "image",
+      "name": "nummer",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Ich halte das Buch in die Kamera. Daneben den Scheck. Zweimal dieselbe Unterschrift. Vierhunderttausend Leute schauen zu.",
+     "scene": {
+      "type": "image",
+      "name": "beweis",
+      "zoom": 0.0118
+     }
+    },
+    {
+     "say": "Prall rennt zur Tür. Bei ihm geht sie sofort auf. Davor steht schon die Polizei. Der Habicht hat angerufen.",
+     "scene": {
+      "type": "image",
+      "name": "flucht",
+      "zoom": 0.0105
+     }
+    },
+    {
+     "say": "Bleibt eine Frage. Wo ist Nummer fünfzig?",
+     "scene": {
+      "type": "image",
+      "name": "ich_n",
+      "zoom": 0.0286
+     }
+    },
+    {
+     "say": "Da bewegt sich etwas im Schaufenster. Die Puppe im roten Mantel steht auf. Und streckt sich.",
+     "scene": {
+      "type": "image",
+      "name": "puppe_auf",
+      "zoom": 0.0125
+     },
+     "boom": true
+    },
+    {
+     "say": "Adele Morgenrot. Zweiundachtzig Jahre alt. Sechs Stunden still gesessen. Direkt hinter Prall. Live im Bild.",
+     "scene": {
+      "type": "image",
+      "name": "adele_h",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Neben ihr die alte Kasse. Mit Rohrpost.",
+     "scene": {
+      "type": "image",
+      "name": "fenster_nah",
+      "zoom": 0.0286
+     }
+    },
+    {
+     "say": "Sie sagt: Ohne das Buch hat mir keiner geglaubt. Und unter das Karussell komme ich nicht mehr. Also habe ich Sie eingeladen.",
+     "scene": {
+      "type": "image",
+      "name": "adele_n",
+      "zoom": 0.0091
+     }
+    },
+    {
+     "say": "Ich frage: Warum mich? Sie zieht einen alten Brief aus dem Mantel. Meinen Brief.",
+     "scene": {
+      "type": "image",
+      "name": "brief_alt",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Sie sagt: Weil Sie der Einzige waren, der hingeschaut hat.",
+     "scene": {
+      "type": "image",
+      "name": "adele_h2",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Der Bagger fährt wieder weg. Und die vier Millionen gehen zurück an die Verkäuferinnen.",
+     "scene": {
+      "type": "image",
+      "name": "bagger2",
+      "zoom": 0.0143
+     }
+    },
+    {
+     "say": "Das Preisgeld teilen wir. Genau durch zwei. Ich habe es dreimal nachgerechnet.",
+     "scene": {
+      "type": "image",
+      "name": "teilen",
+      "zoom": 0.0167
+     }
+    },
+    {
+     "say": "Dann gehe ich nach Hause. Zur automatischen Tür. Und zum ersten Mal in meinem Leben geht sie auf.",
+     "scene": {
+      "type": "image",
+      "name": "tuer_auf",
+      "zoom": 0.0111
+     }
+    }
+   ]
+  }
+ ]
+}

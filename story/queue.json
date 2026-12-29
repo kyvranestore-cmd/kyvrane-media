@@ -1,36 +1,36 @@
 {
- "id": "2026-12-28_klopfen",
- "datum": "2026-12-28",
+ "id": "2026-12-29_verstecken",
+ "datum": "2026-12-29",
  "parts": [
   {
    "nr": 1,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil1.mp4",
-   "caption": "Es klopft an der Raumstation. Von außen. Und der Einzige, der nachschaut, ist der Klempner. Teil 1/5. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #weltall #scifi",
-   "thumb_offset": 1500
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil1.mp4",
+   "caption": "50 Leute verstecken sich im Kaufhaus. Eine Frau sucht. Und plötzlich schickt ihm die Wand eine Nachricht. Teil 1/5. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #versteckspiel #spannung",
+   "thumb_offset": 2500
   },
   {
    "nr": 2,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil2.mp4",
-   "caption": "Ein Hund im Weltall, eine Rolle Klopapier und eine Schraube, die falsch fällt. Oder viel zu richtig? Teil 2/5. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #raumstation #spannung",
-   "thumb_offset": 8000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil2.mp4",
+   "caption": "30 Heizdecken gegen eine Wärmebildkamera. Aber was liegt da unter dem Karussell? Teil 2/5. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #verstecken #thriller",
+   "thumb_offset": 9000
   },
   {
    "nr": 3,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil3.mp4",
-   "caption": "Er zieht einen Stecker. Und die Erde geht aus. Teil 3/5. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist",
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil3.mp4",
+   "caption": "Er liegt auf dem Buch, das der Direktor vernichten will. Und die Tür geht nicht auf. Teil 3/5. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #krimi #plottwist",
    "thumb_offset": 3000
   },
   {
    "nr": 4,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil4.mp4",
-   "caption": "Noch drei Minuten wach. Nur ein Klempner kennt das grüne Rohr. Teil 4/5. Teil 5 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #countdown #thriller",
-   "thumb_offset": 3000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil4.mp4",
+   "caption": "Das beste Versteck? Direkt neben dem Mann, der dich sucht. Mit Weste und Klemmbrett. Teil 4/5. Teil 5 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #humor #cliffhanger",
+   "thumb_offset": 11000
   },
   {
    "nr": 5,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-28_klopfen_teil5.mp4",
-   "caption": "Achtzig Millionen schauen live zu, und dann läuft etwas durchs Bild. Aber wer hat eigentlich geklopft? Teil 5/5.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #twist #humor",
-   "thumb_offset": 2000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil5.mp4",
+   "caption": "Zwei Spieler fehlen noch. Einer steht auf der Bühne. Und der andere war die ganze Nacht im Bild. Hast du ihn gesehen? Teil 5/5.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist #finale",
+   "thumb_offset": 3000
   }
  ]
 }
