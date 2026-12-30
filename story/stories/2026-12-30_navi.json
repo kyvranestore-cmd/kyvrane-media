@@ -1,0 +1,651 @@
+{
+ "id": "2026-12-30_navi",
+ "voice": "M1",
+ "seed": 20261230,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Sechzehn Uhr acht. Mein Navi sagt: Bitte nicht umdrehen. Sie werden verfolgt.",
+     "scene": {
+      "type": "image",
+      "name": "navi_v",
+      "zoom": 0.02
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich bin Fahrlehrer. Das hier ist eine ganz normale Fahrstunde. Eigentlich.",
+     "scene": {
+      "type": "image",
+      "name": "ich_n",
+      "zoom": 0.0218
+     }
+    },
+    {
+     "say": "Am Steuer sitzt Hilde Quast. Einundsiebzig Jahre alt. Lederjacke. Neunmal durch die Prüfung gefallen.",
+     "scene": {
+      "type": "image",
+      "name": "ida_h",
+      "zoom": 0.0171
+     }
+    },
+    {
+     "say": "Immer aus demselben Grund. Sie verwechselt links und rechts.",
+     "scene": {
+      "type": "image",
+      "name": "schild_lr",
+      "zoom": 0.0267
+     }
+    },
+    {
+     "say": "Auf dem Übungsplatz stehe ich oft draußen. Dann rede ich per Funk mit ihr. Direkt durch den Autolautsprecher.",
+     "scene": {
+      "type": "image",
+      "name": "uebung",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Heute brauche ich keinen Funk. Heute redet das Navi. Ich drehe mich trotzdem um.",
+     "scene": {
+      "type": "image",
+      "name": "ich_um",
+      "zoom": 0.0171
+     }
+    },
+    {
+     "say": "Hinter uns fährt ein schwarzer Lieferwagen. Viel zu dicht.",
+     "scene": {
+      "type": "image",
+      "name": "van_v",
+      "zoom": 0.0267
+     },
+     "boom": true,
+     "hud": {
+      "titel": "VERFOLGER",
+      "stand": 0.2,
+      "text": "ABSTAND 5 M"
+     }
+    },
+    {
+     "say": "Das Navi sagt: Fahren Sie weiter, Hilde. Woher kennt das Gerät ihren Namen?",
+     "scene": {
+      "type": "image",
+      "name": "navi_ida",
+      "zoom": 0.0185
+     }
+    },
+    {
+     "say": "Es ist ganz neu. Gestern eingebaut. Von Rico aus der Werkstatt. Kostenlos. Das hätte mir zu denken geben müssen.",
+     "scene": {
+      "type": "image",
+      "name": "rico_w",
+      "zoom": 0.0126
+     }
+    },
+    {
+     "say": "Der Lieferwagen hupt. Er blinkt uns an. Er kommt näher.",
+     "scene": {
+      "type": "image",
+      "name": "jagd",
+      "zoom": 0.024
+     },
+     "hud": {
+      "titel": "VERFOLGER",
+      "stand": 0.08,
+      "text": "ABSTAND 2 M"
+     }
+    },
+    {
+     "say": "Nächste rechts, sagt das Navi. Schnell! Hilde nickt nur. Und biegt links ab.",
+     "scene": {
+      "type": "image",
+      "name": "kreuz_l",
+      "zoom": 0.0185
+     }
+    },
+    {
+     "say": "Mitten auf den Wochenmarkt. Links Käse. Rechts Blumen. Vor uns ein Mann mit vierzig Eiern.",
+     "scene": {
+      "type": "image",
+      "name": "markt",
+      "zoom": 0.016
+     }
+    },
+    {
+     "say": "Hilde bremst. Zwei Zentimeter vor den Eiern. Der Mann sagt: Danke. Hilde sagt: Gern.",
+     "scene": {
+      "type": "image",
+      "name": "eier",
+      "zoom": 0.0171
+     }
+    },
+    {
+     "say": "Der Lieferwagen bleibt stecken. Zwischen zwei Käseständen. Wir sind ihn los.",
+     "scene": {
+      "type": "image",
+      "name": "van_fest",
+      "zoom": 0.0218
+     },
+     "hud": {
+      "titel": "VERFOLGER",
+      "stand": 1,
+      "text": "ABSTAND 200 M"
+     }
+    },
+    {
+     "say": "Dann knackt der Lautsprecher. Das Navi sagt: Das war falsch! Rechts, habe ich gesagt!",
+     "scene": {
+      "type": "image",
+      "name": "navi_w",
+      "zoom": 0.0171
+     },
+     "boom": true
+    },
+    {
+     "say": "Hilde wird ganz still. Dann flüstert sie: Navis werden nicht wütend.",
+     "scene": {
+      "type": "image",
+      "name": "ida_o",
+      "zoom": 0.0218
+     }
+    },
+    {
+     "say": "Sie zeigt auf den Lautsprecher. Und diese Stimme da. Das ist meine.",
+     "scene": {
+      "type": "image",
+      "name": "innen_o",
+      "zoom": 0.02
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Meine Fahrschülerin ist einundsiebzig. Und das Navi, das uns durch die Stadt jagt, spricht mit ihrer Stimme.",
+     "scene": {
+      "type": "image",
+      "name": "innen_n",
+      "zoom": 0.0141
+     }
+    },
+    {
+     "say": "Hilde war früher Sprecherin. Vor zwanzig Jahren saß sie im Studio und las viertausend Sätze vor. Bitte wenden. Im Kreisverkehr die zweite Ausfahrt.",
+     "scene": {
+      "type": "image",
+      "name": "studio",
+      "zoom": 0.0104
+     }
+    },
+    {
+     "say": "Sie sagt: Aber einen Satz habe ich nie gesprochen. Sie werden verfolgt.",
+     "scene": {
+      "type": "image",
+      "name": "ida_n",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Also sitzt da irgendwo ein Mensch. Er tippt. Und das Navi liest es mit Hildes Stimme vor.",
+     "scene": {
+      "type": "image",
+      "name": "tipper",
+      "zoom": 0.0141
+     }
+    },
+    {
+     "say": "Ich will das Gerät ausschalten. Da sagt es: Finger weg, Fahrlehrer. Ich sehe euch.",
+     "scene": {
+      "type": "image",
+      "name": "navi_f",
+      "zoom": 0.0171
+     },
+     "boom": true
+    },
+    {
+     "say": "Über dem Spiegel blinkt ein rotes Licht. Eine Kamera.",
+     "scene": {
+      "type": "image",
+      "name": "kamera",
+      "zoom": 0.0267
+     }
+    },
+    {
+     "say": "Vorne ist die Straße gesperrt. Polizei. Sie durchsuchen jeden Wagen, der aus der Stadt will.",
+     "scene": {
+      "type": "image",
+      "name": "sperre",
+      "zoom": 0.016
+     },
+     "hud": {
+      "titel": "STRASSENSPERRE",
+      "stand": 0.3,
+      "text": "NOCH 100 M"
+     }
+    },
+    {
+     "say": "Im Radio sagt jemand: Das goldene Nebelhorn ist weg. Zwei Millionen Euro wert. Heute Nacht aus dem Hafenmuseum gestohlen.",
+     "scene": {
+      "type": "image",
+      "name": "museum",
+      "zoom": 0.0126
+     }
+    },
+    {
+     "say": "Ein Polizist kommt auf uns zu. Das Navi flüstert: Ein falsches Wort, und ihr seid die Diebe.",
+     "scene": {
+      "type": "image",
+      "name": "cop_n",
+      "zoom": 0.0141
+     }
+    },
+    {
+     "say": "Der Polizist sieht das Schild auf unserem Dach. Fahrschule. Er lacht. Und winkt uns durch.",
+     "scene": {
+      "type": "image",
+      "name": "cop_h",
+      "zoom": 0.016
+     }
+    },
+    {
+     "say": "Das Navi sagt: Danke. Genau dafür habe ich euch gebraucht.",
+     "scene": {
+      "type": "image",
+      "name": "navi_d",
+      "zoom": 0.024
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich sage: Hilde, sofort rechts ran. Sie fährt links ran.",
+     "scene": {
+      "type": "image",
+      "name": "linksran",
+      "zoom": 0.024
+     }
+    },
+    {
+     "say": "Ich öffne den Kofferraum. Ich hebe das Ersatzrad hoch. Darunter glänzt es golden.",
+     "scene": {
+      "type": "image",
+      "name": "koffer",
+      "zoom": 0.0185
+     },
+     "boom": true
+    },
+    {
+     "say": "Zwei Millionen Euro. In einem Fahrschulauto mit kaputter Heizung.",
+     "scene": {
+      "type": "image",
+      "name": "horn_nah",
+      "zoom": 0.0267
+     }
+    },
+    {
+     "say": "Da fällt ein Schatten auf uns. Der schwarze Lieferwagen ist wieder da. Und die Tür geht auf.",
+     "scene": {
+      "type": "image",
+      "name": "van_tuer",
+      "zoom": 0.0141
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Wir stehen am Straßenrand, mit zwei Millionen Euro Diebesgut. Und aus dem schwarzen Lieferwagen steigt ein Mann mit Krawatte und Stoppuhr.",
+     "scene": {
+      "type": "image",
+      "name": "stramm_v",
+      "zoom": 0.0114
+     }
+    },
+    {
+     "say": "Er ist knallrot im Gesicht. Er schreit: Frau Quast! Ihre Prüfung hat vor vierzig Minuten angefangen!",
+     "scene": {
+      "type": "image",
+      "name": "stramm_a",
+      "zoom": 0.015
+     },
+     "boom": true
+    },
+    {
+     "say": "Das ist Herr Stramm. Der Fahrprüfer. Er hat uns durch die halbe Stadt verfolgt. Weil wir ohne ihn losgefahren sind.",
+     "scene": {
+      "type": "image",
+      "name": "jagd2",
+      "zoom": 0.012
+     }
+    },
+    {
+     "say": "Ich hatte siebzehn Uhr im Kalender. Es war sechzehn Uhr. Mein Fehler.",
+     "scene": {
+      "type": "image",
+      "name": "uhr",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Ich zeige ihm das goldene Nebelhorn. Er sagt: Das gehört nicht zur Prüfung.",
+     "scene": {
+      "type": "image",
+      "name": "horn_str",
+      "zoom": 0.0185
+     }
+    },
+    {
+     "say": "Dann kommt ein Motorrad die Straße herunter. Der Fahrer nimmt den Helm ab. Es ist Rico. Der nette Mechaniker.",
+     "scene": {
+      "type": "image",
+      "name": "motorrad",
+      "zoom": 0.0126
+     },
+     "boom": true
+    },
+    {
+     "say": "Er grinst. Kein Polizist durchsucht ein Fahrschulauto, sagt er. Ihr wart das perfekte Taxi.",
+     "scene": {
+      "type": "image",
+      "name": "rico_h",
+      "zoom": 0.0171
+     }
+    },
+    {
+     "say": "Er springt in unser Auto. Die Tür knallt. Und weg ist er. Mit dem Horn.",
+     "scene": {
+      "type": "image",
+      "name": "weg",
+      "zoom": 0.016
+     }
+    },
+    {
+     "say": "Um siebzehn Uhr legt seine Fähre ab. Dann ist er für immer verschwunden. Noch elf Minuten.",
+     "scene": {
+      "type": "image",
+      "name": "faehre",
+      "zoom": 0.015
+     },
+     "hud": {
+      "titel": "NOCH 11 MINUTEN",
+      "stand": 0.9,
+      "text": "RICO: 1 KM VORSPRUNG"
+     }
+    },
+    {
+     "say": "Ich rufe die Polizei an. Alle Wagen stehen an der Sperre. Zwanzig Minuten, sagen sie.",
+     "scene": {
+      "type": "card",
+      "call": {
+       "name": "Polizei",
+       "status": "20 Minuten"
+      }
+     }
+    },
+    {
+     "say": "Herr Stramm schaut auf seine Stoppuhr. Dann wirft er Hilde seinen Schlüssel zu. Er sagt: Frau Quast. Die Prüfung läuft.",
+     "scene": {
+      "type": "image",
+      "name": "schluessel",
+      "zoom": 0.012
+     },
+     "boom": true
+    },
+    {
+     "say": "Hilde gibt Gas. Der Lieferwagen fliegt über die Kuppe. Herr Stramm schreibt mit.",
+     "scene": {
+      "type": "image",
+      "name": "sprung",
+      "zoom": 0.0185
+     },
+     "hud": {
+      "titel": "NOCH 9 MINUTEN",
+      "stand": 0.75,
+      "text": "RICO: 800 M VORSPRUNG"
+     }
+    },
+    {
+     "say": "Blinker vergessen, sagt er. Hilde sagt: Entschuldigung. Und fährt quer durch ein Maisfeld.",
+     "scene": {
+      "type": "image",
+      "name": "mais",
+      "zoom": 0.0185
+     },
+     "hud": {
+      "titel": "NOCH 8 MINUTEN",
+      "stand": 0.65,
+      "text": "RICO: 500 M VORSPRUNG"
+     }
+    },
+    {
+     "say": "Da vorne ist er. Vierhundert Meter. Aber unser Fahrschulauto ist schneller. Wir holen ihn nicht ein.",
+     "scene": {
+      "type": "image",
+      "name": "hinter",
+      "zoom": 0.015
+     },
+     "hud": {
+      "titel": "NOCH 7 MINUTEN",
+      "stand": 0.55,
+      "text": "RICO: 400 M VORSPRUNG"
+     }
+    },
+    {
+     "say": "Da spüre ich etwas an meinem Gürtel. Mein Funkgerät.",
+     "scene": {
+      "type": "image",
+      "name": "funk",
+      "zoom": 0.0267
+     },
+     "boom": true
+    },
+    {
+     "say": "Rico sitzt in meinem Auto. Mit meinem Lautsprecher. Und er hört auf ein Navi, das klingt wie Hilde.",
+     "scene": {
+      "type": "image",
+      "name": "rico_auto",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Ich halte ihr das Funkgerät hin. Sie lächelt. Und räuspert sich.",
+     "scene": {
+      "type": "image",
+      "name": "ida_funk",
+      "zoom": 0.0218
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Ein Dieb rast mit zwei Millionen Euro zur Fähre. Noch sechs Minuten. Und wir haben nur ein Funkgerät und eine Rentnerin.",
+     "scene": {
+      "type": "image",
+      "name": "hinter",
+      "zoom": 0.0114
+     },
+     "hud": {
+      "titel": "NOCH 6 MINUTEN",
+      "stand": 0.45,
+      "text": "RICO: 400 M VORSPRUNG"
+     }
+    },
+    {
+     "say": "Hilde drückt auf den Knopf. Ganz ruhig sagt sie: Achtung. Polizeikontrolle voraus. Ihre Route wird neu berechnet.",
+     "scene": {
+      "type": "image",
+      "name": "ida_funk",
+      "zoom": 0.0141
+     }
+    },
+    {
+     "say": "Vorne bremst Rico. Er glaubt ihr. Er hat das Navi ja selbst eingebaut.",
+     "scene": {
+      "type": "image",
+      "name": "rico_auto",
+      "zoom": 0.0185
+     },
+     "hud": {
+      "titel": "NOCH 4 MINUTEN",
+      "stand": 0.3,
+      "text": "RICO: 150 M VORSPRUNG"
+     }
+    },
+    {
+     "say": "Der Plan ist einfach. An der Kreuzung geht es rechts zur Hafenpolizei. Genau da soll er rein.",
+     "scene": {
+      "type": "image",
+      "name": "plan",
+      "zoom": 0.0141
+     }
+    },
+    {
+     "say": "Noch hundert Meter. Hilde holt Luft. Und sagt: Jetzt links abbiegen.",
+     "scene": {
+      "type": "image",
+      "name": "ida_funk2",
+      "zoom": 0.0218
+     },
+     "boom": true,
+     "hud": {
+      "titel": "NOCH 2 MINUTEN",
+      "stand": 0.15,
+      "text": "KREUZUNG IN 100 M"
+     }
+    },
+    {
+     "say": "Ich schreie: Rechts! Hilde, rechts! Zu spät. Rico biegt links ab.",
+     "scene": {
+      "type": "image",
+      "name": "ich_o",
+      "zoom": 0.0218
+     }
+    },
+    {
+     "say": "Links liegt der Kai. Da wartet ein weißes Schiff. Die Rampe ist offen. Rico fährt einfach drauf.",
+     "scene": {
+      "type": "image",
+      "name": "rampe",
+      "zoom": 0.0141
+     },
+     "hud": {
+      "titel": "NOCH 1 MINUTE",
+      "stand": 0.06
+     }
+    },
+    {
+     "say": "Die Rampe geht hoch. Siebzehn Uhr. Das Schiff legt ab. Mit Rico. Mit dem Horn. Mit meinem Auto.",
+     "scene": {
+      "type": "image",
+      "name": "schiff_weg",
+      "zoom": 0.0133
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich setze mich auf den Boden. Herr Stramm schreibt auf: Links und rechts verwechselt. Schon wieder.",
+     "scene": {
+      "type": "image",
+      "name": "boden",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Hilde sagt: Lesen Sie doch mal, was auf dem Schiff steht.",
+     "scene": {
+      "type": "image",
+      "name": "ida_h2",
+      "zoom": 0.0218
+     }
+    },
+    {
+     "say": "Da hängt ein großes Banner. Betriebsausflug der Polizei. Zweihundert Gäste.",
+     "scene": {
+      "type": "image",
+      "name": "banner",
+      "zoom": 0.024
+     },
+     "boom": true
+    },
+    {
+     "say": "An Deck steht Rico. Um ihn herum zweihundert Polizisten mit Kuchen. Einer hat sogar Handschellen dabei.",
+     "scene": {
+      "type": "image",
+      "name": "deck",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Ich starre Hilde an. Sie haben das gewusst? Sie sagt: Ich habe links und rechts noch nie verwechselt.",
+     "scene": {
+      "type": "image",
+      "name": "talk_",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Auch auf dem Markt nicht. Beim ersten Satz wusste sie, dass das Navi lügt. Also ist sie falsch abgebogen. Mit Absicht.",
+     "scene": {
+      "type": "image",
+      "name": "kreuz_l",
+      "zoom": 0.0114
+     }
+    },
+    {
+     "say": "Und die neun Prüfungen? Auch Absicht. Sie sagt: Mit Führerschein muss ich allein fahren. Das ist doch langweilig.",
+     "scene": {
+      "type": "image",
+      "name": "neun",
+      "zoom": 0.0133
+     }
+    },
+    {
+     "say": "Das Museum bekommt sein Horn zurück. Und wir bekommen zwanzigtausend Euro Belohnung.",
+     "scene": {
+      "type": "image",
+      "name": "museum2",
+      "zoom": 0.02
+     }
+    },
+    {
+     "say": "Dann gibt Herr Stramm ihr feierlich die Hand. Frau Quast. Sie haben bestanden.",
+     "scene": {
+      "type": "image",
+      "name": "hand",
+      "zoom": 0.0185
+     }
+    },
+    {
+     "say": "Hilde wird blass. Sie steigt wieder ein. Rückwärtsgang. Und sie rollt ganz langsam über seine Stoppuhr.",
+     "scene": {
+      "type": "image",
+      "name": "platt",
+      "zoom": 0.015
+     }
+    },
+    {
+     "say": "Herr Stramm schaut nach unten. Er sagt: Durchgefallen. Hilde strahlt mich an. Dann bis Dienstag.",
+     "scene": {
+      "type": "image",
+      "name": "schluss",
+      "zoom": 0.016
+     }
+    }
+   ]
+  }
+ ]
+}

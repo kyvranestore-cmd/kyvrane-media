@@ -1,35 +1,29 @@
 {
- "id": "2026-12-29_verstecken",
- "datum": "2026-12-29",
+ "id": "2026-12-30_navi",
+ "datum": "2026-12-30",
  "parts": [
   {
    "nr": 1,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil1.mp4",
-   "caption": "50 Leute verstecken sich im Kaufhaus. Eine Frau sucht. Und plötzlich schickt ihm die Wand eine Nachricht. Teil 1/5. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #versteckspiel #spannung",
-   "thumb_offset": 2500
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil1.mp4",
+   "caption": "Dein Navi sagt: Bitte nicht umdrehen. Sie werden verfolgt. Was machst du? Hilde (71) biegt einfach falsch ab. Teil 1/4. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #fahrschule #spannung",
+   "thumb_offset": 1500
   },
   {
    "nr": 2,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil2.mp4",
-   "caption": "30 Heizdecken gegen eine Wärmebildkamera. Aber was liegt da unter dem Karussell? Teil 2/5. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #verstecken #thriller",
-   "thumb_offset": 9000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil2.mp4",
+   "caption": "Das Navi sieht alles, hört alles und will aus der Stadt raus. Warum ausgerechnet mit einem Fahrschulauto? Teil 2/4. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #thriller #cliffhanger",
+   "thumb_offset": 2500
   },
   {
    "nr": 3,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil3.mp4",
-   "caption": "Er liegt auf dem Buch, das der Direktor vernichten will. Und die Tür geht nicht auf. Teil 3/5. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #krimi #plottwist",
-   "thumb_offset": 3000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil3.mp4",
+   "caption": "Der schwarze Lieferwagen hat uns eingeholt. Und der Mann darin ist richtig sauer. Nur anders, als du denkst. Teil 3/4. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #verfolgungsjagd #humor",
+   "thumb_offset": 9000
   },
   {
    "nr": 4,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil4.mp4",
-   "caption": "Das beste Versteck? Direkt neben dem Mann, der dich sucht. Mit Weste und Klemmbrett. Teil 4/5. Teil 5 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #humor #cliffhanger",
-   "thumb_offset": 11000
-  },
-  {
-   "nr": 5,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-29_verstecken_teil5.mp4",
-   "caption": "Zwei Spieler fehlen noch. Einer steht auf der Bühne. Und der andere war die ganze Nacht im Bild. Hast du ihn gesehen? Teil 5/5.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist #finale",
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil4.mp4",
+   "caption": "Noch sechs Minuten bis zur Fähre. Ein Dieb, ein Funkgerät und eine Rentnerin, die links und rechts verwechselt. Oder? Teil 4/4.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist #finale",
    "thumb_offset": 3000
   }
  ]

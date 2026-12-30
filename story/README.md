@@ -8,6 +8,7 @@ Nach geaenderten Texten die .plan.json der Story loeschen, damit die Stimme neu 
 Lange Parts: jeden Part einzeln rendern (`... render 1`, `... render 2`), damit kein Zeitlimit greift. Die Ausgabe nennt die reine Erzaehlzeit je Part.
 Videos hochladen: `bash story/push_videos.sh <id>` (Branch "videos", enthaelt immer nur die neueste Geschichte). Keine Videos auf main committen.
 Schnell arbeiten (Ziel: 15 Minuten fuer alles): Szenen mit `from kit import *` bauen (Figuren mit Mimik, Tueren, Papier, Uhr, Kalender), nur neue Orte und Gegenstaende selbst zeichnen.
+- Stimme M1: den Namen "Ida" spricht sie wie "wieder" aus, "Hilde" klingt klar. Nie zwei audio-Laeufe gleichzeitig starten, solange das Stimmmodell noch nicht geladen ist (erster Download).
 Oben (y 0 bis 230) nichts Wichtiges zeichnen: dort sitzt das Schild "TEIL x/y".
 
 ## Feedback von Marcel (geht vor allem anderen, auch vor der Aufgabenbeschreibung)
