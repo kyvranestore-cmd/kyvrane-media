@@ -1,30 +1,30 @@
 {
- "id": "2026-12-30_navi",
- "datum": "2026-12-30",
+ "id": "2026-12-31_pinguin",
+ "datum": "2026-12-31",
  "parts": [
   {
    "nr": 1,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil1.mp4",
-   "caption": "Dein Navi sagt: Bitte nicht umdrehen. Sie werden verfolgt. Was machst du? Hilde (71) biegt einfach falsch ab. Teil 1/4. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #fahrschule #spannung",
-   "thumb_offset": 1500
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil1.mp4",
+   "caption": "Noch 29 Minuten bis Mitternacht. Dann sind zwei Millionen Euro wertlos, und Toni steckt in der Schiffsküche fest.\nTeil 1/4. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #silvester #spannung",
+   "thumb_offset": 1900
   },
   {
    "nr": 2,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil2.mp4",
-   "caption": "Das Navi sieht alles, hört alles und will aus der Stadt raus. Warum ausgerechnet mit einem Fahrschulauto? Teil 2/4. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #thriller #cliffhanger",
-   "thumb_offset": 2500
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil2.mp4",
+   "caption": "Zehn Sekunden ohne Strom, ein fremder Safe und ein Pinguin mit Käsebrot. Was soll da schiefgehen?\nTeil 2/4. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #coup #kreuzfahrt",
+   "thumb_offset": 40800
   },
   {
    "nr": 3,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil3.mp4",
-   "caption": "Der schwarze Lieferwagen hat uns eingeholt. Und der Mann darin ist richtig sauer. Nur anders, als du denkst. Teil 3/4. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #verfolgungsjagd #humor",
-   "thumb_offset": 9000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil3.mp4",
+   "caption": "Festgenommen, zehn Minuten vor Mitternacht, im Pinguinkostüm. Schafft Toni es noch bis Deck zwölf?\nTeil 3/4. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #cliffhanger #pinguin",
+   "thumb_offset": 1900
   },
   {
    "nr": 4,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-30_navi_teil4.mp4",
-   "caption": "Noch sechs Minuten bis zur Fähre. Ein Dieb, ein Funkgerät und eine Rentnerin, die links und rechts verwechselt. Oder? Teil 4/4.\n\nFiktive Geschichte, Stimme KI-generiert.\n\n#storytime #geschichten #kurzgeschichte #plottwist #finale",
-   "thumb_offset": 3000
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil4.mp4",
+   "caption": "Mitternacht ist vorbei, die Millionen sind weg. Aber wer bestimmt auf einem Schiff eigentlich, wie spät es ist?\nTeil 4/4.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #plottwist #neujahr",
+   "thumb_offset": 1900
   }
  ]
 }

@@ -1,0 +1,698 @@
+{
+ "id": "2026-12-31_pinguin",
+ "voice": "M1",
+ "seed": 20261231,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Noch neunundzwanzig Minuten, dann sind zwei Millionen Euro wertlos. Und ich stehe bis zu den Ellenbogen im Spülwasser.",
+     "scene": {
+      "type": "image",
+      "name": "spuele"
+     },
+     "hud": {
+      "titel": "NOCH 29 MINUTEN",
+      "stand": 0.97
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich heiße Toni. Ich spüle Teller auf einem Kreuzfahrtschiff. Mitten im Pazifik, in der Silvesternacht.",
+     "scene": {
+      "type": "image",
+      "name": "schiff",
+      "zoom": 0.03
+     }
+    },
+    {
+     "say": "Heute früh gab mir eine alte Dame ein Trinkgeld. Kein Geld. Ein Los der Bordlotterie. Nummer siebenundsiebzig.",
+     "scene": {
+      "type": "image",
+      "name": "dame",
+      "swap": "los",
+      "at": 2
+     }
+    },
+    {
+     "say": "Eben kam die Durchsage. Hauptgewinn. Zwei Millionen. Nummer siebenundsiebzig.",
+     "scene": {
+      "type": "image",
+      "name": "durchsage"
+     }
+    },
+    {
+     "say": "Ich schreie so laut, dass der Koch die Pfanne fallen lässt.",
+     "scene": {
+      "type": "image",
+      "name": "koch_schreck"
+     },
+     "boom": true
+    },
+    {
+     "say": "Die Regel ist einfach. Das Los muss bis Mitternacht an den Schalter auf Deck zwölf. Einunddreißigster Dezember, Bordzeit.",
+     "scene": {
+      "type": "image",
+      "name": "regel"
+     }
+    },
+    {
+     "say": "Ich bin auf Deck null. Zwölf Stockwerke. Achtundzwanzig Minuten. Lachhaft einfach.",
+     "scene": {
+      "type": "image",
+      "name": "decks"
+     },
+     "hud": {
+      "titel": "NOCH 28 MINUTEN",
+      "stand": 0.93,
+      "text": "DECK 0 VON 12"
+     }
+    },
+    {
+     "say": "Da klingelt das Küchentelefon. Jede Nacht dieselbe trockene Stimme. Ein Käsebrot, bitte. Mit Gurke. Für die Nachtschicht oben.",
+     "scene": {
+      "type": "image",
+      "name": "telefon"
+     }
+    },
+    {
+     "say": "Ich habe keine Ahnung, wer das ist. Aber wer nachts arbeitet, muss essen. Also schmiere ich das Brot. So viel Zeit muss sein.",
+     "scene": {
+      "type": "image",
+      "name": "brot_bild"
+     }
+    },
+    {
+     "say": "Dabei sehe ich den Dienstplan an der Wand. Da steht der erste Januar zweimal. Druckfehler, denke ich.",
+     "scene": {
+      "type": "image",
+      "name": "plan"
+     }
+    },
+    {
+     "say": "Dann geht die Tür auf. Weißer Anzug, goldene Uhr, ein Lächeln wie ein Hai. Zander, der Chef der Lotterie.",
+     "scene": {
+      "type": "image",
+      "name": "zander_tuer"
+     }
+    },
+    {
+     "say": "Herzlichen Glückwunsch, sagt er. Ich muss das Los nur kurz prüfen. Ich gebe es ihm. Ja, ich weiß.",
+     "scene": {
+      "type": "image",
+      "name": "uebergabe"
+     }
+    },
+    {
+     "say": "Er hält es gegen das Licht. Er nickt. Er steckt es ein. Dann geht er hinaus und dreht den Schlüssel um. Von außen.",
+     "scene": {
+      "type": "image",
+      "name": "zander_los",
+      "swap": "bullauge",
+      "at": 3
+     }
+    },
+    {
+     "say": "Durch das Bullauge in der Tür sagt er: Nicht abgeholte Gewinne gehören der Lotterie. Und die Lotterie, das bin ich.",
+     "scene": {
+      "type": "image",
+      "name": "bullauge",
+      "zoom": 0.05,
+      "cy": 760
+     },
+     "boom": true
+    },
+    {
+     "say": "Der Koch rüttelt an der Tür. Stahl, sagt er. Vier Zentimeter dick. Hier kommt keiner raus.",
+     "scene": {
+      "type": "image",
+      "name": "koch_tuer"
+     },
+     "hud": {
+      "titel": "NOCH 25 MINUTEN",
+      "stand": 0.83
+     }
+    },
+    {
+     "say": "Ich schaue an ihm vorbei. In der Wand ist eine Klappe, so groß wie ein Backofen. Der Speiseaufzug.",
+     "scene": {
+      "type": "image",
+      "name": "klappe",
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Ich nehme das Käsebrot, ziehe den Bauch ein und krieche hinein. Der Koch drückt auf zwölf.",
+     "scene": {
+      "type": "image",
+      "name": "im_aufzug"
+     }
+    },
+    {
+     "say": "Es ruckelt. Es ist stockdunkel. Deck drei. Deck fünf. Deck sechs. Dann bleibt der Aufzug stehen.",
+     "scene": {
+      "type": "image",
+      "name": "schacht"
+     },
+     "hud": {
+      "titel": "NOCH 23 MINUTEN",
+      "stand": 0.77,
+      "text": "DECK 6 VON 12"
+     }
+    },
+    {
+     "say": "Und direkt vor mir öffnet jemand ganz langsam die Klappe.",
+     "scene": {
+      "type": "image",
+      "name": "spalt"
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Noch zweiundzwanzig Minuten, und ich stecke mit einem Käsebrot im Speiseaufzug. Mein Los über zwei Millionen Euro hat ein Dieb im weißen Anzug.",
+     "scene": {
+      "type": "image",
+      "name": "im_aufzug"
+     },
+     "hud": {
+      "titel": "NOCH 22 MINUTEN",
+      "stand": 0.73
+     }
+    },
+    {
+     "say": "Die Klappe geht auf. Ein Gesicht voller Öl schaut herein. Falsches Stockwerk, sagt es. Hier ist nur die Lüftung.",
+     "scene": {
+      "type": "image",
+      "name": "bo"
+     }
+    },
+    {
+     "say": "Das ist Bo, der Maschinist. Ich spüle ihm jeden Tag neun Kaffeetassen. Er schuldet mir was.",
+     "scene": {
+      "type": "image",
+      "name": "bo_toni"
+     }
+    },
+    {
+     "say": "Zander hat einen Safe, sagt Bo. Im Büro hinter der Bühne. Fingerabdruck, Stahl, Alarm. Keine Chance.",
+     "scene": {
+      "type": "image",
+      "name": "safe_zu"
+     }
+    },
+    {
+     "say": "Außer, der Strom fällt aus. Dann springt er auf. Zander hat das billigste Modell gekauft.",
+     "scene": {
+      "type": "image",
+      "name": "bo",
+      "zoom": 0.06,
+      "cy": 760
+     }
+    },
+    {
+     "say": "Bo kann den Strom für zehn Sekunden abschalten. Genau um zehn vor zwölf. Mehr merkt die Brücke.",
+     "scene": {
+      "type": "image",
+      "name": "hebel"
+     },
+     "hud": {
+      "titel": "NOCH 19 MINUTEN",
+      "stand": 0.63
+     }
+    },
+    {
+     "say": "Ich brauche also eine Verkleidung. Im Flur steht ein Wagen mit Kostümen. Ich habe die Wahl. Meerjungfrau oder Pinguin.",
+     "scene": {
+      "type": "image",
+      "name": "kostueme"
+     }
+    },
+    {
+     "say": "Eine Minute später watschelt ein Pinguin durch den Ballsaal. Achthundert Gäste. Niemand schaut zweimal hin.",
+     "scene": {
+      "type": "image",
+      "name": "ballsaal"
+     }
+    },
+    {
+     "say": "Fast niemand. Ein kleiner Junge zeigt auf mich und ruft: Mama, der Pinguin hat ein Käsebrot.",
+     "scene": {
+      "type": "image",
+      "name": "junge"
+     }
+    },
+    {
+     "say": "Zander steht auf der Bühne. Leider hat sich der Gewinner nicht gemeldet, sagt er ins Mikrofon. Wie traurig.",
+     "scene": {
+      "type": "image",
+      "name": "buehne"
+     }
+    },
+    {
+     "say": "Ich schiebe mich hinter den Vorhang. Da ist das Büro. Da ist der Safe. Ich zähle leise mit.",
+     "scene": {
+      "type": "image",
+      "name": "safe_pinguin"
+     },
+     "hud": {
+      "titel": "NOCH 11 MINUTEN",
+      "stand": 0.37
+     }
+    },
+    {
+     "say": "Licht aus. Klick. Die Safetür springt auf. Ich greife hinein.",
+     "scene": {
+      "type": "image",
+      "name": "dunkel"
+     },
+     "boom": true,
+     "mute": true
+    },
+    {
+     "say": "Drei Geldbündel. Ein falscher Schnurrbart. Eine Zahnbürste. Aber kein Los.",
+     "scene": {
+      "type": "image",
+      "name": "safe_offen"
+     }
+    },
+    {
+     "say": "Das Licht geht an. Hinter mir klatscht jemand. Ganz langsam.",
+     "scene": {
+      "type": "image",
+      "name": "safe_offen",
+      "zoom": 0.06,
+      "cx": 300,
+      "cy": 1000,
+      "swap": "zander_klatscht",
+      "at": 1
+     }
+    },
+    {
+     "say": "Zander. In der Hand hält er mein Los. Im Safe, fragt er? Für wie dumm halten Sie mich?",
+     "scene": {
+      "type": "image",
+      "name": "zander_los"
+     }
+    },
+    {
+     "say": "Er hebt sein Funkgerät. Sicherheit, bitte. Hier bricht gerade ein Pinguin ein.",
+     "scene": {
+      "type": "image",
+      "name": "zander_funk"
+     },
+     "hud": {
+      "titel": "NOCH 10 MINUTEN",
+      "stand": 0.33
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Zehn Minuten vor Mitternacht werde ich festgenommen. Als Pinguin. Und der Mann, der mein Los über zwei Millionen hat, schaut lächelnd zu.",
+     "scene": {
+      "type": "image",
+      "name": "wachen"
+     },
+     "hud": {
+      "titel": "NOCH 10 MINUTEN",
+      "stand": 0.33
+     },
+     "boom": true
+    },
+    {
+     "say": "Zwei Wachleute kommen herein. Der eine ist breit wie ein Schrank. Der andere wie zwei.",
+     "scene": {
+      "type": "image",
+      "name": "wachen",
+      "zoom": 0.05,
+      "cx": 800,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Ich tue das Einzige, was ein Pinguin kann. Ich lasse mich auf den Bauch fallen. Und rutsche.",
+     "scene": {
+      "type": "image",
+      "name": "rutsch"
+     }
+    },
+    {
+     "say": "Zwischen vier Beinen durch. Über das Parkett. Unter dem Buffet hindurch. Hinten stehe ich wieder auf, mit einer Garnele am Schnabel.",
+     "scene": {
+      "type": "image",
+      "name": "rutsch",
+      "zoom": 0.05,
+      "cx": 300,
+      "swap": "garnele",
+      "at": 3
+     }
+    },
+    {
+     "say": "Zander springt in den gläsernen Aufzug. Er will hoch zu Deck zwölf. Er will zusehen, wie meine Zeit abläuft.",
+     "scene": {
+      "type": "image",
+      "name": "glaslift"
+     }
+    },
+    {
+     "say": "Ich nehme die Treppe. Auf Deck acht verliere ich den linken Pinguinfuß. Auf Deck zehn den rechten.",
+     "scene": {
+      "type": "image",
+      "name": "treppe"
+     },
+     "hud": {
+      "titel": "NOCH 6 MINUTEN",
+      "stand": 0.2,
+      "text": "DECK 10 VON 12"
+     }
+    },
+    {
+     "say": "Da bleibt der Aufzug stehen. Mitten zwischen zwei Decks. Zander klopft gegen das Glas. Danke, Bo.",
+     "scene": {
+      "type": "image",
+      "name": "glaslift_stopp"
+     }
+    },
+    {
+     "say": "Ich winke ihm im Vorbeilaufen. Mit der Flosse.",
+     "scene": {
+      "type": "image",
+      "name": "winken"
+     }
+    },
+    {
+     "say": "Deck zwölf. Der Schalter. Dahinter sitzt ein junger Mann mit einem Stempel. Er sagt: Das Los, bitte.",
+     "scene": {
+      "type": "image",
+      "name": "schalter"
+     },
+     "hud": {
+      "titel": "NOCH 4 MINUTEN",
+      "stand": 0.13
+     }
+    },
+    {
+     "say": "Das Los. Das Los steckt in Zanders Tasche. Und Zander steckt im Aufzug. Ganz toll gemacht, Toni.",
+     "scene": {
+      "type": "image",
+      "name": "pinguin_oh"
+     }
+    },
+    {
+     "say": "Bo, lass ihn wieder fahren! Ich brülle es durch das ganze Treppenhaus. Es ruckt. Der Aufzug kommt. Die Tür geht auf. Ich springe.",
+     "scene": {
+      "type": "image",
+      "name": "sprung"
+     },
+     "hud": {
+      "titel": "NOCH 2 MINUTEN",
+      "stand": 0.07
+     }
+    },
+    {
+     "say": "Wir rollen über das Deck. Ich habe das Los. Nein, er. Nein, ich. Dann heben mich vier Hände hoch.",
+     "scene": {
+      "type": "image",
+      "name": "sprung",
+      "zoom": 0.06,
+      "cx": 700,
+      "cy": 800,
+      "swap": "hochgehoben",
+      "at": 4
+     }
+    },
+    {
+     "say": "Drei Meter vor dem Schalter hänge ich in der Luft. Achthundert Leute zählen. Zehn. Neun. Acht.",
+     "scene": {
+      "type": "image",
+      "name": "hochgehoben"
+     },
+     "hud": {
+      "titel": "NOCH 10 SEKUNDEN",
+      "stand": 0.03
+     }
+    },
+    {
+     "say": "Ich strecke die Flosse aus. Es fehlt ein Meter. Drei. Zwei. Eins.",
+     "scene": {
+      "type": "image",
+      "name": "flosse"
+     },
+     "mute": true
+    },
+    {
+     "say": "Frohes neues Jahr! Alle jubeln. Der junge Mann klappt den Schalter zu.",
+     "scene": {
+      "type": "image",
+      "name": "feuerwerk",
+      "swap": "schalter_zu",
+      "at": 2
+     },
+     "boom": true
+    },
+    {
+     "say": "Zander richtet seinen Kragen. Dann drückt er mir das Los in die Flosse. Behalten Sie es, sagt er. Als Andenken.",
+     "scene": {
+      "type": "image",
+      "name": "andenken"
+     }
+    },
+    {
+     "say": "Eben war es zwei Millionen wert. Jetzt ist es nur noch Papier.",
+     "scene": {
+      "type": "image",
+      "name": "los_grau"
+     }
+    },
+    {
+     "say": "Da klingelt am Schalter das Telefon. Der junge Mann hebt ab. Er wird blass. Dann hält er mir den Hörer hin.",
+     "scene": {
+      "type": "image",
+      "name": "hoerer"
+     }
+    },
+    {
+     "say": "Eine trockene Stimme sagt: Wo bleibt eigentlich mein Käsebrot?",
+     "scene": {
+      "type": "image",
+      "name": "hoerer",
+      "zoom": 0.02,
+      "cx": 640,
+      "cy": 500
+     },
+     "boom": true
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Vier Minuten nach Mitternacht stehe ich als Pinguin am Telefon. Ich habe gerade zwei Millionen Euro verloren. Und jemand will ein Käsebrot.",
+     "scene": {
+      "type": "image",
+      "name": "pinguin_tel"
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich greife unter den Flügel. Da ist es noch. Etwas platt. Kommt sofort, sage ich. Wohin denn? Die Stimme sagt: Auf die Brücke.",
+     "scene": {
+      "type": "image",
+      "name": "brot_platt"
+     }
+    },
+    {
+     "say": "Zander lacht. Bringt sie ruhig hoch. Dann wird sie gleich gefeuert. Er kommt mit. Das will er sehen.",
+     "scene": {
+      "type": "image",
+      "name": "zander_lacht"
+     }
+    },
+    {
+     "say": "Die Brücke. Es ist dunkel, überall kleine Lichter. Am Steuer steht eine Frau mit vier goldenen Streifen.",
+     "scene": {
+      "type": "image",
+      "name": "bruecke"
+     }
+    },
+    {
+     "say": "Die Nachtschicht oben, das ist die Kapitänin. Seit drei Monaten schmiere ich der Chefin des ganzen Schiffs die Brote.",
+     "scene": {
+      "type": "image",
+      "name": "kapitaenin"
+     }
+    },
+    {
+     "say": "Sie beißt hinein. Sie kaut lange. Dann sagt sie: Sie sind zum ersten Mal zu spät. Was ist passiert?",
+     "scene": {
+      "type": "image",
+      "name": "kap_brot"
+     }
+    },
+    {
+     "say": "Ich erzähle alles. Zander winkt ab. Die Frist war Mitternacht. Einunddreißigster Dezember, Bordzeit. So steht es in den Regeln.",
+     "scene": {
+      "type": "image",
+      "name": "zander_regel"
+     }
+    },
+    {
+     "say": "Die Kapitänin nickt. Stimmt, sagt sie. Regeln sind Regeln. Zander grinst. Ich schaue auf meine nackten Füße.",
+     "scene": {
+      "type": "image",
+      "name": "fuesse"
+     }
+    },
+    {
+     "say": "Dann fragt sie: Herr Zander, wer bestimmt eigentlich die Bordzeit? Zander hört auf zu grinsen.",
+     "scene": {
+      "type": "image",
+      "name": "kap_zander"
+     },
+     "boom": true,
+     "mute": true
+    },
+    {
+     "say": "Sie zeigt auf die Seekarte. Eine Linie, quer durch den Pazifik. Die Datumsgrenze. Wer sie nach Osten überquert, erlebt denselben Tag noch einmal.",
+     "scene": {
+      "type": "image",
+      "name": "karte"
+     }
+    },
+    {
+     "say": "Geplant war die Umstellung erst morgen Nacht. Darum stand der erste Januar zweimal im Dienstplan. Es war gar kein Druckfehler.",
+     "scene": {
+      "type": "image",
+      "name": "plan",
+      "zoom": 0.05,
+      "cy": 850
+     }
+    },
+    {
+     "say": "Aber wann die Uhren umgestellt werden, sagt sie, das entscheidet nur eine Person. Und die hat gerade ein sehr gutes Käsebrot gegessen.",
+     "scene": {
+      "type": "image",
+      "name": "kap_brot",
+      "zoom": 0.05,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Sie nimmt das Mikrofon. Meine Damen und Herren, hier spricht die Kapitänin. Wir überqueren gerade die Datumsgrenze. Ich stelle die Uhren um vierundzwanzig Stunden zurück.",
+     "scene": {
+      "type": "image",
+      "name": "kap_mikro",
+      "swap": "kalender31",
+      "at": 3
+     }
+    },
+    {
+     "say": "Es ist wieder der einunddreißigste Dezember. Sie dürfen heute Abend noch einmal feiern.",
+     "scene": {
+      "type": "image",
+      "name": "kalender31",
+      "zoom": 0.05
+     },
+     "boom": true
+    },
+    {
+     "say": "Drei Sekunden ist es still. Dann jubelt das ganze Schiff. Und Zander starrt auf das Los in meiner Flosse. Er hat es mir selbst gegeben.",
+     "scene": {
+      "type": "image",
+      "name": "los_flosse"
+     }
+    },
+    {
+     "say": "Er springt. Ich renne. Raus aus der Brücke, die Treppe hinunter. Jetzt jagt er mich.",
+     "scene": {
+      "type": "image",
+      "name": "jagd"
+     }
+    },
+    {
+     "say": "Unten stehen der Schrank und der Doppelschrank. Sie lassen mich durch. Dann machen sie wieder zu.",
+     "scene": {
+      "type": "image",
+      "name": "wand"
+     }
+    },
+    {
+     "say": "Zander prallt gegen drei Meter Muskeln. Es klingt wie ein nasser Fisch.",
+     "scene": {
+      "type": "image",
+      "name": "prall"
+     },
+     "boom": true
+    },
+    {
+     "say": "Ich knalle das Los auf den Schalter. Der junge Mann schaut auf das Datum. Einunddreißigster Dezember. Er hebt den Stempel. Rums. Gültig.",
+     "scene": {
+      "type": "image",
+      "name": "schalter",
+      "swap": "gueltig",
+      "at": 4
+     }
+    },
+    {
+     "say": "Zander muss im nächsten Hafen von Bord. Mit zwei Koffern und einer Anzeige.",
+     "scene": {
+      "type": "image",
+      "name": "hafen"
+     }
+    },
+    {
+     "say": "Am Abend feiern wir noch einmal Silvester. Neben mir sitzt die alte Dame, die mir das Los geschenkt hat. Ich will ihr die Hälfte geben. Sie winkt ab.",
+     "scene": {
+      "type": "image",
+      "name": "party"
+     }
+    },
+    {
+     "say": "Ach was, sagt sie. Meine Tochter schwärmt seit Monaten von Ihrem Käsebrot. Ich frage: Welche Tochter?",
+     "scene": {
+      "type": "image",
+      "name": "dame"
+     }
+    },
+    {
+     "say": "Die Tür geht auf. Vier goldene Streifen. Hallo Mama, sagt die Kapitänin.",
+     "scene": {
+      "type": "image",
+      "name": "mama"
+     },
+     "boom": true
+    },
+    {
+     "say": "Das Schiff habe ich nicht gekauft. Nur eine Spülmaschine. Die größte, die es gibt.",
+     "scene": {
+      "type": "image",
+      "name": "maschine"
+     }
+    },
+    {
+     "say": "Und jede Nacht klingelt das Telefon. Ein Käsebrot, bitte. Mit Gurke.",
+     "scene": {
+      "type": "image",
+      "name": "telefon",
+      "zoom": 0.05
+     }
+    }
+   ]
+  }
+ ]
+}
