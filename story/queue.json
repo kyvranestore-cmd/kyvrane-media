@@ -1,30 +1,30 @@
 {
- "id": "2026-12-31_pinguin",
- "datum": "2026-12-31",
+ "id": "2027-01-01_gemaelde",
+ "datum": "2027-01-01",
  "parts": [
   {
    "nr": 1,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil1.mp4",
-   "caption": "Noch 29 Minuten bis Mitternacht. Dann sind zwei Millionen Euro wertlos, und Toni steckt in der Schiffsküche fest.\nTeil 1/4. Teil 2 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #silvester #spannung",
-   "thumb_offset": 1900
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2027-01-01_gemaelde_teil1.mp4",
+   "caption": "Jede Nacht um 3:07 Uhr bewegt sich der Mann im Gemälde. Und morgens ist er weg.\nTeil 1/4. Teil 2 kommt in einer Stunde.\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #mystery #museum",
+   "thumb_offset": 3200
   },
   {
    "nr": 2,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil2.mp4",
-   "caption": "Zehn Sekunden ohne Strom, ein fremder Safe und ein Pinguin mit Käsebrot. Was soll da schiefgehen?\nTeil 2/4. Teil 3 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #coup #kreuzfahrt",
-   "thumb_offset": 40800
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2027-01-01_gemaelde_teil2.mp4",
+   "caption": "Der Mann im Bild hat plötzlich mein Gesicht. Und er zeigt auf eine Wand, die keine ist.\nTeil 2/4. Teil 3 kommt in einer Stunde.\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #spannung #geheimtür",
+   "thumb_offset": 2000
   },
   {
    "nr": 3,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil3.mp4",
-   "caption": "Festgenommen, zehn Minuten vor Mitternacht, im Pinguinkostüm. Schafft Toni es noch bis Deck zwölf?\nTeil 3/4. Teil 4 kommt in einer Stunde.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #cliffhanger #pinguin",
-   "thumb_offset": 1900
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2027-01-01_gemaelde_teil3.mp4",
+   "caption": "Zugenagelt in einer Kiste, 40 Minuten bis Brasilien. Zum Glück war das mal sein Beruf.\nTeil 3/4. Teil 4 kommt in einer Stunde.\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #flucht #krimi",
+   "thumb_offset": 2000
   },
   {
    "nr": 4,
-   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2026-12-31_pinguin_teil4.mp4",
-   "caption": "Mitternacht ist vorbei, die Millionen sind weg. Aber wer bestimmt auf einem Schiff eigentlich, wie spät es ist?\nTeil 4/4.\n\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #plottwist #neujahr",
-   "thumb_offset": 1900
+   "video_url": "https://raw.githubusercontent.com/kyvranestore-cmd/kyvrane-media/videos/2027-01-01_gemaelde_teil4.mp4",
+   "caption": "Acht Millionen Euro weg, und der Wächter trägt Handschellen. Wo hängt das echte Bild?\nTeil 4/4, das Finale.\nFiktive Geschichte, Stimme KI-generiert.\n#storytime #geschichten #kurzgeschichte #plottwist #coup",
+   "thumb_offset": 2500
   }
  ]
 }

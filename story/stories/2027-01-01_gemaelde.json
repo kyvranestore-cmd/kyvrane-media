@@ -1,0 +1,786 @@
+{
+ "id": "2027-01-01_gemaelde",
+ "voice": "M1",
+ "seed": 20270101,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Es ist drei Uhr sieben in der Nacht. Und der Mann im Gemälde hat sich gerade bewegt.",
+     "scene": {
+      "type": "image",
+      "name": "pic1",
+      "zoom": 0.05,
+      "cx": 470,
+      "cy": 760
+     }
+    },
+    {
+     "say": "Ich heiße Juri. Ich bin Nachtwächter im Museum. Und dieses Bild kostet acht Millionen Euro.",
+     "scene": {
+      "type": "image",
+      "name": "hall",
+      "zoom": 0.015,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Ein Winterweg. Ein Wald. Eine Brücke. Und ein Mann mit rotem Schal.",
+     "scene": {
+      "type": "image",
+      "name": "pic0",
+      "zoom": 0.04,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Gestern stand er ganz hinten am Wald. Jetzt steht er auf der Brücke.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "pic0",
+      "swap": "pic1",
+      "at": 1,
+      "cx": 560,
+      "cy": 760
+     }
+    },
+    {
+     "say": "Ich gehe ganz nah ran. Kein Trick. Kein Bildschirm. Nur alte Farbe.",
+     "scene": {
+      "type": "image",
+      "name": "juri_torch"
+     }
+    },
+    {
+     "say": "Also prüfe ich die Kameras. Die ganze Nacht war niemand im Saal.",
+     "scene": {
+      "type": "image",
+      "name": "monitors",
+      "zoom": 0.01,
+      "cx": 540,
+      "cy": 260
+     }
+    },
+    {
+     "say": "Die Tür war zu. Den einzigen Schlüssel habe ich.",
+     "scene": {
+      "type": "image",
+      "name": "keys"
+     }
+    },
+    {
+     "say": "Im ganzen Haus ist nur noch Mira von der Reinigung. Eimer, Schwamm, Kopfhörer. Sie hat nichts gesehen. Und gehört schon gar nichts.",
+     "scene": {
+      "type": "image",
+      "name": "mira"
+     }
+    },
+    {
+     "say": "Mira ist nett. Sie hat mir einen Kalender geschenkt. Mit Hamstern. Er hängt über meiner Kaffeemaschine. Er ist furchtbar.",
+     "scene": {
+      "type": "image",
+      "name": "coffee",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 250
+     }
+    },
+    {
+     "say": "Ich brauche Beweise. Also klebe ich ein Haar von mir über den Rahmen. Wer das Bild bewegt, zerreißt das Haar.",
+     "scene": {
+      "type": "image",
+      "name": "hair",
+      "zoom": 0.05,
+      "cx": 700,
+      "cy": 760
+     }
+    },
+    {
+     "say": "Das ist ein alter Zaubertrick. Ich war früher beim Zirkus. Nicht als Zauberer. Ich war der, der zersägt wird.",
+     "scene": {
+      "type": "image",
+      "name": "magic"
+     }
+    },
+    {
+     "say": "Nächste Nacht. Drei Uhr sieben. Das Haar ist noch ganz.",
+     "scene": {
+      "type": "image",
+      "name": "hair",
+      "cx": 700,
+      "cy": 760,
+      "zoom": 0.09
+     }
+    },
+    {
+     "say": "Aber der Mann ist nicht mehr auf der Brücke. Er ist viel näher. Und er hebt den Arm.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "pic2",
+      "at": 0
+     }
+    },
+    {
+     "say": "Er zeigt auf etwas. Genau hinter mir.",
+     "scene": {
+      "type": "image",
+      "name": "pic2",
+      "zoom": 0.1,
+      "cx": 520,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Ich drehe mich um. Ganz langsam. Da ist nur eine leere Wand.",
+     "scene": {
+      "type": "image",
+      "name": "juri_back"
+     }
+    },
+    {
+     "say": "Am Morgen renne ich zu Direktor Sander. Der Mann im Bild bewegt sich, sage ich.",
+     "scene": {
+      "type": "image",
+      "name": "talk_s"
+     }
+    },
+    {
+     "say": "Sander lächelt. Dann fragt er: Welcher Mann?",
+     "scene": {
+      "type": "image",
+      "name": "sander_h"
+     }
+    },
+    {
+     "say": "Er führt mich in den Saal. Da ist der Weg. Da ist der Wald. Da ist die Brücke. Aber kein Mann.",
+     "scene": {
+      "type": "image",
+      "name": "pic_empty",
+      "at": 0
+     }
+    },
+    {
+     "say": "Dann zeigt er mir den alten Katalog. Und sagt ganz leise: In diesem Bild war noch nie ein Mann.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "katalog",
+      "at": 1,
+      "zoom": 0.008,
+      "cx": 540,
+      "cy": 500
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Ich bewache nachts ein Bild für acht Millionen Euro. Und darin läuft ein Mann herum, den nur ich sehe.",
+     "scene": {
+      "type": "image",
+      "name": "pic2"
+     }
+    },
+    {
+     "say": "Direktor Sander ist sehr freundlich. Schreiben Sie alles auf, Juri. Nur für die Akten.",
+     "scene": {
+      "type": "image",
+      "name": "sander_h"
+     }
+    },
+    {
+     "say": "Ich schreibe: Der Mann im Bild bewegt sich. Datum. Unterschrift. Das war mein erster Fehler.",
+     "scene": {
+      "type": "image",
+      "name": "report",
+      "zoom": 0.02,
+      "cx": 540,
+      "cy": 300
+     }
+    },
+    {
+     "say": "Heute Nacht brauche ich ein Foto. Aber Handys sind im Saal verboten. Also kommt meins in den Schuh. Größe siebenundvierzig. Endlich ist das mal nützlich.",
+     "scene": {
+      "type": "image",
+      "name": "shoe"
+     }
+    },
+    {
+     "say": "Drei Uhr sieben. Der Mann ist wieder da. So nah wie noch nie.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "pic3",
+      "zoom": 0.02,
+      "at": 1
+     }
+    },
+    {
+     "say": "Und jetzt hat er ein Gesicht. Es ist mein Gesicht.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "pic3",
+      "zoom": 0.14,
+      "cx": 540,
+      "cy": 700,
+      "at": 1
+     }
+    },
+    {
+     "say": "Ich mache das Foto. Meine Hände zittern. Und wieder zeigt er auf die Wand hinter mir.",
+     "scene": {
+      "type": "image",
+      "name": "juri_torch"
+     }
+    },
+    {
+     "say": "Diesmal klopfe ich. Stein. Stein. Stein. Holz.",
+     "scene": {
+      "type": "image",
+      "name": "knock"
+     }
+    },
+    {
+     "say": "Ich drücke. Und die Wand geht auf.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "secret",
+      "at": 1
+     }
+    },
+    {
+     "say": "Dahinter ist eine Treppe. Die steht auf keinem Plan. Und es riecht nach frischer Farbe.",
+     "scene": {
+      "type": "image",
+      "name": "stairs"
+     }
+    },
+    {
+     "say": "Unten ist eine Werkstatt. Pinsel. Rote Farbe. Und ein Foto von mir.",
+     "scene": {
+      "type": "image",
+      "name": "workshop"
+     }
+    },
+    {
+     "say": "Daneben liegt ein Formular von der Versicherung. Gemälde gestohlen. Schaden: acht Millionen Euro. Täter: der Nachtwächter.",
+     "scene": {
+      "type": "image",
+      "name": "form",
+      "zoom": 0.014,
+      "cx": 540,
+      "cy": 300
+     }
+    },
+    {
+     "say": "Dann sehe ich das Datum. Morgen Nacht. Drei Uhr sieben. Der Diebstahl ist noch gar nicht passiert. Aber das Formular ist schon fertig.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "form",
+      "zoom": 0.014,
+      "cx": 540,
+      "cy": 300,
+      "at": 1
+     }
+    },
+    {
+     "say": "Schritte auf der Treppe. Es gibt keinen zweiten Ausgang. Nur eine große Kiste.",
+     "scene": {
+      "type": "image",
+      "name": "crate"
+     }
+    },
+    {
+     "say": "Ich springe rein und mache den Deckel zu. Durch den Spalt sehe ich Direktor Sander. Er telefoniert.",
+     "scene": {
+      "type": "image",
+      "name": "spalt"
+     }
+    },
+    {
+     "say": "Morgen verschwindet das Bild, sagt er. Und alle werden glauben, der verrückte Wächter war es. Er hat es ja selbst unterschrieben.",
+     "scene": {
+      "type": "image",
+      "name": "spalt",
+      "zoom": 0.08,
+      "cx": 540,
+      "cy": 780
+     }
+    },
+    {
+     "say": "Dann legt er die Hand auf meine Kiste. Die hier kann weg, sagt er. Und jemand holt einen Hammer.",
+     "scene": {
+      "type": "image",
+      "name": "inside"
+     }
+    },
+    {
+     "say": "Ein Nagel. Zwei Nägel. Drei Nägel. Vier.",
+     "scene": {
+      "type": "image",
+      "name": "inside_n",
+      "zoom": 0.07,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Die Kiste geht in vierzig Minuten aufs Schiff. Nach Brasilien.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "label",
+      "at": 1
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Ich liege in einer zugenagelten Kiste. Und in vierzig Minuten fährt sie nach Brasilien.",
+     "hud": {
+      "titel": "NOCH 40 MINUTEN",
+      "stand": 1,
+      "text": "ZIEL: BRASILIEN"
+     },
+     "scene": {
+      "type": "image",
+      "name": "inside_n"
+     }
+    },
+    {
+     "say": "Warum? Weil mein Chef morgen Nacht ein Bild für acht Millionen stehlen will. Und ich soll der Täter sein.",
+     "hud": {
+      "titel": "NOCH 38 MINUTEN",
+      "stand": 0.92,
+      "text": "ZIEL: BRASILIEN"
+     },
+     "scene": {
+      "type": "image",
+      "name": "sander_a"
+     }
+    },
+    {
+     "say": "Andere Leute hätten jetzt Panik. Aber ich lag sechs Jahre lang in Kisten. Beruflich.",
+     "hud": {
+      "titel": "NOCH 35 MINUTEN",
+      "stand": 0.85,
+      "text": "ZIEL: BRASILIEN"
+     },
+     "scene": {
+      "type": "image",
+      "name": "magic"
+     }
+    },
+    {
+     "say": "Regel eins: ruhig atmen. Regel zwei: Vergiss den Deckel. Alle nageln den Deckel zu. Keiner denkt an den Boden.",
+     "hud": {
+      "titel": "NOCH 31 MINUTEN",
+      "stand": 0.75,
+      "text": "ZIEL: BRASILIEN"
+     },
+     "scene": {
+      "type": "image",
+      "name": "inside"
+     }
+    },
+    {
+     "say": "Plötzlich wackelt alles. Ein Gabelstapler hebt mich hoch. Jetzt oder nie.",
+     "hud": {
+      "titel": "NOCH 12 MINUTEN",
+      "stand": 0.3,
+      "text": "ZIEL: BRASILIEN"
+     },
+     "scene": {
+      "type": "image",
+      "name": "stapler"
+     }
+    },
+    {
+     "say": "Ich trete. Einmal. Zweimal. Beim dritten Mal kracht der Boden raus. Und ich falle.",
+     "hud": {
+      "titel": "NOCH 9 MINUTEN",
+      "stand": 0.2,
+      "text": "ZIEL: BRASILIEN"
+     },
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "burst",
+      "at": 3
+     }
+    },
+    {
+     "say": "Genau vor die Füße von Mira. Sie fährt den Gabelstapler. Und ihre Hände sind rot.",
+     "scene": {
+      "type": "image",
+      "name": "mira_red"
+     }
+    },
+    {
+     "say": "Ist das Blut, frage ich. Quatsch, sagt Mira. Das ist Farbe. Ich habe den Mann gemalt.",
+     "scene": {
+      "type": "image",
+      "name": "talk_m"
+     }
+    },
+    {
+     "say": "Mira ist eigentlich Malerin. Sander hat sie bezahlt. Ein Scherz zum Jubiläum, hat er gesagt.",
+     "scene": {
+      "type": "image",
+      "name": "mira_paint"
+     }
+    },
+    {
+     "say": "Jede Nacht malt sie den Mann auf das Bild. Mit Wasserfarbe. Am Morgen wischt sie ihn wieder weg. Darum blieb mein Haar ganz.",
+     "scene": {
+      "type": "image",
+      "name": "sponge"
+     }
+    },
+    {
+     "say": "Und die Kameras zeigen in der Zeit nur ein altes Video. Auch das war Sander.",
+     "scene": {
+      "type": "image",
+      "name": "monitors",
+      "zoom": 0.01,
+      "cx": 540,
+      "cy": 260
+     }
+    },
+    {
+     "say": "Dann hat Mira das Formular gefunden. Darum hat der Mann auf die Wand gezeigt. Das war mein Hilferuf, sagt sie.",
+     "scene": {
+      "type": "image",
+      "name": "pic2"
+     }
+    },
+    {
+     "say": "Warum hast du mir keinen Zettel geschrieben? Habe ich, sagt Mira. Im Kalender. Du schaust ja nie rein.",
+     "scene": {
+      "type": "image",
+      "name": "coffee",
+      "zoom": 0.012,
+      "cy": 250,
+      "cx": 540
+     }
+    },
+    {
+     "say": "Ich greife nach meinem Handy. Das Foto ist unser einziger Beweis. Aber auf dem Handy lag gerade eine Kiste. Und ich.",
+     "scene": {
+      "type": "image",
+      "name": "phone"
+     }
+    },
+    {
+     "say": "Ein verrückter Wächter und eine Putzfrau gegen den Direktor. Uns glaubt kein Mensch.",
+     "scene": {
+      "type": "image",
+      "name": "duo"
+     }
+    },
+    {
+     "say": "Da fällt mir die wichtigste Regel vom Zirkus ein. Alle schauen auf die Hand, die sich bewegt. Keiner schaut auf die andere.",
+     "scene": {
+      "type": "image",
+      "name": "hands"
+     }
+    },
+    {
+     "say": "Nächste Nacht. Drei Uhr fünf. Ich stehe vor dem Bild und warte.",
+     "hud": {
+      "titel": "NOCH 2 MINUTEN",
+      "stand": 0.5,
+      "text": "DIEBSTAHL: 3:07 UHR"
+     },
+     "scene": {
+      "type": "image",
+      "name": "hall",
+      "zoom": 0.015,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Da fliegt die Tür auf. Polizei! Und dahinter Direktor Sander. Das ist er, ruft er. Er will das Bild stehlen!",
+     "hud": {
+      "titel": "NOCH 1 MINUTE",
+      "stand": 0.25,
+      "text": "DIEBSTAHL: 3:07 UHR"
+     },
+     "scene": {
+      "type": "image",
+      "name": "police"
+     }
+    },
+    {
+     "say": "Klick. Handschellen. Die Kommissarin kettet mich an ihr eigenes Handgelenk.",
+     "scene": {
+      "type": "image",
+      "name": "cuffs"
+     }
+    },
+    {
+     "say": "Drei Uhr sieben. Das Licht geht aus.",
+     "mute": true,
+     "scene": {
+      "type": "image",
+      "name": "dark"
+     }
+    },
+    {
+     "say": "Zehn Sekunden später geht es wieder an. Und die Wand ist leer.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "nail",
+      "at": 1
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Vor zehn Sekunden hing hier ein Bild für acht Millionen Euro. Jetzt hängt hier ein Nagel.",
+     "scene": {
+      "type": "image",
+      "name": "nail"
+     }
+    },
+    {
+     "say": "Direktor Sander zeigt auf mich. Er war es! Er ist verrückt! Hier ist sein eigener Bericht!",
+     "scene": {
+      "type": "image",
+      "name": "sander_a"
+     }
+    },
+    {
+     "say": "Die Kommissarin hebt den Arm. Meiner geht mit hoch. Er hängt an mir, sagt sie. Seit zwei Minuten.",
+     "scene": {
+      "type": "image",
+      "name": "cuffs"
+     }
+    },
+    {
+     "say": "Dann hat er eben Helfer, ruft Sander. Und ich sehe, wie er eine Hand in der Tasche hat. Darin ist eine Fernbedienung.",
+     "scene": {
+      "type": "image",
+      "name": "remote"
+     }
+    },
+    {
+     "say": "An der Wand hing nur noch eine Kopie. Ein Knopfdruck, und sie fällt durch einen Schlitz in den Keller.",
+     "scene": {
+      "type": "image",
+      "name": "slot",
+      "zoom": 0.02,
+      "cx": 160,
+      "cy": 1200
+     }
+    },
+    {
+     "say": "Das echte Bild hat Sander schon um Mitternacht versteckt. Aber wo genau? Das Haus hat zweihundert Räume.",
+     "scene": {
+      "type": "image",
+      "name": "house"
+     }
+    },
+    {
+     "say": "Suchen müssen wir nicht. Das macht er für uns. Ich muss ganz laut husten. Das ist unser Zeichen.",
+     "scene": {
+      "type": "image",
+      "name": "juri_h"
+     }
+    },
+    {
+     "say": "Mira rennt in den Saal. Herr Direktor! Wasserrohrbruch! In Ihrem Büro läuft das Wasser die Wände runter!",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "mira_run",
+      "at": 2
+     }
+    },
+    {
+     "say": "Sander wird weiß wie die Wand. Dann rennt er los.",
+     "scene": {
+      "type": "image",
+      "name": "sander_o"
+     }
+    },
+    {
+     "say": "Durch den Saal. Die Treppe hoch. Den Flur runter. Und wir alle hinterher.",
+     "hud": {
+      "titel": "VORSPRUNG",
+      "stand": 0.6,
+      "text": "12 METER"
+     },
+     "scene": {
+      "type": "image",
+      "name": "chase"
+     }
+    },
+    {
+     "say": "Alle schauen auf die Hand, die sich bewegt. Heute ist das Sander.",
+     "hud": {
+      "titel": "VORSPRUNG",
+      "stand": 0.25,
+      "text": "5 METER"
+     },
+     "scene": {
+      "type": "image",
+      "name": "chase",
+      "zoom": 0.08,
+      "cx": 760,
+      "cy": 1000
+     }
+    },
+    {
+     "say": "In seinem Büro hängt ein riesiges Bild von ihm selbst. Er reißt es von der Wand. Und dahinter hängt der Winterweg.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "office",
+      "swap": "office2",
+      "at": 2
+     }
+    },
+    {
+     "say": "Das Büro ist trocken. Kein Tropfen Wasser. Sander dreht sich um. Und da stehen wir.",
+     "scene": {
+      "type": "image",
+      "name": "sander_o",
+      "zoom": 0.07
+     }
+    },
+    {
+     "say": "Aber er ist schlau. Das ist doch nur eine Kopie, sagt er. Dekoration. Völlig wertlos.",
+     "scene": {
+      "type": "image",
+      "name": "sander_h"
+     }
+    },
+    {
+     "say": "Ach so, sagt Mira. Dann ist es ja egal. Sie nimmt ihren nassen Schwamm. Und geht langsam auf das Bild zu.",
+     "scene": {
+      "type": "image",
+      "name": "sponge_go"
+     }
+    },
+    {
+     "say": "Noch ein Meter. Noch zehn Zentimeter.",
+     "mute": true,
+     "scene": {
+      "type": "image",
+      "name": "sponge_near",
+      "zoom": 0.08,
+      "cx": 620,
+      "cy": 800
+     }
+    },
+    {
+     "say": "Nein! schreit Sander. Nicht! Das ist das Original!",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "sander_scream"
+     }
+    },
+    {
+     "say": "Es ist ganz still. Die Kommissarin macht die Handschellen auf. Und dann wieder zu. Diesmal an Sander.",
+     "scene": {
+      "type": "image",
+      "name": "cuff_s"
+     }
+    },
+    {
+     "say": "Mira wischt trotzdem einmal quer über das Bild. Mir bleibt fast das Herz stehen.",
+     "scene": {
+      "type": "image",
+      "name": "wiped"
+     }
+    },
+    {
+     "say": "Keine Angst, sagt sie. Das ist auch nur eine Kopie. Ich habe sie gemalt. Das echte Bild hatte Sander nie.",
+     "scene": {
+      "type": "image",
+      "name": "mira_h"
+     }
+    },
+    {
+     "say": "Ich habe es vor drei Wochen getauscht. Und es dahin gehängt, wo immer ein Wächter sitzt.",
+     "scene": {
+      "type": "image",
+      "name": "duo"
+     }
+    },
+    {
+     "say": "Ich renne in meinen Wachraum. Zur Kaffeemaschine. Ich nehme den Hamsterkalender ab.",
+     "scene": {
+      "type": "image",
+      "name": "coffee",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 250
+     }
+    },
+    {
+     "say": "Dahinter hängt der Winterweg. Acht Millionen Euro. Ich habe drei Wochen lang davor Kaffee getrunken.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "coffee2",
+      "zoom": 0.03,
+      "cx": 540,
+      "cy": 250
+     }
+    },
+    {
+     "say": "Heute hat Mira ihre eigene Ausstellung. Ihr bestes Bild ist ein Mann mit rotem Schal. Mit Ölfarbe. Der bewegt sich nie wieder.",
+     "scene": {
+      "type": "image",
+      "name": "expo",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 300
+     }
+    },
+    {
+     "say": "Gestern Nacht war ich allein im Museum. Mira ist gerade im Urlaub. Drei Uhr sieben. Ich schaue noch einmal hin.",
+     "scene": {
+      "type": "image",
+      "name": "juri_torch"
+     }
+    },
+    {
+     "say": "Und der Mann im Bild winkt.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "pic3",
+      "swap": "pic_wave",
+      "at": 0,
+      "zoom": 0.05,
+      "cy": 700
+     }
+    }
+   ]
+  }
+ ]
+}
