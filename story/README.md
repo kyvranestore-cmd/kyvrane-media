@@ -27,3 +27,11 @@ Oben (y 0 bis 230) nichts Wichtiges zeichnen: dort sitzt das Schild "TEIL x/y".
 - Mit "hud" muss auch y 262 bis 420 frei bleiben.
 - Marcel hat sich am 26.12.2026 nach Hoerproben fuer die Stimme M1 entschieden. Nicht ohne seinen Wunsch wechseln.
 - Marcel will seit 02.01.2027, dass sich der Account selbst verbessert, ohne dass er etwas tun muss: Zahlen pruefen, Schwaches weglassen, mehr vom Guten (story/zahlen.md). Probleme selbst loesen; nur melden, was wirklich nur er beheben kann.
+- SPANNENDER (Marcel, 02.01.2027; geht vor den Umfang-Angaben der Aufgabe). Im Schnitt schaut man nur rund 18 Sekunden, darum:
+  - Kuerzere Parts: 5 bis 6 Parts, meist 45 bis 65 Sekunden, einer darf laenger sein. Zusammen weiter mindestens 300 Sekunden.
+  - In den ersten 10 Sekunden jedes Parts klar: Wer ist in Schwierigkeiten, was verliert er, wie viel Zeit bleibt. Keine Vorstellung ("Ich heisse ..."), der Name faellt nebenbei.
+  - Der Gegner ist in jedem Part da und handelt zuerst. Die Hauptfigur scheitert mindestens zweimal richtig, bevor sie gewinnt.
+  - Alle zwei bis drei Zeilen kippt die Lage: Plan geplatzt, Verrat, neue Gefahr, falsche Hoffnung. Erklaeren hoechstens zwei Saetze am Stueck.
+  - Cliffhanger mitten in der Aktion, im schlimmsten Moment, nicht als blosse Information. Der naechste Part geht genau dort weiter.
+  - Hoechstens drei wichtige Figuren, ein klarer Ort je Part, hoechstens ein Witz je Part.
+  - Vor dem Ton-Start jede Zeile pruefen: Aendert sie nichts an der Lage, streichen oder ersetzen.
