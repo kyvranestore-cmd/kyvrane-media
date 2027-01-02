@@ -51,7 +51,10 @@ def audio(st,pi_,wav):
             e=t+np.concatenate([[0],np.cumsum(w)/w.sum()])*(d-.04); seg.append(dict(line=i,sent=k,words=[[ws[j],float(e[j]),float(e[j+1])] for j in range(len(ws))])); t+=d
     T=t+1.7; N=int(T*SR); vo=np.zeros(N)
     for s,a in placed: i=int(s*SR); vo[i:i+len(a)]+=a[:N-i]
-    sos=lambda k,f:butter(2,f,k,fs=SR,output='sos'); vo=sosfilt(sos('highpass',70),vo); vo=np.tanh(vo/np.abs(vo).max()*1.6)*.82
+    sos=lambda k,f:butter(2,f,k,fs=SR,output='sos'); vo=sosfilt(sos('highpass',70),vo)
+    for f0,g,q in((150,3.5,.9),(400,-2,1),(3200,3,1)):  # naher, kraeftiger Erzaehlklang: mehr Bass und Klarheit
+        A=10**(g/40); w0=2*np.pi*f0/SR; al=np.sin(w0)/2/q; c0=-2*np.cos(w0); vo=sosfilt([[(1+al*A)/(1+al/A),c0/(1+al/A),(1-al*A)/(1+al/A),1,c0/(1+al/A),(1-al/A)/(1+al/A)]],vo)
+    vo=np.tanh(vo/np.abs(vo).max()*2.3)*.8
     mu=np.zeros((N,2)); hz=lambda m:440*2**((m-69)/12); bpm=int(rng.integers(86,100)); b=60/bpm; tr=int(rng.integers(-3,4))
     TT=lambda d:np.arange(int(d*SR))/SR
     def put(x,s,g,p=0):

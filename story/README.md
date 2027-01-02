@@ -25,7 +25,7 @@ Oben (y 0 bis 230) nichts Wichtiges zeichnen: dort sitzt das Schild "TEIL x/y".
   - Bilder: hellere, kraeftige Farben, wechselnde Blickwinkel (nah, weit, von hinten), auch Tagszenen. Keine echten Automarken oder Logos zeichnen oder nennen.
   - "hud" in einer Zeile zeigt oben links einen Spielstand: {"hud":{"titel":"NOCH 8 MINUTEN","stand":0.6,"text":"VORSPRUNG 25 M"}} (stand 0 bis 1 = Balken). In spannenden Szenen nutzen.
 - Mit "hud" muss auch y 262 bis 420 frei bleiben.
-- Marcel hat sich am 26.12.2026 nach Hoerproben fuer die Stimme M1 entschieden. Nicht ohne seinen Wunsch wechseln.
+- STIMME seit 02.01.2027: M4 mit kraeftigem Klang (in engine.py), weil M1 stoerte. Vorbild ist die klassische englische KI-Shorts-Stimme (rund 118 Hz, 3 Woerter pro Sekunde, nah am Mikrofon). Nicht ohne Marcels Wunsch wechseln.
 - Marcel will seit 02.01.2027, dass sich der Account selbst verbessert, ohne dass er etwas tun muss: Zahlen pruefen, Schwaches weglassen, mehr vom Guten (story/zahlen.md). Probleme selbst loesen; nur melden, was wirklich nur er beheben kann.
 - SPANNENDER (Marcel, 02.01.2027; geht vor den Umfang-Angaben der Aufgabe). Im Schnitt schaut man nur rund 18 Sekunden, darum:
   - Kuerzere Parts: 5 bis 6 Parts, meist 45 bis 65 Sekunden, einer darf laenger sein. Zusammen weiter mindestens 300 Sekunden.
