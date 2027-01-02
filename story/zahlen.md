@@ -22,3 +22,4 @@ Median aller Reels bis 2027-01-02: 161 Aufrufe (39 Reels, 52 Follower). Absprung
 ## Tests (immer nur EINE Sache aendern; Ergebnis nach 2 Tagen eintragen)
 | Datum | Story | Gewinner-Muster oder Test | was getestet | Ergebnis |
 |---|---|---|---|---|
+| 2027-01-02 | freibad (Extra, alle Parts direkt hintereinander ab ca. 10 Uhr) | Gewinner-Muster | neu: Animation, Stimme Liam, kuerzere Parts | offen |

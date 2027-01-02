@@ -35,3 +35,8 @@ Oben (y 0 bis 230) nichts Wichtiges zeichnen: dort sitzt das Schild "TEIL x/y".
   - Cliffhanger mitten in der Aktion, im schlimmsten Moment, nicht als blosse Information. Der naechste Part geht genau dort weiter.
   - Hoechstens drei wichtige Figuren, ein klarer Ort je Part, hoechstens ein Witz je Part.
   - Vor dem Ton-Start jede Zeile pruefen: Aendert sie nichts an der Lage, streichen oder ersetzen.
+- ANIMATION (Marcel, 02.01.2027): Storys muessen teilweise animiert sein und insgesamt hochwertiger werden. In jeder Szenendatei `ANIM=True` setzen; dann zeichnet die Engine jede Szene 15x pro Sekunde neu und `Z.t` ist die Zeit seit Szenenbeginn.
+  - Helfer in kit.py: kl(a,b) laeuft von 0 auf 1 zwischen Sekunde a und b, wob(hz,ausschlag) schaukelt. Blinzeln und Mundbewegung macht bust von selbst. Beim eigenen bust-Wrapper Atmen dazu: y+=wob(.45,7*s).
+  - Mindestens zwei Drittel der Szenen brauchen echte, zur Handlung passende Bewegung (Autos fahren, Dinge fallen, fliegen, drehen, Arme gehen hoch, Schilder tauschen). Starke Momente immer animieren. Vorlage mit vielen Beispielen: stories/2027-01-02_freibad_scenes.py.
+  - Zur Kontrolle jede Szene bei Z.t = 0.13, 0.5 und 1.4 nebeneinander ansehen. Rendern dauert rund 90 Sekunden je Part. Szenen mit Schrift: zoom hoechstens 0.012, cy auf Hoehe der Schrift.
+- `python3 sneak.py stories/<id>.json "18 UHR"` baut aus dem fertigen Part 1 einen 10-Sekunden-Sneak-Peek. Nur ein Werkzeug; posten nur, wenn die Aufgabe es ausdruecklich sagt.

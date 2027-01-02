@@ -139,7 +139,11 @@ class Part:
                 for k in [k for k in s.c if k[0]=='c' and k[1]<key[1]-1]: del s.c[k]
             s.c[key]=f()
         return s.c[key]
-    def fn(s,n):
+    def fn(s,n,t=None):
+        if t is not None and getattr(s.mod,'ANIM',0) and hasattr(s.mod,n):
+            q=int(max(0,t)*15)+1
+            if s.c.get('aq')!=(n,q): s.mod.Z.t=q/15; s.c['ab']=getattr(s.mod,n)(); s.c['aq']=(n,q)
+            return s.c['ab']
         im=[k for k in s.c if k[0]=='fn']
         if ('fn',n) not in s.c and len(im)>6: del s.c[im[0]]
         return s.m(('fn',n),getattr(s.mod,n,None) or getattr(lib,n))
@@ -160,9 +164,9 @@ class Part:
         ui=any(k in sc for k in('receipt','call','chat'))
         if sc['type'] in('footage','card'): f=s.foot(None,t if ui else u+sc.get('off',0),sc.get('dim',.42 if ui else .9),sc.get('blur',6 if ui else 0),1.08 if ui else 1.04+.03*u)
         else:
-            n=sc['name']
-            if 'swap' in sc and v>=0: n=sc['swap']
-            f=cam(s.fn(n),1.02+sc.get('zoom',.035)*u,sc.get('cx',540),sc.get('cy',900))
+            n=sc['name']; tt=u
+            if 'swap' in sc and v>=0: n=sc['swap']; tt=v
+            f=cam(s.fn(n,tt),1.02+sc.get('zoom',.035)*u,sc.get('cx',540),sc.get('cy',900))
             if sc.get('rain'): s.rain(f,t)
             if 'swap' in sc and 0<=v<.12: f=cv2.convertScaleAbs(f,alpha=1,beta=int(60*(1-v/.12)))
         if 'notif' in sc: blend(f,s.m(js,lambda:notif(**sc['notif'])),40,560-(1-back(v0/.45))*500,1 if v0>0 else 0,1+.03*math.sin(min(1,max(0,(u-2.0)/.5))*pi))
@@ -188,7 +192,7 @@ class Part:
         LE=s.P['seg'][-1]['words'][-1][2]+.2
         if t>LE: blend(f,s.end,540-s.end[0].shape[1]/2,1370,ease((t-LE)/.15),.7+.3*back((t-LE)/.35))
         for n,c in enumerate(s.ch):
-            en=c[-1][2]+.12; en=min(en,s.ch[n+1][0][1]) if n+1<len(s.ch) else en
+            en=c[-1][2]+.12; en=min(en,s.ch[n+1][0][1]-.02) if n+1<len(s.ch) else en
             if c[0][1]-.02<=t<en: k=max([j for j,w in enumerate(c) if w[1]<=t+.02] or [0]); blend(f,s.m(('c',n,k),lambda:s.cap(c,k)),0,1385,1,.88+.12*back((t-c[0][1]+.05)/.16))
         return f
     def cap(s,c,k):

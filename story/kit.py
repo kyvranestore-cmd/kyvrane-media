@@ -5,6 +5,9 @@ Kulissen: hall, door, paper, text(im,[(x,y,txt,groesse,'Black',farbe,'mm')])  Au
 from lib import *
 import math
 R=np.random.default_rng
+class Z: t=0.0  # Uhr der Szene in Sekunden (setzt die Engine). Mit ANIM=True in der Szenendatei wird jedes Bild 15x pro Sekunde neu gezeichnet
+def kl(a,b,f=ease): return f((Z.t-a)/(b-a))            # laeuft von 0 auf 1 zwischen Sekunde a und b
+def wob(hz,amp,ph=0): return amp*math.sin(2*pi*hz*Z.t+ph)  # Schaukeln
 out=lambda s:arr(s)[...,:3]
 def add(c,f):
     c.save(); c.set_operator(cairo.OPERATOR_ADD); f(); c.restore()
@@ -32,15 +35,18 @@ def bust(c,x,y,s,who,mood='n',look=0,tear=False):
     else: c.move_to(-104,-10); c.curve_to(-128,-160,120,-172,104,-10); c.curve_to(92,-52,60,-74,20,-70); c.curve_to(-30,-66,-80,-60,-104,-10); c.fill()
     lx=look*9
     for q in(-1,1):
-        ell(c,q*38,-4,17,12 if mood!='a' else 9,'FFFFFF'); ell(c,q*38+lx,-3,8,9,'1A1512')
+        if Z.t and (Z.t+len(who)*.7)%2.7<.14: line(c,[(q*38-16,-2),(q*38+16,-2)],6,'1A1512')
+        else: ell(c,q*38,-4,17,12 if mood!='a' else 9,'FFFFFF'); ell(c,q*38+lx,-3,8,9,'1A1512')
         d={'s':(10,6),'a':(10,-8),'n':(0,0),'h':(3,1) if who not in('krause',) else (-9,-6),'o':(9,-3)}[mood]; line(c,[(q*18,-32-d[0]*1.0+(8 if mood=='a' else 0)),(q*60,-32+d[1])],9,w['hair'] if not w.get('old') else 'C9CED6')
     line(c,[(0,6),(9,34),(-4,37)],5,'000000',.25)
     rgb(c,'7A2E2A'); c.set_line_width(8); c.set_line_cap(1)
+    if Z.t and mood in 'hoa': m_=.72+.28*abs(math.sin(Z.t*8)+math.sin(Z.t*13.7))/2; c.translate(0,66*(1-m_)); c.scale(1,m_)
     if mood=='s': c.arc(0,84,28,pi*1.15,pi*1.85); c.stroke()
     elif mood=='n': c.move_to(-24,66); c.line_to(24,66); c.stroke()
     elif mood=='o': ell(c,0,70,15,20,'5A1F1C')
     elif mood=='h': c.move_to(-38,54); c.curve_to(-24,96,24,96,38,54); c.close_path(); c.fill(); rgb(c,'FFFFFF'); c.rectangle(-28,56,56,9); c.fill()
     else: c.move_to(-28,72); c.curve_to(0,80,20,70,36,54); c.stroke()
+    if Z.t and mood in 'hoa': c.scale(1,1/m_); c.translate(0,-66*(1-m_))
     if w.get('glass'):
         rgb(c,'2A2D33'); c.set_line_width(6)
         for q in(-1,1): c.arc(q*38,-3,28,0,2*pi); c.stroke()

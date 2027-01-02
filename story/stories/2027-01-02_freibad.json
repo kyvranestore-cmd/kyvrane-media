@@ -1,0 +1,704 @@
+{
+ "id": "2027-01-02_freibad",
+ "voice": "liam",
+ "seed": 20270102,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "In dreißig Minuten wird unser Freibad versteigert. Und gerade hat jemand unser ganzes Geld geklaut.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "pool",
+      "swap": "safe",
+      "at": 1,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Einundvierzigtausend Euro. In Scheinen, Münzen und Sparschweinen. Das halbe Dorf hat dafür gespart.",
+     "scene": {
+      "type": "image",
+      "name": "pigs",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Am Zaun steht Bruno Kessel. Weißer Anzug. Goldene Uhr. Er will hier Luxuswohnungen bauen.",
+     "scene": {
+      "type": "image",
+      "name": "kessel_zaun"
+     }
+    },
+    {
+     "say": "Na, Nele, sagt er. Heute schon geschwommen? Es war das letzte Mal.",
+     "scene": {
+      "type": "image",
+      "name": "kessel_h"
+     }
+    },
+    {
+     "say": "Neben mir ballt Opa Fiete die Faust. Er schwimmt hier jeden Morgen. Seit sechzig Jahren. Er sagt, er wartet auf jemanden.",
+     "scene": {
+      "type": "image",
+      "name": "fiete_a"
+     }
+    },
+    {
+     "say": "Dann sehe ich eine Münze im Gras. Und noch eine. Eine ganze Spur. Bis zum Parkplatz.",
+     "scene": {
+      "type": "image",
+      "name": "spur"
+     }
+    },
+    {
+     "say": "Da fährt ein Lieferwagen los. Und hinten liegen unsere Sparschweine.",
+     "hud": {
+      "titel": "NOCH 28 MINUTEN",
+      "stand": 0.95,
+      "text": "KASSE: 0 €"
+     },
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "van",
+      "at": 1
+     }
+    },
+    {
+     "say": "Ich springe auf den Rasenmäher. Achtzehn Stundenkilometer. Der Lieferwagen fährt fünfzig.",
+     "hud": {
+      "titel": "NOCH 27 MINUTEN",
+      "stand": 0.9,
+      "text": "ABSTAND: 200 METER"
+     },
+     "scene": {
+      "type": "image",
+      "name": "maeher"
+     }
+    },
+    {
+     "say": "Aber vorne geht die Bahnschranke runter. Er muss bremsen. Ich nicht.",
+     "hud": {
+      "titel": "NOCH 25 MINUTEN",
+      "stand": 0.8,
+      "text": "ABSTAND: 60 METER"
+     },
+     "scene": {
+      "type": "image",
+      "name": "schranke"
+     }
+    },
+    {
+     "say": "Zehn Meter. Fünf. Ich springe ab und packe den Griff.",
+     "hud": {
+      "titel": "NOCH 24 MINUTEN",
+      "stand": 0.78,
+      "text": "ABSTAND: 0 METER"
+     },
+     "scene": {
+      "type": "image",
+      "name": "hang"
+     }
+    },
+    {
+     "say": "Da geht die Schranke wieder hoch. Der Wagen gibt Vollgas. Und ich hänge hinten dran.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "hang",
+      "at": 1,
+      "zoom": 0.1,
+      "cx": 540,
+      "cy": 900
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Ich hänge in Badelatschen an einem fahrenden Lieferwagen. Und in zwanzig Minuten ist unser Freibad weg.",
+     "hud": {
+      "titel": "NOCH 20 MINUTEN",
+      "stand": 0.66,
+      "text": "TEMPO: 60"
+     },
+     "scene": {
+      "type": "image",
+      "name": "hang"
+     }
+    },
+    {
+     "say": "Drinnen liegen einundvierzigtausend Euro. Geklaut. Im Auftrag von Bruno Kessel.",
+     "scene": {
+      "type": "image",
+      "name": "kessel_h"
+     }
+    },
+    {
+     "say": "Der Fahrer sieht mich im Spiegel. Er reißt das Lenkrad rum. Links. Rechts. Mein Badelatschen fliegt weg.",
+     "scene": {
+      "type": "image",
+      "name": "spiegel",
+      "swap": "latsche",
+      "at": 4
+     }
+    },
+    {
+     "say": "Ich rutsche. Ich greife nach der Plane. Sie reißt auf. Und das erste Sparschwein fliegt auf die Straße.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "platz",
+      "at": 3,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Dann das zweite. Dann alle. Tausende Münzen rollen über die Kreuzung.",
+     "scene": {
+      "type": "image",
+      "name": "platz",
+      "zoom": 0.012,
+      "cy": 420,
+      "cx": 540
+     }
+    },
+    {
+     "say": "Der Bus bremst. Die Autos bremsen. Alles steht. Auch der Lieferwagen.",
+     "scene": {
+      "type": "image",
+      "name": "stau"
+     }
+    },
+    {
+     "say": "Der Fahrer springt raus und rennt. Ich habe das Geld! Ich reiße die große Kiste auf.",
+     "scene": {
+      "type": "image",
+      "name": "nele_h",
+      "swap": "kiste",
+      "at": 2,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Schwimmflügel. Nur Schwimmflügel. Die Scheine sind nie hier gewesen.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "kiste",
+      "at": 0,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Ich kratze alle Münzen zusammen. Achthundertzwölf Euro. In einem Putzeimer.",
+     "scene": {
+      "type": "image",
+      "name": "eimer"
+     }
+    },
+    {
+     "say": "Dann klingelt mein Handy. Fiete. Nele, du musst kommen! Kessel hat dem Schreiber einen Umschlag gegeben!",
+     "scene": {
+      "type": "image",
+      "name": "fiete_tel",
+      "swap": "umschlag",
+      "at": 3
+     }
+    },
+    {
+     "say": "Und dann sagt er: Sie fangen früher an. Sie fangen jetzt an!",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "fiete_tel",
+      "at": 1
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 4",
+   "lines": [
+    {
+     "say": "Ich habe achthundertzwölf Euro in einem Putzeimer. Bruno Kessel hat zwölf Millionen. Und gleich wird unser Freibad versteigert.",
+     "scene": {
+      "type": "image",
+      "name": "eimer",
+      "swap": "kessel_h",
+      "at": 1
+     }
+    },
+    {
+     "say": "Ich stürme barfuß zum Rathaus. Die Tür ist zu. Überfüllt, sagt der Wachmann. Drinnen sitzen neun Leute.",
+     "scene": {
+      "type": "image",
+      "name": "rathaus",
+      "swap": "wach_n",
+      "at": 2,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Kessel winkt durch die Scheibe. Das war er.",
+     "scene": {
+      "type": "image",
+      "name": "kessel_wink"
+     }
+    },
+    {
+     "say": "Also nehme ich das Klofenster. Der Eimer passt durch. Ich auch. Fast.",
+     "scene": {
+      "type": "image",
+      "name": "fenster",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Fiete zieht von innen. Ich lande im Waschbecken. Da hören wir Stimmen im Flur.",
+     "scene": {
+      "type": "image",
+      "name": "waschraum"
+     }
+    },
+    {
+     "say": "Es ist Kessel. Mit dem Schreiber. Ich habe die Nummern getauscht, flüstert der. Das Freibad ist jetzt nicht mehr die Acht. Es ist die Sieben.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "flur",
+      "swap": "tausch",
+      "at": 4,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Kessel lacht. Perfekt. Die Trottel warten auf die Acht. Und ich habe es dann schon längst.",
+     "scene": {
+      "type": "image",
+      "name": "kessel_h"
+     }
+    },
+    {
+     "say": "Was ist denn jetzt die Acht, flüstere ich. Fiete schaut auf die Liste. Das alte Klohäuschen am Klärwerk.",
+     "scene": {
+      "type": "image",
+      "name": "liste",
+      "swap": "klo",
+      "at": 2,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Dann knarrt der Boden. Unter mir. Draußen wird es still.",
+     "mute": true,
+     "scene": {
+      "type": "image",
+      "name": "nele_o",
+      "at": 1
+     }
+    },
+    {
+     "say": "Die Tür geht auf. Kessel sieht uns an. Viel Spaß hier drin, sagt er. Und schließt uns ein.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "tuer_zu",
+      "at": 3,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 5",
+   "lines": [
+    {
+     "say": "Ich bin mit einem Achtzigjährigen im Rathausklo eingesperrt. Und nebenan verkaufen sie gerade unser Freibad.",
+     "scene": {
+      "type": "image",
+      "name": "duo"
+     }
+    },
+    {
+     "say": "Bruno Kessel hat die Nummern tauschen lassen. Er kauft die Sieben. Und alle anderen warten auf die Acht.",
+     "scene": {
+      "type": "image",
+      "name": "tausch",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Durch die Wand hören wir den Hammer. Nummer vier. Verkauft. Nummer fünf. Verkauft.",
+     "hud": {
+      "titel": "NOCH 2 NUMMERN",
+      "stand": 0.5,
+      "text": "DANN IST ES WEG"
+     },
+     "scene": {
+      "type": "image",
+      "name": "hammer"
+     }
+    },
+    {
+     "say": "Ich will durchs Fenster raus. Davor steht jetzt der Wachmann. Ich werfe mich gegen die Tür. Sie lacht mich aus.",
+     "scene": {
+      "type": "image",
+      "name": "fenster_wach",
+      "swap": "tuer_innen",
+      "at": 2
+     }
+    },
+    {
+     "say": "Nummer sechs! Noch eine. Dann ist es vorbei.",
+     "hud": {
+      "titel": "NOCH 1 NUMMER",
+      "stand": 0.2,
+      "text": "DANN IST ES WEG"
+     },
+     "scene": {
+      "type": "image",
+      "name": "hammer",
+      "zoom": 0.08
+     }
+    },
+    {
+     "say": "Lass mich mal, sagt Fiete. Er nimmt fünfzig Cent aus dem Eimer. Und schraubt damit das Schloss ab.",
+     "scene": {
+      "type": "image",
+      "name": "muenze"
+     }
+    },
+    {
+     "say": "Ich war hier vierzig Jahre Hausmeister, sagt er. Die Tür fällt einfach um.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "fiete_h",
+      "swap": "tuer_um",
+      "at": 1
+     }
+    },
+    {
+     "say": "Im Flur steht ein Wagen mit zwei Schildern. Sieben. Und Acht. Genau so, wie der Schreiber sie getauscht hat.",
+     "scene": {
+      "type": "image",
+      "name": "schilder",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Fiete sieht mich an. Wir betrügen nicht, sagt er. Wir räumen nur auf. Und wir hängen alles wieder so hin, wie es war.",
+     "scene": {
+      "type": "image",
+      "name": "schilder2",
+      "at": 3,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Da geht hinter uns das Licht an. Der Wachmann. Was macht ihr da mit den Schildern?",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "wach_a",
+      "at": 1
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 6",
+   "lines": [
+    {
+     "say": "Wir haben gerade einem Millionär den Betrug kaputt gemacht. Und jetzt steht sein Wachmann vor uns.",
+     "scene": {
+      "type": "image",
+      "name": "wach_a",
+      "zoom": 0.06
+     }
+    },
+    {
+     "say": "Er greift zum Funkgerät. Ein Wort, und alles ist vorbei. Dann sieht er Fiete genauer an.",
+     "scene": {
+      "type": "image",
+      "name": "wach_funk"
+     }
+    },
+    {
+     "say": "Herr Fiete? Sie haben mir das Schwimmen beigebracht. Im Nichtschwimmerbecken. Mit der gelben Ente.",
+     "scene": {
+      "type": "image",
+      "name": "wach_h",
+      "swap": "ente",
+      "at": 3
+     }
+    },
+    {
+     "say": "Er steckt das Funkgerät weg. Und macht uns die Tür zum Saal auf.",
+     "scene": {
+      "type": "image",
+      "name": "wach_h"
+     }
+    },
+    {
+     "say": "Nummer sieben! Kessels Hand schießt hoch. Zwanzigtausend! Er denkt, er kauft ein Freibad. Er kauft gerade ein Klo.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "saal",
+      "swap": "kessel_hand",
+      "at": 1,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Gleich hat er es. Aber da hebt ganz hinten noch jemand die Hand. Eine alte Dame mit rotem Hut. Dreißigtausend, sagt sie.",
+     "scene": {
+      "type": "image",
+      "name": "rosa",
+      "at": 1
+     }
+    },
+    {
+     "say": "Wer ist das denn? Und warum will sie ein Klohäuschen? Fiete wird auf einmal ganz blass.",
+     "scene": {
+      "type": "image",
+      "name": "fiete_o"
+     }
+    },
+    {
+     "say": "Kessel verliert nicht gern. Fünfzigtausend! Sechzig, sagt die Dame. Hundert! Zweihundert, sagt die Dame.",
+     "scene": {
+      "type": "image",
+      "name": "kessel_hand",
+      "swap": "rosa",
+      "at": 2,
+      "zoom": 0.05
+     }
+    },
+    {
+     "say": "Kessel springt auf. Neunhunderttausend! Und jetzt ist hier Ruhe!",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "neunhundert",
+      "at": 1,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Zum Ersten. Zum Zweiten. Der Hammer geht hoch.",
+     "mute": true,
+     "scene": {
+      "type": "image",
+      "name": "hammer_hoch"
+     }
+    },
+    {
+     "say": "Und da schaut Kessel zum ersten Mal auf seine Liste.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "kessel_liste",
+      "at": 0,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Ein Millionär bietet neunhunderttausend Euro für ein Klohäuschen. Und genau jetzt liest er, was er da kauft.",
+     "scene": {
+      "type": "image",
+      "name": "kessel_liste",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Der Hammer ist noch oben. Moment, sagt Kessel. Halt! Da lässt Fiete den Eimer fallen.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "hammer_hoch",
+      "swap": "eimer_um",
+      "at": 3,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Achthundertzwölf Euro rollen durch den Saal. Alle drehen sich um. Und der Hammer fällt. Verkauft!",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "eimer_um",
+      "swap": "hammer",
+      "at": 2,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Glückwunsch, sagt die Auktionatorin. Ein Klohäuschen am Klärwerk. Spülung defekt.",
+     "scene": {
+      "type": "image",
+      "name": "klo"
+     }
+    },
+    {
+     "say": "Das gilt nicht, brüllt Kessel. Die Nummern waren getauscht! Ich habe dafür bezahlt!",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "kessel_a",
+      "at": 2
+     }
+    },
+    {
+     "say": "Es wird ganz still. Wofür haben Sie bezahlt, fragt die Auktionatorin.",
+     "mute": true,
+     "scene": {
+      "type": "image",
+      "name": "auktion"
+     }
+    },
+    {
+     "say": "Der Schreiber zeigt auf Kessel. Und dann erzählt er alles. Unser Geld liegt in Kessels Kofferraum.",
+     "scene": {
+      "type": "image",
+      "name": "schreiber",
+      "swap": "koffer",
+      "at": 2,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Aber die Polizei behält es erst mal als Beweis. Und jetzt kommt Nummer acht. Das Freibad. Mindestens vierzigtausend Euro.",
+     "scene": {
+      "type": "image",
+      "name": "saal8",
+      "at": 1,
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Wir haben einen leeren Eimer. Zum Ersten. Zum Zweiten.",
+     "hud": {
+      "titel": "ZUM ZWEITEN",
+      "stand": 0.1,
+      "text": "KASSE: 812 €"
+     },
+     "scene": {
+      "type": "image",
+      "name": "nele_o"
+     }
+    },
+    {
+     "say": "Vierzigtausend, sagt die alte Dame. Verkauft! Mir wird schlecht. Alles umsonst.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "rosa",
+      "at": 1
+     }
+    },
+    {
+     "say": "Dann geht sie zu Fiete. Du bist ja immer noch da, sagt sie. Ich habe doch gesagt, ich warte, sagt Fiete.",
+     "scene": {
+      "type": "image",
+      "name": "rosa_fiete"
+     }
+    },
+    {
+     "say": "Vor sechzig Jahren haben sie sich hier kennengelernt. Im Freibad. Sie drückt ihm den Schlüssel in die Hand.",
+     "scene": {
+      "type": "image",
+      "name": "schluessel"
+     }
+    },
+    {
+     "say": "Und warum hat sie auf das Klohäuschen geboten? Na, sagt Rosa. Irgendwer musste den Preis ja hochtreiben.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "rosa_h",
+      "at": 1
+     }
+    },
+    {
+     "say": "Das Klohäuschen gehört jetzt Kessel. Vertrag ist Vertrag. Jeden Samstag putzt er es selbst.",
+     "scene": {
+      "type": "image",
+      "name": "putzen",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 420
+     }
+    },
+    {
+     "say": "Eintritt: fünfzig Cent. Fiete kommt jede Woche. Und zahlt in ganz kleinen Münzen.",
+     "scene": {
+      "type": "image",
+      "name": "fiete_h",
+      "zoom": 0.05
+     }
+    }
+   ]
+  }
+ ]
+}
