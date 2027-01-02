@@ -19,17 +19,38 @@ def _norm(x):
     x=re.sub(r'(\d)\.(\d{3})(?!\d)',r'\1\2',x.lower()).replace('20er','zwanziger'); x=re.sub(r'(\d+)[.:](\d+) uhr',r'\1 uhr \2',x)
     f=lambda m:n2(int(m[1]),lang='de',to='year' if 1100<=int(m[1])<2000 else 'cardinal'); x=re.sub(r'(\d+)',f,x)
     return re.sub(r'[^\wäöüß]','',x).replace('ersten','').replace('sten','')
+def stimme():
+    """Liam (ElevenLabs), sobald der Schluessel in der Umgebung liegt. STIMME=M4 erzwingt die Ersatzstimme aus der Datei VOICE."""
+    return 'liam' if os.environ.get('ELEVENLABS_API_KEY') and not os.environ.get('STIMME') else os.environ.get('STIMME') or open(os.path.join(HERE,'VOICE')).read().strip()
+def liam(text,speed,k=0):
+    """Ein Satz von ElevenLabs. Zwischenspeicher, damit kein Satz doppelt bezahlt wird."""
+    import hashlib,time,urllib.request,urllib.error
+    d=os.path.expanduser('~/.cache/liam'); os.makedirs(d,exist_ok=True); f=os.path.join(d,hashlib.sha1(f'{text}|{speed}|{k}'.encode()).hexdigest()+'.mp3')
+    for n in range(4):
+        if os.path.exists(f): break
+        q=urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128',json.dumps(dict(text=text,model_id='eleven_flash_v2_5',language_code='de',seed=7+k,voice_settings=dict(stability=.5,similarity_boost=.8,style=0,speed=speed))).encode(),{'xi-api-key':os.environ['ELEVENLABS_API_KEY'].strip(),'Content-Type':'application/json'})
+        try: b=urllib.request.urlopen(q,timeout=60).read(); open(f+'.neu','wb').write(b); os.replace(f+'.neu',f)
+        except urllib.error.HTTPError as e:
+            if e.code!=429 and e.code<500 or n==3: raise SystemExit(f'ELEVENLABS FEHLER {e.code}: {e.read()[:300]}')
+            time.sleep(3*(n+1))
+        except OSError:
+            if n==3: raise SystemExit('ELEVENLABS nicht erreichbar')
+            time.sleep(3*(n+1))
+    return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).astype(float)
 def tts(text,voice,speed,takes=3):
     """Mehrere Takes, der verstaendlichste (Whisper-Vergleich) gewinnt."""
     global _tts,_asr
-    import difflib; from supertonic import TTS; from faster_whisper import WhisperModel; from scipy.signal import resample_poly
-    if _tts is None: _tts=TTS(); _asr=WhisperModel('base',compute_type='int8',cpu_threads=2)
+    import difflib; from faster_whisper import WhisperModel; from scipy.signal import resample_poly
+    if _asr is None:
+        if voice!='liam': from supertonic import TTS; _tts=TTS()
+        _asr=WhisperModel('base',compute_type='int8',cpu_threads=2)
     best=(-1,None,'')
-    for k in range(takes):
-        w,_=_tts.synthesize(text,voice_style=_tts.get_voice_style(voice),lang='de',total_steps=8,speed=speed-.03*(k>1)); w=np.squeeze(w).astype(float)
+    for k in range(2 if voice=='liam' else takes):
+        if voice=='liam': w=liam(text,1.05,k)
+        else: w,_=_tts.synthesize(text,voice_style=_tts.get_voice_style(voice),lang='de',total_steps=8,speed=speed-.03*(k>1)); w=np.squeeze(w).astype(float)
         h=' '.join(x.text for x in _asr.transcribe(resample_poly(w,160,441).astype(np.float32),language='de',beam_size=1)[0]); r=difflib.SequenceMatcher(None,_norm(text),_norm(h)).ratio()
         if r>best[0]: best=(r,w,h)
-        if r>.94: break
+        if r>(.75 if voice=='liam' else .94): break
     print(f'  {best[0]:.2f} {text}'+('' if best[0]>.95 else f'   <- gehoert: {best[2]}'),flush=True); w=best[1]
     i=np.where(np.abs(w)>.012*max(1,np.abs(w).max()))[0]; return w[max(0,i[0]-400):i[-1]+1800]
 def split(l):
@@ -45,14 +66,14 @@ def audio(st,pi_,wav):
         t+=l.get('pause',.25 if i==0 else .16); starts.append(t); sents=split(l['say'])
         full=None
         for k,p in enumerate(sents):
-            a=tts(p,open(os.path.join(HERE,'VOICE')).read().strip(),part.get('speed',1.12)); d=len(a)/SR
+            a=tts(p,stimme(),part.get('speed',1.12)); d=len(a)/SR
             if k: t+=.16
             placed.append((t,a)); ws=p.split(); w=np.array([len(x)+1.5+(2 if x[-1] in ',:' else 0) for x in ws],float)
             e=t+np.concatenate([[0],np.cumsum(w)/w.sum()])*(d-.04); seg.append(dict(line=i,sent=k,words=[[ws[j],float(e[j]),float(e[j+1])] for j in range(len(ws))])); t+=d
     T=t+1.7; N=int(T*SR); vo=np.zeros(N)
     for s,a in placed: i=int(s*SR); vo[i:i+len(a)]+=a[:N-i]
     sos=lambda k,f:butter(2,f,k,fs=SR,output='sos'); vo=sosfilt(sos('highpass',70),vo)
-    for f0,g,q in((150,3.5,.9),(400,-2,1),(3200,3,1)):  # naher, kraeftiger Erzaehlklang: mehr Bass und Klarheit
+    for f0,g,q in() if stimme()=='liam' else((150,3.5,.9),(400,-2,1),(3200,3,1)):  # naher, kraeftiger Erzaehlklang: mehr Bass und Klarheit
         A=10**(g/40); w0=2*np.pi*f0/SR; al=np.sin(w0)/2/q; c0=-2*np.cos(w0); vo=sosfilt([[(1+al*A)/(1+al/A),c0/(1+al/A),(1-al*A)/(1+al/A),1,c0/(1+al/A),(1-al/A)/(1+al/A)]],vo)
     vo=np.tanh(vo/np.abs(vo).max()*2.3)*.8
     mu=np.zeros((N,2)); hz=lambda m:440*2**((m-69)/12); bpm=int(rng.integers(86,100)); b=60/bpm; tr=int(rng.integers(-3,4))
