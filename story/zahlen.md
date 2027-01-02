@@ -9,9 +9,11 @@ Median aller Reels bis 2027-01-02: 161 Aufrufe (39 Reels, 52 Follower). Absprung
 | aufzug | 4 | 198 | 253 | 37 % |
 | klopfen | 5 | 143 | 165 | 41 % |
 | verstecken | 5 | 158 | 181 | 44 % |
-| navi | 4 | 150 | 164 | 35 % |
-| pinguin | 4 | 138 | 180 | 42 % |
-| gemaelde | 4 | 134 (erst 1 Tag alt) | 149 | 45 % |
+| navi | 4 | 150 | 164 (Teil 4) | 35 % |
+| pinguin | 4 | 138 (unter 48 Stunden alt) | 180 (Teil 4) | 42 % |
+| gemaelde | 4 | 144 (erst 1 Tag alt) | 161 (Teil 3) | 44 % |
+| freibad | 6 | 153 (erst 5 Stunden alt, noch nicht bewerten) | 188 (Teil 6) | 36 % (Teil 1 nur 21 %) |
+| pizza | 3 | ab 02.01. 18 Uhr | | |
 
 ## Mehr davon (Vermutung, noch wenig Daten)
 - Kleine Leute gegen einen reichen, fiesen Gegner; alle wollen, dass er verliert (zettel, eiswagen). Nachbarn, Oma, Zuhause, Geld, das fair verteilt wird.
@@ -24,4 +26,5 @@ Median aller Reels bis 2027-01-02: 161 Aufrufe (39 Reels, 52 Follower). Absprung
 | Datum | Story | Gewinner-Muster oder Test | was getestet | Ergebnis |
 |---|---|---|---|---|
 | 2027-01-02 | freibad (Extra, alle Parts direkt hintereinander ab ca. 10 Uhr) | Gewinner-Muster | neu: Animation, Stimme Liam, kuerzere Parts | offen |
+| 2027-01-02 | pizza | Gewinner-Muster (Kleine gegen Reichen, Nachbarn, Geld) | erste Story der Umstellung, siehe naechste Zeile | offen |
 | ab 2027-01-02 abends, 7 Tage | alle | Umstellung | 3 Parts je 40-50 s, Schlagzeile am Anfang, Sneak Peek, Frage in der Caption (bewusst alles zusammen, erst danach wieder Einzeltests) | offen, Vergleich am 09.01. mit Median 161 |

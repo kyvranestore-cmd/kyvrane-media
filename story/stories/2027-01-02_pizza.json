@@ -1,0 +1,405 @@
+{
+ "id": "2027-01-02_pizza",
+ "voice": "liam",
+ "seed": 202701022,
+ "parts": [
+  {
+   "speed": 1.06,
+   "end": "TEIL 2",
+   "lines": [
+    {
+     "say": "Seit heute kostet unsere Brücke fünfzig Euro. Pro Fahrt. Und ich liefere Pizza für acht.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "bruecke",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 700,
+      "tag": "50 € PRO FAHRT!"
+     }
+    },
+    {
+     "say": "Armin Brack hat sie gekauft. Jetzt will er unsere Pizzeria. Für sein Hotel.",
+     "scene": {
+      "type": "image",
+      "name": "brack_h",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520,
+      "swap": "hotel",
+      "at": 1
+     }
+    },
+    {
+     "say": "Mama hat den Stift schon in der Hand. Da rutscht es mir raus. Wetten wir?",
+     "scene": {
+      "type": "image",
+      "name": "mama_stift",
+      "swap": "ich_wette",
+      "at": 1
+     }
+    },
+    {
+     "say": "Hundert Pizzen auf den Marktplatz. Bis zwanzig Uhr. Ohne seine Brücke.",
+     "scene": {
+      "type": "image",
+      "name": "plan",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520
+     }
+    },
+    {
+     "say": "Schaffe ich das, ist die Brücke für immer frei. Wenn nicht, gehört ihm die Pizzeria.",
+     "scene": {
+      "type": "image",
+      "name": "waage",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520
+     }
+    },
+    {
+     "say": "Brack lacht. Und unterschreibt auf einem Pizzakarton.",
+     "scene": {
+      "type": "image",
+      "name": "karton",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520
+     }
+    },
+    {
+     "say": "Brack mietet sofort jedes Boot am Ufer.",
+     "hud": {
+      "titel": "NOCH 120 MINUTEN",
+      "stand": 1,
+      "text": "PIZZEN DRÜBEN: 0 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "boote"
+     }
+    },
+    {
+     "say": "Bis auf eins. Ein Tretboot. In Form eines Schwans.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "schwan_ufer",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520,
+      "at": 2
+     }
+    },
+    {
+     "say": "Frau Wanda leiht mir ihre Schwimmweste. Gummistiefel. Ein riesiger Schlüssel um den Hals. Du hast was gut bei mir, sagt sie immer.",
+     "scene": {
+      "type": "image",
+      "name": "wanda"
+     }
+    },
+    {
+     "say": "Zwanzig Pizzen an Bord. Ich trete wie verrückt.",
+     "hud": {
+      "titel": "NOCH 84 MINUTEN",
+      "stand": 0.7,
+      "text": "NOCH 50 METER"
+     },
+     "scene": {
+      "type": "image",
+      "name": "schwan_f"
+     }
+    },
+    {
+     "say": "Dann höre ich einen Motor. Bracks Jacht. Sie bremst nicht. Sie wird schneller.",
+     "hud": {
+      "titel": "NOCH 83 MINUTEN",
+      "stand": 0.69,
+      "text": "NOCH 40 METER"
+     },
+     "scene": {
+      "type": "image",
+      "name": "jacht"
+     }
+    },
+    {
+     "say": "Und vor ihr kommt eine Welle. So hoch wie mein Schwan.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "welle"
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "TEIL 3",
+   "lines": [
+    {
+     "say": "Eine Welle trifft mein Tretboot. Und zwanzig Pizzen fliegen in den Fluss.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "platsch",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 800,
+      "tag": "PIZZA ÜBER BORD!"
+     }
+    },
+    {
+     "say": "Der Schwan geht unter. Langsam. Mit Würde.",
+     "scene": {
+      "type": "image",
+      "name": "schwan_sinkt"
+     }
+    },
+    {
+     "say": "Auf der Jacht hebt Brack sein Glas. Danke für die Pizzeria, Kleiner.",
+     "scene": {
+      "type": "image",
+      "name": "brack_glas"
+     }
+    },
+    {
+     "say": "Ich schwimme zurück. Noch siebzig Minuten. Null von hundert Pizzen.",
+     "hud": {
+      "titel": "NOCH 70 MINUTEN",
+      "stand": 0.58,
+      "text": "PIZZEN DRÜBEN: 0 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "nass"
+     }
+    },
+    {
+     "say": "Frau Wanda sieht mich an. Dann das Wasser. Dann geht sie einfach weg. Sogar sie gibt mich auf.",
+     "scene": {
+      "type": "image",
+      "name": "wanda_geht",
+      "at": 2
+     }
+    },
+    {
+     "say": "Aber Mama starrt auf ihre Wäscheleine. Und dann auf mich.",
+     "scene": {
+      "type": "image",
+      "name": "leine",
+      "swap": "mama_idee",
+      "at": 1
+     }
+    },
+    {
+     "say": "Wir spannen ein Seil über den Fluss. Vom Dach der Pizzeria bis zum Marktplatz.",
+     "scene": {
+      "type": "image",
+      "name": "seil"
+     }
+    },
+    {
+     "say": "Die erste Pizza saust los. Und kommt an! Drüben jubelt das ganze Dorf.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "pizza_seil",
+      "swap": "jubel",
+      "at": 1
+     }
+    },
+    {
+     "say": "Zwei. Fünf. Zehn. Dann klemmt ein Haken. Genau über der Mitte.",
+     "hud": {
+      "titel": "NOCH 25 MINUTEN",
+      "stand": 0.22,
+      "text": "PIZZEN DRÜBEN: 10 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "klemmt"
+     }
+    },
+    {
+     "say": "Ich klettere raus. Hand für Hand. Unter mir nur Wasser.",
+     "hud": {
+      "titel": "NOCH 21 MINUTEN",
+      "stand": 0.19,
+      "text": "PIZZEN DRÜBEN: 10 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "klettern"
+     }
+    },
+    {
+     "say": "Da startet ein Motor. Bracks Jacht. Ihr Mast zielt genau auf mein Seil.",
+     "hud": {
+      "titel": "NOCH 20 MINUTEN",
+      "stand": 0.17,
+      "text": "PIZZEN DRÜBEN: 10 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "mast"
+     }
+    },
+    {
+     "say": "Halt dich fest, schreit Mama. Zu spät. Das Seil reißt. Und ich falle.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "mama_schrei",
+      "swap": "fallen",
+      "at": 2
+     }
+    }
+   ]
+  },
+  {
+   "speed": 1.06,
+   "end": "ENDE. FOLGEN FÜR MEHR",
+   "lines": [
+    {
+     "say": "Ich falle von einem Seil mitten in den Fluss. Und der Fluss ist weg.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "fluss_weg",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 800,
+      "tag": "FLUSS IST WEG!",
+      "at": 1
+     }
+    },
+    {
+     "say": "Nur noch Schlamm. Hinter mir knirscht es. Bracks Jacht sitzt fest.",
+     "scene": {
+      "type": "image",
+      "name": "knie",
+      "swap": "jacht_fest",
+      "at": 1
+     }
+    },
+    {
+     "say": "Am Ufer hebt Frau Wanda ihren Schlüssel. Ich bin die Chefin vom Stauwehr. Ich habe den Fluss kurz ausgeschaltet.",
+     "scene": {
+      "type": "image",
+      "name": "wanda_key",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520,
+      "swap": "wehr",
+      "at": 2
+     }
+    },
+    {
+     "say": "Noch achtzehn Minuten. Neunzig Pizzen fehlen. Ich gebe Gas. Und stecke sofort fest.",
+     "hud": {
+      "titel": "NOCH 18 MINUTEN",
+      "stand": 0.15,
+      "text": "PIZZEN DRÜBEN: 10 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "moped_schlamm"
+     }
+    },
+    {
+     "say": "Brack brüllt ins Telefon. Macht das Wehr wieder auf!",
+     "scene": {
+      "type": "image",
+      "name": "brack_tel",
+      "swap": "leute",
+      "at": 1
+     }
+    },
+    {
+     "say": "Da zieht Mama die Schuhe aus. Dann der Bäcker. Dann das ganze Dorf.",
+     "scene": {
+      "type": "image",
+      "name": "schuhe"
+     }
+    },
+    {
+     "say": "Eine Kette quer durch den Fluss. Jede Pizza wandert von Hand zu Hand.",
+     "hud": {
+      "titel": "NOCH 9 MINUTEN",
+      "stand": 0.08,
+      "text": "PIZZEN DRÜBEN: 46 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "kette"
+     }
+    },
+    {
+     "say": "Achtzig. Neunzig. Plötzlich ein Rauschen. Das Wasser kommt zurück!",
+     "hud": {
+      "titel": "NOCH 3 MINUTEN",
+      "stand": 0.03,
+      "text": "PIZZEN DRÜBEN: 90 / 100"
+     },
+     "scene": {
+      "type": "image",
+      "name": "kette2",
+      "swap": "ich_o",
+      "at": 2
+     }
+    },
+    {
+     "say": "Nein. Es ist Applaus. Pizza Nummer hundert ist da!",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "jubel100",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520,
+      "at": 2
+     }
+    },
+    {
+     "say": "Und das Wehr? Ohne Wandas Schlüssel dreht sich da gar nichts.",
+     "scene": {
+      "type": "image",
+      "name": "wanda_h"
+     }
+    },
+    {
+     "say": "Die Brücke ist frei.",
+     "scene": {
+      "type": "image",
+      "name": "bruecke_frei",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 700
+     }
+    },
+    {
+     "say": "Abends klingelt unser Telefon. Brack sitzt immer noch im Schlamm. Und er hat Hunger.",
+     "scene": {
+      "type": "image",
+      "name": "jacht_nacht"
+     }
+    },
+    {
+     "say": "Klar, sage ich. Die Pizza kostet acht Euro. Die Lieferung fünfzig.",
+     "boom": true,
+     "scene": {
+      "type": "image",
+      "name": "bon",
+      "zoom": 0.012,
+      "cx": 540,
+      "cy": 520,
+      "at": 2
+     }
+    }
+   ]
+  }
+ ]
+}
